@@ -1,0 +1,115 @@
+﻿using System;
+using System.ComponentModel;
+using System.Security.Permissions;
+
+namespace System.Web.UI.HtmlControls
+{
+	// Token: 0x020003FF RID: 1023
+	[AspNetHostingPermission(SecurityAction.LinkDemand, Level = AspNetHostingPermissionLevel.Minimal)]
+	[AspNetHostingPermission(SecurityAction.InheritanceDemand, Level = AspNetHostingPermissionLevel.Minimal)]
+	public abstract class HtmlContainerControl : HtmlControl
+	{
+		// Token: 0x0600326F RID: 12911 RVA: 0x000DC99C File Offset: 0x000DB99C
+		protected HtmlContainerControl()
+			: this("span")
+		{
+		}
+
+		// Token: 0x06003270 RID: 12912 RVA: 0x000DC9A9 File Offset: 0x000DB9A9
+		public HtmlContainerControl(string tag)
+			: base(tag)
+		{
+		}
+
+		// Token: 0x17000B1C RID: 2844
+		// (get) Token: 0x06003271 RID: 12913 RVA: 0x000DC9B4 File Offset: 0x000DB9B4
+		// (set) Token: 0x06003272 RID: 12914 RVA: 0x000DCA53 File Offset: 0x000DBA53
+		[Browsable(false)]
+		[HtmlControlPersistable(false)]
+		[DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+		public virtual string InnerHtml
+		{
+			get
+			{
+				if (base.IsLiteralContent())
+				{
+					return ((LiteralControl)this.Controls[0]).Text;
+				}
+				if (this.HasControls() && this.Controls.Count == 1 && this.Controls[0] is DataBoundLiteralControl)
+				{
+					return ((DataBoundLiteralControl)this.Controls[0]).Text;
+				}
+				if (this.Controls.Count == 0)
+				{
+					return string.Empty;
+				}
+				throw new HttpException(SR.GetString("Inner_Content_not_literal", new object[] { this.ID }));
+			}
+			set
+			{
+				this.Controls.Clear();
+				this.Controls.Add(new LiteralControl(value));
+				this.ViewState["innerhtml"] = value;
+			}
+		}
+
+		// Token: 0x17000B1D RID: 2845
+		// (get) Token: 0x06003273 RID: 12915 RVA: 0x000DCA82 File Offset: 0x000DBA82
+		// (set) Token: 0x06003274 RID: 12916 RVA: 0x000DCA8F File Offset: 0x000DBA8F
+		[Browsable(false)]
+		[DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+		[HtmlControlPersistable(false)]
+		public virtual string InnerText
+		{
+			get
+			{
+				return HttpUtility.HtmlDecode(this.InnerHtml);
+			}
+			set
+			{
+				this.InnerHtml = HttpUtility.HtmlEncode(value);
+			}
+		}
+
+		// Token: 0x06003275 RID: 12917 RVA: 0x000DCA9D File Offset: 0x000DBA9D
+		protected override ControlCollection CreateControlCollection()
+		{
+			return new ControlCollection(this);
+		}
+
+		// Token: 0x06003276 RID: 12918 RVA: 0x000DCAA8 File Offset: 0x000DBAA8
+		protected override void LoadViewState(object savedState)
+		{
+			if (savedState != null)
+			{
+				base.LoadViewState(savedState);
+				string text = (string)this.ViewState["innerhtml"];
+				if (text != null)
+				{
+					this.InnerHtml = text;
+				}
+			}
+		}
+
+		// Token: 0x06003277 RID: 12919 RVA: 0x000DCADF File Offset: 0x000DBADF
+		protected internal override void Render(HtmlTextWriter writer)
+		{
+			this.RenderBeginTag(writer);
+			this.RenderChildren(writer);
+			this.RenderEndTag(writer);
+		}
+
+		// Token: 0x06003278 RID: 12920 RVA: 0x000DCAF6 File Offset: 0x000DBAF6
+		protected override void RenderAttributes(HtmlTextWriter writer)
+		{
+			this.ViewState.Remove("innerhtml");
+			base.RenderAttributes(writer);
+		}
+
+		// Token: 0x06003279 RID: 12921 RVA: 0x000DCB0F File Offset: 0x000DBB0F
+		protected virtual void RenderEndTag(HtmlTextWriter writer)
+		{
+			writer.WriteEndTag(this.TagName);
+		}
+	}
+}

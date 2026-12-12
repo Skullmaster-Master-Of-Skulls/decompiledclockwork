@@ -1,0 +1,11 @@
+﻿using System;
+
+namespace System.Data.SqlClient
+{
+	/// <summary>Represents the method that will handle the <see cref="E:System.Data.SqlClient.SqlConnection.InfoMessage" /> event of a <see cref="T:System.Data.SqlClient.SqlConnection" />.</summary>
+	/// <param name="sender">The source of the event.</param>
+	/// <param name="e">A <see cref="T:System.Data.SqlClient.SqlInfoMessageEventArgs" /> object that contains the event data.</param>
+	// Token: 0x020001D1 RID: 465
+	// (Invoke) Token: 0x06001D3D RID: 7485
+	public delegate void SqlInfoMessageEventHandler(object sender, SqlInfoMessageEventArgs e);
+}

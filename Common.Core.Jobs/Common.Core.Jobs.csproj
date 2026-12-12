@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90440436-06EE-4ED4-9324-760046A2B0D1}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TechnoPro.Common.Core.Jobs</RootNamespace>
+    <AssemblyName>Common.Core.Jobs</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClockWorkServerJobManager.cs" />
+    <Compile Include="ExecutingJobs\ClockWorkServerBatchDataSyncJob.cs" />
+    <Compile Include="ExecutingJobs\ClockWorkServerCertificateJob.cs" />
+    <Compile Include="ExecutingJobs\ClockWorkServerDataSyncMoveDataIntoClockWork.cs" />
+    <Compile Include="ExecutingJobs\ClockWorkServerDbMaintenanceJob.cs" />
+    <Compile Include="ExecutingJobs\ClockWorkServerEmailReminderJob.cs" />
+    <Compile Include="ExecutingJobs\ClockWorkServerRunReportJob.cs" />
+    <Compile Include="ExecutingJobs\ClockWorkServerTminsJob.cs" />
+    <Compile Include="IClockWorkServerExecutingJob.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ClockWorkLogger\ClockWorkLogger.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0AE}</Project>
+      <Name>ClockWorkLogger</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Core\Common.Core.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0CB}</Project>
+      <Name>Common.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.DAO.Impl\Common.DAO.Impl.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0E1}</Project>
+      <Name>Common.DAO.Impl</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.DAO\Common.DAO.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0DB}</Project>
+      <Name>Common.DAO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.ICore\Common.ICore.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0F1}</Project>
+      <Name>Common.ICore</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Public\Common.Public.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0FA}</Project>
+      <Name>Common.Public</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Text\Common.Text.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B102}</Project>
+      <Name>Common.Text</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Win32\Common.Win32.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B11E}</Project>
+      <Name>Common.Win32</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Hangfire.Core\Hangfire.Core.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B12D}</Project>
+      <Name>Hangfire.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Hangfire.Pro\Hangfire.Pro.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B12E}</Project>
+      <Name>Hangfire.Pro</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.2\System.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A4}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data.2\System.Data.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B199}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

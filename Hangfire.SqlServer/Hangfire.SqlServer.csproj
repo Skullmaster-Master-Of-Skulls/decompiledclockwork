@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90440436-06EE-4ED4-9324-760046A2B12F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Hangfire.SqlServer</RootNamespace>
+    <AssemblyName>Hangfire.SqlServer</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Dapper\CommandDefinition.cs" />
+    <Compile Include="Dapper\CommandFlags.cs" />
+    <Compile Include="Dapper\CustomPropertyTypeMap.cs" />
+    <Compile Include="Dapper\DataTableHandler.cs" />
+    <Compile Include="Dapper\DbString.cs" />
+    <Compile Include="Dapper\DefaultTypeMap.cs" />
+    <Compile Include="Dapper\DynamicParameters.cs" />
+    <Compile Include="Dapper\ExplicitConstructorAttribute.cs" />
+    <Compile Include="Dapper\FeatureSupport.cs" />
+    <Compile Include="Dapper\IWrappedDataReader.cs" />
+    <Compile Include="Dapper\SimpleMemberMap.cs" />
+    <Compile Include="Dapper\SqlDataRecordHandler.cs" />
+    <Compile Include="Dapper\SqlDataRecordListTVPParameter.cs" />
+    <Compile Include="Dapper\SqlMapper.cs" />
+    <Compile Include="Dapper\TableValuedParameter.cs" />
+    <Compile Include="Dapper\TypeExtensions.cs" />
+    <Compile Include="Dapper\WrappedReader.cs" />
+    <Compile Include="Dapper\XDocumentHandler.cs" />
+    <Compile Include="Dapper\XElementHandler.cs" />
+    <Compile Include="Dapper\XmlDocumentHandler.cs" />
+    <Compile Include="Dapper\XmlTypeHandler.cs" />
+    <Compile Include="Hangfire\SqlServerStorageExtensions.cs" />
+    <Compile Include="Hangfire\SqlServer\Constants.cs" />
+    <Compile Include="Hangfire\SqlServer\CountersAggregator.cs" />
+    <Compile Include="Hangfire\SqlServer\EnqueuedAndFetchedCountDto.cs" />
+    <Compile Include="Hangfire\SqlServer\Entities\JobParameter.cs" />
+    <Compile Include="Hangfire\SqlServer\Entities\Server.cs" />
+    <Compile Include="Hangfire\SqlServer\Entities\ServerData.cs" />
+    <Compile Include="Hangfire\SqlServer\Entities\SqlHash.cs" />
+    <Compile Include="Hangfire\SqlServer\Entities\SqlJob.cs" />
+    <Compile Include="Hangfire\SqlServer\Entities\SqlState.cs" />
+    <Compile Include="Hangfire\SqlServer\ExpirationManager.cs" />
+    <Compile Include="Hangfire\SqlServer\IPersistentJobQueue.cs" />
+    <Compile Include="Hangfire\SqlServer\IPersistentJobQueueMonitoringApi.cs" />
+    <Compile Include="Hangfire\SqlServer\IPersistentJobQueueProvider.cs" />
+    <Compile Include="Hangfire\SqlServer\PersistentJobQueueProviderCollection.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlCommandBatch.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlCommandSet.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerBootstrapperConfigurationExtensions.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerConnection.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerDistributedLock.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerDistributedLockException.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerJobQueue.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerJobQueueMonitoringApi.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerJobQueueProvider.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerMonitoringApi.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerObjectsInstaller.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerStorage.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerStorageOptions.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerTimeoutJob.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerTransactionJob.cs" />
+    <Compile Include="Hangfire\SqlServer\SqlServerWriteOnlyTransaction.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Hangfire\SqlServer\DefaultInstall.sql" />
+    <EmbeddedResource Include="Hangfire\SqlServer\DefaultInstall.tt" />
+    <EmbeddedResource Include="Hangfire\SqlServer\Install.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Hangfire.Core\Hangfire.Core.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B12D}</Project>
+      <Name>Hangfire.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.2\System.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A4}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Configuration\System.Configuration.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B19C}</Project>
+      <Name>System.Configuration</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data.2\System.Data.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B199}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml.2\System.Xml.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A3}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,43 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data.Entity.Core.Metadata.Edm;
+using System.Data.Entity.Infrastructure;
+using System.Data.Entity.ModelConfiguration.Edm;
+using System.Data.Entity.Utilities;
+
+namespace System.Data.Entity.ModelConfiguration.Conventions
+{
+	/// <summary>
+	/// Base class for conventions that discover primary key properties.
+	/// </summary>
+	// Token: 0x020007FB RID: 2043
+	public abstract class KeyDiscoveryConvention : IConceptualModelConvention<EntityType>, IConvention
+	{
+		/// <inheritdoc />
+		// Token: 0x06005C61 RID: 23649 RVA: 0x0018EE60 File Offset: 0x0018D060
+		public virtual void Apply(EntityType item, DbModel model)
+		{
+			Check.NotNull<EntityType>(item, "item");
+			Check.NotNull<DbModel>(model, "model");
+			if (item.KeyProperties.Count > 0 || item.BaseType != null)
+			{
+				return;
+			}
+			IEnumerable<EdmProperty> enumerable = this.MatchKeyProperty(item, item.GetDeclaredPrimitiveProperties());
+			foreach (EdmProperty edmProperty in enumerable)
+			{
+				edmProperty.Nullable = false;
+				item.AddKeyMember(edmProperty);
+			}
+		}
+
+		/// <summary>
+		/// When overriden returns the subset of properties that will be part of the primary key.
+		/// </summary>
+		/// <param name="entityType"> The entity type. </param>
+		/// <param name="primitiveProperties"> The primitive types of the entities</param>
+		/// <returns> The properties that should be part of the primary key. </returns>
+		// Token: 0x06005C62 RID: 23650
+		protected abstract IEnumerable<EdmProperty> MatchKeyProperty(EntityType entityType, IEnumerable<EdmProperty> primitiveProperties);
+	}
+}

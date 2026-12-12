@@ -1,0 +1,161 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90440436-06EE-4ED4-9324-760046A2B0E6}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TechnoPro.Common.DAO.Reports.Impl</RootNamespace>
+    <AssemblyName>Common.DAO.Reports.Impl</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CompilerUtility.cs" />
+    <Compile Include="Legacy\CustomReport.cs" />
+    <Compile Include="Legacy\Entity\BatchEmail.cs" />
+    <Compile Include="Legacy\Entity\Cols.cs" />
+    <Compile Include="Legacy\Entity\ColumnIndexClass.cs" />
+    <Compile Include="Legacy\Entity\ColumnIndexCollection.cs" />
+    <Compile Include="Legacy\Entity\CourseStartEndDateRule.cs" />
+    <Compile Include="Legacy\Entity\CourseStartEndDateRuleCollection.cs" />
+    <Compile Include="Legacy\Entity\CsvStream.cs" />
+    <Compile Include="Legacy\Entity\DataImportRule.cs" />
+    <Compile Include="Legacy\Entity\DynamicControl.cs" />
+    <Compile Include="Legacy\Entity\DynamicDataExtraInfo.cs" />
+    <Compile Include="Legacy\Entity\DynamicDataExtraInfoCollection.cs" />
+    <Compile Include="Legacy\Entity\DynamicDataField.cs" />
+    <Compile Include="Legacy\Entity\DynamicDataFieldCollection.cs" />
+    <Compile Include="Legacy\Entity\ModificationType.cs" />
+    <Compile Include="Legacy\Entity\Point.cs" />
+    <Compile Include="Legacy\Entity\Report.cs" />
+    <Compile Include="Legacy\Entity\ReportData.cs" />
+    <Compile Include="Legacy\Entity\ReportDataCollection.cs" />
+    <Compile Include="Legacy\Entity\ReportNode.cs" />
+    <Compile Include="Legacy\Entity\ReportResults.cs" />
+    <Compile Include="Legacy\Entity\ReportStep.cs" />
+    <Compile Include="Legacy\Entity\ReportType.cs" />
+    <Compile Include="Legacy\Entity\Screen.cs" />
+    <Compile Include="Legacy\Entity\ScreenCollection.cs" />
+    <Compile Include="Legacy\Entity\SmtpSettings.cs" />
+    <Compile Include="Legacy\Entity\StringInt.cs" />
+    <Compile Include="Legacy\Entity\Variable.cs" />
+    <Compile Include="Legacy\Entity\VariableCollection.cs" />
+    <Compile Include="Legacy\Entity\WsProxy.cs" />
+    <Compile Include="Legacy\ReportFunction.cs" />
+    <Compile Include="Legacy\ReportFunctionsLegacy.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <DependentUpon>Resources.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="QueryStorageReports.cs" />
+    <Compile Include="ReportAdapters.cs" />
+    <Compile Include="ReportDAO.cs" />
+    <Compile Include="ReportFunctionsLegacy.cs" />
+    <Compile Include="ReportsAdapter.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ClockWorkLogger\ClockWorkLogger.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0AE}</Project>
+      <Name>ClockWorkLogger</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Compression\Common.Compression.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0C1}</Project>
+      <Name>Common.Compression</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.DAO.Entity\Common.DAO.Entity.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0DC}</Project>
+      <Name>Common.DAO.Entity</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.DAO\Common.DAO.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0DB}</Project>
+      <Name>Common.DAO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.DataFileIO.cs\Common.DataFileIO.cs.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0EB}</Project>
+      <Name>Common.DataFileIO.cs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.DynamicCompiler\Common.DynamicCompiler.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0EF}</Project>
+      <Name>Common.DynamicCompiler</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Public\Common.Public.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0FA}</Project>
+      <Name>Common.Public</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.TextFormat\Common.TextFormat.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B103}</Project>
+      <Name>Common.TextFormat</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Databases\Databases.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B121}</Project>
+      <Name>Databases</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EncryptionClassLibrary\EncryptionClassLibrary.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B124}</Project>
+      <Name>EncryptionClassLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.2\System.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A4}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data.2\System.Data.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B199}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web.Services.2\System.Web.Services.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A1}</Project>
+      <Name>System.Web.Services</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml.2\System.Xml.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A3}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

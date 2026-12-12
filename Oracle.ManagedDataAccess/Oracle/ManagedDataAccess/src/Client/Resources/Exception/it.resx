@@ -1,0 +1,748 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-2903" xml:space="preserve">
+    <value>Conversione da {0} a {1} non supportata per gli attributi oggetto e per gli elementi collection.</value>
+  </data>
+  <data name="-2902" xml:space="preserve">
+    <value>Il tipo personalizzato {0} non implementa il requisito {1}.</value>
+  </data>
+  <data name="-2901" xml:space="preserve">
+    <value>Mapping dei tipi personalizzati per {0} non specificato o non valido.</value>
+  </data>
+  <data name="-2905" xml:space="preserve">
+    <value>Attributo oggetto non mappato a un membro di tipo personalizzato.</value>
+  </data>
+  <data name="-2904" xml:space="preserve">
+    <value>Mapping da {0} a {1} non supportato per gli attributi oggetto e per gli elementi collection.</value>
+  </data>
+  <data name="-2950" xml:space="preserve">
+    <value>La sezione '{0}' può essere presente una sola volta per file di configurazione</value>
+  </data>
+  <data name="-2802" xml:space="preserve">
+    <value>Numero di sessioni stabilite con Oracle Database Server ogni secondo</value>
+  </data>
+  <data name="-2803" xml:space="preserve">
+    <value>Numero di sessioni servite con Oracle Database Server ogni secondo</value>
+  </data>
+  <data name="-2801" xml:space="preserve">
+    <value>Visualizza i diversi contatori delle prestazioni di Oracle Data Provider for .NET</value>
+  </data>
+  <data name="-2806" xml:space="preserve">
+    <value>Numero totale di connection pool attivi</value>
+  </data>
+  <data name="-2807" xml:space="preserve">
+    <value>Numero totale di connessioni in uso</value>
+  </data>
+  <data name="-2804" xml:space="preserve">
+    <value>Numero di connessioni attive originate dai connection pool ogni secondo</value>
+  </data>
+  <data name="-2805" xml:space="preserve">
+    <value>Numero di connessioni attive tornate al connection pool ogni secondo</value>
+  </data>
+  <data name="-2808" xml:space="preserve">
+    <value>Numero totale di connessioni disponibili da utilizzare in tutti i connection pool</value>
+  </data>
+  <data name="-2809" xml:space="preserve">
+    <value>Numero di connection pool inattivi che possono essere presto eliminati</value>
+  </data>
+  <data name="-2813" xml:space="preserve">
+    <value>Numero di connessioni presto disponibili nel pool. L'utente ha chiuso queste connessioni ma esse sono attualmente in attesa di alcune azioni quali il completamento della transazione prima di poter essere riposizionate nel pool come connessioni libere.</value>
+  </data>
+  <data name="-2812" xml:space="preserve">
+    <value>Numero di connessioni implicitamente incluse nella rimozione di elementi non utilizzati</value>
+  </data>
+  <data name="-2811" xml:space="preserve">
+    <value>Numero di connessioni attive in pool.</value>
+  </data>
+  <data name="-2810" xml:space="preserve">
+    <value>Numero di connessioni attive non in pool.</value>
+  </data>
+  <data name="-2300" xml:space="preserve">
+    <value>Le operazioni sull'array di byte Unicode richiedono che alcuni parametri siano valori pari</value>
+  </data>
+  <data name="-2201" xml:space="preserve">
+    <value>Il file è già aperto</value>
+  </data>
+  <data name="-2202" xml:space="preserve">
+    <value>Operazione non valida su un oggetto chiuso</value>
+  </data>
+  <data name="-2750" xml:space="preserve">
+    <value>Operazione di copia in blocco in corso</value>
+  </data>
+  <data name="-2751" xml:space="preserve">
+    <value>Tutti i mapping in una raccolta di mapping devono essere in ordine di nome o di numero ordinale</value>
+  </data>
+  <data name="-2752" xml:space="preserve">
+    <value>Questa operazione non è supportata nell'evento OracleRowsCopied</value>
+  </data>
+  <data name="-2753" xml:space="preserve">
+    <value>Operazione di copia in blocco interrotta</value>
+  </data>
+  <data name="-2754" xml:space="preserve">
+    <value>Errore nella riga {0} alla colonna {1}</value>
+  </data>
+  <data name="-2755" xml:space="preserve">
+    <value>Timeout dell'operazione di copia in blocco</value>
+  </data>
+  <data name="-2705" xml:space="preserve">
+    <value>Questa operazione non è supportata sugli oggetti creati con una connessione di contesto interna</value>
+  </data>
+  <data name="-2704" xml:space="preserve">
+    <value>Una connessione di contesto è già stata aperta</value>
+  </data>
+  <data name="-2706" xml:space="preserve">
+    <value>I tipi definiti dall'utente non sono supportati con la connessione di contesto</value>
+  </data>
+  <data name="-2701" xml:space="preserve">
+    <value>Operazione non supportata in un thread non Oracle CLR</value>
+  </data>
+  <data name="-2703" xml:space="preserve">
+    <value>Questa operazione non è supportata su una connessione di contesto</value>
+  </data>
+  <data name="-2702" xml:space="preserve">
+    <value>Operazione non supportata nelle stored procedure Oracle .NET</value>
+  </data>
+  <data name="-2651" xml:space="preserve">
+    <value>L'oggetto OracleNotificationRequest esiste già nel comando</value>
+  </data>
+  <data name="-2653" xml:space="preserve">
+    <value>La registrazione della notifica è in stato non registrato</value>
+  </data>
+  <data name="-2652" xml:space="preserve">
+    <value>Listener di notifica già avviato</value>
+  </data>
+  <data name="-2655" xml:space="preserve">
+    <value>L'istanza OracleDependency associata alla richiesta di notifica non esiste</value>
+  </data>
+  <data name="-2654" xml:space="preserve">
+    <value>La funzione di notifica di modifica del database non è supportata da questa versione del database</value>
+  </data>
+  <data name="-2656" xml:space="preserve">
+    <value>Porta di notifica non disponibile</value>
+  </data>
+  <data name="-2601" xml:space="preserve">
+    <value>Impossibile rappresentare il tipo di provider come un tipo .NET</value>
+  </data>
+  <data name="-2602" xml:space="preserve">
+    <value>Gli offset maggiori di {0} byte o caratteri non sono supportati</value>
+  </data>
+  <data name="-2502" xml:space="preserve">
+    <value>Operazione non valida o dati nulli</value>
+  </data>
+  <data name="-2501" xml:space="preserve">
+    <value>I due tipi da confrontare hanno ordinamenti diversi</value>
+  </data>
+  <data name="-1300" xml:space="preserve">
+    <value>L'oggetto OracleParameter è già contenuto in una raccolta</value>
+  </data>
+  <data name="-1010" xml:space="preserve">
+    <value>Questa operazione richiede che gli oggetti utilizzino la stessa connessione</value>
+  </data>
+  <data name="-1011" xml:space="preserve">
+    <value>In un contesto di transazione è consentita solo una connessione se l'attributo 'transazione avanzabile' è impostato su 'locale'.</value>
+  </data>
+  <data name="-1012" xml:space="preserve">
+    <value>Timeout della richiesta di connessione in pool</value>
+  </data>
+  <data name="-1013" xml:space="preserve">
+    <value>Tuning automatico OCI incompatibile con alcune funzioni di ODP.NET.</value>
+  </data>
+  <data name="-1014" xml:space="preserve">
+    <value>La transazione associata alla connessione è stata completata ma non è stata eliminata. Eliminare la transazione per eseguire le istruzioni SQL su questa connessione</value>
+  </data>
+  <data name="-1015" xml:space="preserve">
+    <value>Questa funzione non è disponibile nella versione {0} del database Oracle.</value>
+  </data>
+  <data name="-1016" xml:space="preserve">
+    <value>Timeout connessione riposizionamento servizio</value>
+  </data>
+  <data name="-1032" xml:space="preserve">
+    <value>Lo schema '{0}' non supporta più di '{1}' restrizioni</value>
+  </data>
+  <data name="-1033" xml:space="preserve">
+    <value>Recupero dei metadati '{0}' dal database non riuscito</value>
+  </data>
+  <data name="-1030" xml:space="preserve">
+    <value>La raccolta '{0}' richiesta non è definita</value>
+  </data>
+  <data name="-1031" xml:space="preserve">
+    <value>Questa versione del database non supporta lo schema '{0}'</value>
+  </data>
+  <data name="-1036" xml:space="preserve">
+    <value>Impossibile trovare il file XML personalizzato '{0}'</value>
+  </data>
+  <data name="-1034" xml:space="preserve">
+    <value>Nessun PopulationString specificato per la raccolta '{0}'</value>
+  </data>
+  <data name="-1035" xml:space="preserve">
+    <value>Impossibile ottenere flusso dei metadati XML per la raccolta '{0}'</value>
+  </data>
+  <data name="-1009" xml:space="preserve">
+    <value>Impossibile impostare '{0}' su un valore non valido di '{1}'</value>
+  </data>
+  <data name="-1008" xml:space="preserve">
+    <value>'{0}' è un attributo della stringa di connessione non valido</value>
+  </data>
+  <data name="-1001" xml:space="preserve">
+    <value>Per questa operazione la connessione deve essere aperta</value>
+  </data>
+  <data name="-1000" xml:space="preserve">
+    <value>Timeout della richiesta di connessione</value>
+  </data>
+  <data name="-1003" xml:space="preserve">
+    <value>Impossibile impostare la proprietà ConnectionString quando la connessione è aperta</value>
+  </data>
+  <data name="-1002" xml:space="preserve">
+    <value>IsolationLevel deve essere ReadCommitted o Serializable</value>
+  </data>
+  <data name="-1005" xml:space="preserve">
+    <value>La connessione è già aperta</value>
+  </data>
+  <data name="-1004" xml:space="preserve">
+    <value>Questo oggetto non può utilizzare connessioni riaperte</value>
+  </data>
+  <data name="-1007" xml:space="preserve">
+    <value>Stringa di connessione in formato non corretto</value>
+  </data>
+  <data name="-1006" xml:space="preserve">
+    <value>La connessione fa già parte di una transazione locale o distribuita</value>
+  </data>
+  <data name="-1054" xml:space="preserve">
+    <value>Oracle Services for Microsoft Transaction Server (gestito) richiede .NET Framework 4.5.2 o versione successiva</value>
+  </data>
+  <data name="-1050" xml:space="preserve">
+    <value>Impossibile partecipare a una transazione distribuita</value>
+  </data>
+  <data name="-1051" xml:space="preserve">
+    <value>Impossibile caricare OraMTS</value>
+  </data>
+  <data name="-1052" xml:space="preserve">
+    <value>Le transazioni avanzabili richiedono Oracle Database versione 11.1.0.7.0 o successiva</value>
+  </data>
+  <data name="-1053" xml:space="preserve">
+    <value>È possibile che la causa sia correlata alla dimensione del nome dell'host del servizio di recupero</value>
+  </data>
+  <data name="-1556" xml:space="preserve">
+    <value>Nella select list per questa operazione è richiesta la colonna PRIMARY KEY, ROWID o UNIQUE NOT NULL.</value>
+  </data>
+  <data name="-1504" xml:space="preserve">
+    <value>Lunghezza dei dati richiesti non valida</value>
+  </data>
+  <data name="-1505" xml:space="preserve">
+    <value>Tentativo di lettura non valido: nessun dato presente</value>
+  </data>
+  <data name="-1501" xml:space="preserve">
+    <value>La colonna contiene dati NULL</value>
+  </data>
+  <data name="-1502" xml:space="preserve">
+    <value>Impossibile trovare la colonna specificata in un set di risultati</value>
+  </data>
+  <data name="-1503" xml:space="preserve">
+    <value>Specificato indice di colonna non valido</value>
+  </data>
+  <data name="-1202" xml:space="preserve">
+    <value>{0} non valido</value>
+  </data>
+  <data name="-1201" xml:space="preserve">
+    <value>Associazione di parametri non valida</value>
+  </data>
+  <data name="-1704" xml:space="preserve">
+    <value>Tipo di dati PL/SQL non supportato nella posizione del parametro {0}</value>
+  </data>
+  <data name="-1702" xml:space="preserve">
+    <value>Generazione SQL dinamico non riuscita. Non è stata trovata alcuna informazione chiave.</value>
+  </data>
+  <data name="-1703" xml:space="preserve">
+    <value>{0} non supporta {1}</value>
+  </data>
+  <data name="-1701" xml:space="preserve">
+    <value>Generazione SQL dinamico non riuscita. Non è stata trovata alcuna tabella di base o ne sono state trovate più di una.</value>
+  </data>
+  <data name="-1450" xml:space="preserve">
+    <value>Tipo di dati della colonna non supportato</value>
+  </data>
+  <data name="-1602" xml:space="preserve">
+    <value>Il valore della proprietà OracleCommand.BindByName deve essere lo stesso per ciascun comando in OracleDataAdapter</value>
+  </data>
+  <data name="-1601" xml:space="preserve">
+    <value>Tipo non supportato specificato per il mapping di tipo sicuro</value>
+  </data>
+  <data name="-1600" xml:space="preserve">
+    <value>Il set dei risultati corrente è forward-only</value>
+  </data>
+  <data name="-4000" xml:space="preserve">
+    <value>La versione del database TimesTen è minore della versione minima richiesta {0}.</value>
+  </data>
+  <data name="-3100" xml:space="preserve">
+    <value>Impossibile mappare il carattere Oracle in carattere Unicode</value>
+  </data>
+  <data name="-3101" xml:space="preserve">
+    <value>Impossibile mappare il carattere Unicode in carattere Oracle</value>
+  </data>
+  <data name="-3000" xml:space="preserve">
+    <value>Errore interno del provider di dati</value>
+  </data>
+  <data name="-3508" xml:space="preserve">
+    <value>ONS: {0} : {1} non esiste.</value>
+  </data>
+  <data name="-3506" xml:space="preserve">
+    <value>ONS: nessuna lista di nodi configurata</value>
+  </data>
+  <data name="-3507" xml:space="preserve">
+    <value>ONS: nessun voce di porta trovata nel file di configurazione </value>
+  </data>
+  <data name="-3504" xml:space="preserve">
+    <value>ONS: timeout della richiesta di sottoscrizione dopo {0} millisecondi. Causa possibile: OPMN non in esecuzione, possibile esecuzione di OPMN con valori di porta duplicati in una ORACLE_HOME alternativa oppure configurazione di OPMN errata.</value>
+  </data>
+  <data name="-3505" xml:space="preserve">
+    <value>ONS: sottoscrizione non riuscita per una causa sconosciuta</value>
+  </data>
+  <data name="-3502" xml:space="preserve">
+    <value>ONS: {0}: formato dei nodi non valido (previsto 'host:porta') nella configurazione ONS fornita: {1}</value>
+  </data>
+  <data name="-3503" xml:space="preserve">
+    <value>ONS: {0}: errore durante la derivazione dei nodi server dalla configurazione:{1}</value>
+  </data>
+  <data name="-3500" xml:space="preserve">
+    <value>ONS: {0}: errore di analisi irreversibile della lista host:porta: {1}</value>
+  </data>
+  <data name="-3501" xml:space="preserve">
+    <value>ONS: {0}: nessun valore host:porta valido: {1}</value>
+  </data>
+  <data name="-6800" xml:space="preserve">
+    <value>Denominazione di rete: non è stato rilevato o configurato alcun server LDAP</value>
+  </data>
+  <data name="-6503" xml:space="preserve">
+    <value>Libreria di rete: gli invii da OraBuf devono avere almeno un segmento di dati</value>
+  </data>
+  <data name="-6502" xml:space="preserve">
+    <value>Libreria di rete: overflow della dimensione di OraBuf</value>
+  </data>
+  <data name="-6501" xml:space="preserve">
+    <value>Libreria di rete: i segmenti OraBuf devono aumentare in modo monotono</value>
+  </data>
+  <data name="-6500" xml:space="preserve">
+    <value>Libreria di rete: stringa di connessione TNS mancante</value>
+  </data>
+  <data name="-6403" xml:space="preserve">
+    <value>Trasporto di rete: errore di connessione all'indirizzo di trasporto TCP</value>
+  </data>
+  <data name="-6400" xml:space="preserve">
+    <value>Trasporto di rete: errore SSL durante l'analisi della posizione del wallet</value>
+  </data>
+  <data name="-6309" xml:space="preserve">
+    <value>Servizi nativi: nome driver non valido</value>
+  </data>
+  <data name="-6308" xml:space="preserve">
+    <value>Servizi nativi: inizializzazione della classe di servizi non riuscita</value>
+  </data>
+  <data name="-6307" xml:space="preserve">
+    <value>Servizi nativi: ricevuto uno stato di autenticazione NA non valido</value>
+  </data>
+  <data name="-6306" xml:space="preserve">
+    <value>Servizi nativi: ricevuto uno stato di supervisore NA non valido</value>
+  </data>
+  <data name="-6314" xml:space="preserve">
+    <value>Servizi nativi: tipo di pacchetto NA imprevisto</value>
+  </data>
+  <data name="-6310" xml:space="preserve">
+    <value>Servizi nativi: errore dell'intestazione dell'array (errore magic o di tipo)</value>
+  </data>
+  <data name="-6312" xml:space="preserve">
+    <value>Servizi nativi: lunghezza del tipo di pacchetto NA non valida</value>
+  </data>
+  <data name="-6313" xml:space="preserve">
+    <value>Servizi nativi: tipo di pacchetto NA non valido</value>
+  </data>
+  <data name="-6329" xml:space="preserve">
+    <value>Servizi nativi: pacchetto SSPI di autenticazione NTS non valido</value>
+  </data>
+  <data name="-6328" xml:space="preserve">
+    <value>Servizi nativi: errore del protocollo SSPI di autenticazione NTS</value>
+  </data>
+  <data name="-6321" xml:space="preserve">
+    <value>Servizi nativi: servizi NA non incompleti dal server</value>
+  </data>
+  <data name="-6320" xml:space="preserve">
+    <value>Servizi nativi: ricevuto servizio NA non valido dal server</value>
+  </data>
+  <data name="-6330" xml:space="preserve">
+    <value>Kerberos5 NA: errore dell'handshake di autenticazione allo stadio: %s</value>
+  </data>
+  <data name="-6331" xml:space="preserve">
+    <value>Kerberos5 NTS: errore dell'handshake di autenticazione allo stadio: %s</value>
+  </data>
+  <data name="-6002" xml:space="preserve">
+    <value>Comunicazione Oracle: tentativo di risposta senza aver stabilito un endpoint di ascolto</value>
+  </data>
+  <data name="-6000" xml:space="preserve">
+    <value>Comunicazione Oracle: tentativo di reimpostazione mentre non era attiva la modalità Break/Reset</value>
+  </data>
+  <data name="-6001" xml:space="preserve">
+    <value>Comunicazione Oracle: connessione al server non riuscita o analisi della stringa di connessione non riuscita</value>
+  </data>
+  <data name="-5001" xml:space="preserve">
+    <value>Nessuna chiave primaria definita per la tabella o per la vista. L'entità è di sola lettura.</value>
+  </data>
+  <data name="-5000" xml:space="preserve">
+    <value>Le funzioni Niladic non possono contenere parametri</value>
+  </data>
+  <data name="-5002" xml:space="preserve">
+    <value>È possibile richiamare questa funzione solo da LINQ a entità</value>
+  </data>
+  <data name="-7502" xml:space="preserve">
+    <value>Impossibile impostare la proprietà {0} quando la connessione è aperta</value>
+  </data>
+  <data name="-7503" xml:space="preserve">
+    <value>Impossibile impostare la proprietà {0} quando la connessione è chiusa</value>
+  </data>
+  <data name="-7500" xml:space="preserve">
+    <value>Per usare la funzione {1} è necessaria la versione {0} o successiva del database Oracle</value>
+  </data>
+  <data name="-7501" xml:space="preserve">
+    <value>Impostare la proprietà {0} se è impostata la proprietà {1}</value>
+  </data>
+  <data name="-7504" xml:space="preserve">
+    <value>È possibile accedere alla proprietà {0} solo con la versione 2.0 o successiva</value>
+  </data>
+  <data name="-7505" xml:space="preserve">
+    <value>Impossibile stabilire la connessione richiesta.</value>
+  </data>
+  <data name="-7601" xml:space="preserve">
+    <value>La proprietà {0} è supportata solo per {1}</value>
+  </data>
+  <data name="-7600" xml:space="preserve">
+    <value>La lunghezza [{0}] per il tag sessione supera il limite MAX consentito</value>
+  </data>
+  <data name="-7100" xml:space="preserve">
+    <value>XmlType di memoria {0} non supportato nella versione {1} del database Oracle.</value>
+  </data>
+  <data name="-7101" xml:space="preserve">
+    <value>Errore interno di decodifica lato client XMLType: [{0}], [{1}]</value>
+  </data>
+  <data name="-7001" xml:space="preserve">
+    <value>{0} mancante nella stringa di connessione</value>
+  </data>
+  <data name="-7000" xml:space="preserve">
+    <value>{0} non deve essere nullo</value>
+  </data>
+  <data name="16550" xml:space="preserve">
+    <value>risultato troncato</value>
+  </data>
+  <data name="12614" xml:space="preserve">
+    <value>Sessione di rete: trasporto non connesso al server</value>
+  </data>
+  <data name="12618" xml:space="preserve">
+    <value>Sessione di rete: versione NS non valida</value>
+  </data>
+  <data name="12649" xml:space="preserve">
+    <value>Servizi nativi: cifratura o algoritmo di integrità dei dati sconosciuto</value>
+  </data>
+  <data name="12637" xml:space="preserve">
+    <value>Servizi nativi: errore di ricezione del pacchetto</value>
+  </data>
+  <data name="12521" xml:space="preserve">
+    <value>TNS: il listener non è attualmente a conoscenza dell'istanza richiesta nel descrittore di connessione</value>
+  </data>
+  <data name="12520" xml:space="preserve">
+    <value>TNS: il listener non ha trovato un handler disponibile per il tipo di server richiesto</value>
+  </data>
+  <data name="12523" xml:space="preserve">
+    <value>TNS: il listener non ha trovato un'istanza appropriata per la connessione client</value>
+  </data>
+  <data name="12522" xml:space="preserve">
+    <value>TNS: il listener non ha trovato un'istanza disponibile con il valore INSTANCE_ROLE specificato</value>
+  </data>
+  <data name="12525" xml:space="preserve">
+    <value>TNS: il listener non ha ricevuto la richiesta del client nel tempo consentito</value>
+  </data>
+  <data name="12524" xml:space="preserve">
+    <value>TNS:il listener non ha risolto HANDLER_NAME fornito nel descrittore di connessione</value>
+  </data>
+  <data name="12527" xml:space="preserve">
+    <value>TNS: listener: tutte le istanze sono in modalità limitata o stanno bloccando le nuove connessioni</value>
+  </data>
+  <data name="12526" xml:space="preserve">
+    <value>TNS: listener: tutte le istanze appropriate sono in modalità limitata</value>
+  </data>
+  <data name="12529" xml:space="preserve">
+    <value>TNS: richiesta di connessione rifiutata in base alle regole di filtro correnti</value>
+  </data>
+  <data name="12528" xml:space="preserve">
+    <value>TNS: listener: tutte le istanze appropriate stanno bloccando le nuove connessioni</value>
+  </data>
+  <data name="12532" xml:space="preserve">
+    <value>Sessione di rete: argomenti non validi</value>
+  </data>
+  <data name="12533" xml:space="preserve">
+    <value>Sessione di rete: errore di sintassi dell'indirizzo di trasporto di connessione</value>
+  </data>
+  <data name="12537" xml:space="preserve">
+    <value>Sessione di rete: fine del file</value>
+  </data>
+  <data name="12538" xml:space="preserve">
+    <value>Sessione di rete: specifica del protocollo di trasporto non valida</value>
+  </data>
+  <data name="12539" xml:space="preserve">
+    <value>Sessione di rete: dimensione del pacchetto NS non valida (possibile pacchetto di contrassegno)</value>
+  </data>
+  <data name="12502" xml:space="preserve">
+    <value>TNS: il listener non ha ricevuto CONNECT_DATA dal client</value>
+  </data>
+  <data name="12500" xml:space="preserve">
+    <value>TNS: il listener non è riuscito ad avviare un processo server dedicato</value>
+  </data>
+  <data name="12505" xml:space="preserve">
+    <value>TNS: il listener non è attualmente a conoscenza del SID fornito nel descrittore di connessione</value>
+  </data>
+  <data name="12504" xml:space="preserve">
+    <value>TNS: al listener non è stato assegnato SERVICE_NAME in CONNECT_DATA</value>
+  </data>
+  <data name="12509" xml:space="preserve">
+    <value>TNS: il listener non è riuscito a reindirizzare il client all'handler del servizio</value>
+  </data>
+  <data name="12508" xml:space="preserve">
+    <value>TNS: il listener non è riuscito a risolvere il COMANDO assegnato</value>
+  </data>
+  <data name="12513" xml:space="preserve">
+    <value>TNS: handler servizio trovato ma è registrato per un diverso protocollo</value>
+  </data>
+  <data name="12510" xml:space="preserve">
+    <value>TNS: database temporaneamente privo di risorse per gestire la richiesta</value>
+  </data>
+  <data name="12511" xml:space="preserve">
+    <value>TNS: handler servizio trovato ma non accetta connessioni</value>
+  </data>
+  <data name="12516" xml:space="preserve">
+    <value>TNS: il listener non ha trovato un handler disponibile con uno stack di protocollo corrispondente</value>
+  </data>
+  <data name="12514" xml:space="preserve">
+    <value>TNS: il listener non è attualmente a conoscenza del servizio richiesto nel descrittore di connessione</value>
+  </data>
+  <data name="12515" xml:space="preserve">
+    <value>TNS: il listener non ha trovato un handler per questa presentazione</value>
+  </data>
+  <data name="12518" xml:space="preserve">
+    <value>TNS: il listener non è riuscito a rilasciare la connessione del client</value>
+  </data>
+  <data name="12519" xml:space="preserve">
+    <value>TNS: non è stato trovato alcun handler appropriato al servizio</value>
+  </data>
+  <data name="12566" xml:space="preserve">
+    <value>Sessione di rete: ricevuto pacchetto NS sconosciuto o in formato errato</value>
+  </data>
+  <data name="12570" xml:space="preserve">
+    <value>Sessione di rete: errore imprevisto di lettura del pacchetto</value>
+  </data>
+  <data name="12545" xml:space="preserve">
+    <value>Trasporto di rete: impossibile risolvere il nome host di connessione</value>
+  </data>
+  <data name="12541" xml:space="preserve">
+    <value>TNS: nessun listener</value>
+  </data>
+  <data name="12550" xml:space="preserve">
+    <value>Sessione di rete: errore di sintassi per l'analisi dell'indirizzo di connessione</value>
+  </data>
+  <data name="12592" xml:space="preserve">
+    <value>Sessione di rete: formato del pacchetto NS non valido (possibile pacchetto di contrassegno)</value>
+  </data>
+  <data name="12154" xml:space="preserve">
+    <value>TNS: impossibile risolvere l'identificativo di connessione specificato</value>
+  </data>
+  <data name="13412" xml:space="preserve">
+    <value>Parametro di scala non valido</value>
+  </data>
+  <data name="13154" xml:space="preserve">
+    <value>Precisione specificata non valida</value>
+  </data>
+  <data name="24344" xml:space="preserve">
+    <value>successo con l'errore di compilazione</value>
+  </data>
+  <data name="24347" xml:space="preserve">
+    <value>Avvertenza: colonna NULL in una funzione aggregata</value>
+  </data>
+  <data name="24348" xml:space="preserve">
+    <value>Operazione Update o Delete senza Where</value>
+  </data>
+  <data name="24365" xml:space="preserve">
+    <value>errore di conversione del carattere</value>
+  </data>
+  <data name="24369" xml:space="preserve">
+    <value>Callback richiesti non registrati per uno o più handle di associazione</value>
+  </data>
+  <data name="24439" xml:space="preserve">
+    <value>completato con avvertenza di compilazione PLSQL</value>
+  </data>
+  <data name="22053" xml:space="preserve">
+    <value>errore di overflow</value>
+  </data>
+  <data name="28041" xml:space="preserve">
+    <value>Errore interno del protocollo di autenticazione</value>
+  </data>
+  <data name="28150" xml:space="preserve">
+    <value>Proxy non autorizzato a connettersi come client</value>
+  </data>
+  <data name="29973" xml:space="preserve">
+    <value>Query o operazione non supportata durante la registrazione della notifica di modifica</value>
+  </data>
+  <data name="29003" xml:space="preserve">
+    <value>Il trasporto SSL ha individuato un certificato server non corrispondente.</value>
+  </data>
+  <data name="38802" xml:space="preserve">
+    <value>edizione non esistente</value>
+  </data>
+  <data name="-11" xml:space="preserve">
+    <value>Il provider non è compatibile con la versione di Oracle Client</value>
+  </data>
+  <data name="-10" xml:space="preserve">
+    <value>Impossibile allocare memoria</value>
+  </data>
+  <data name="-12" xml:space="preserve">
+    <value>È stato rilevato un errore ORA-{0}</value>
+  </data>
+  <data name="542" xml:space="preserve">
+    <value>Errore durante l'handshake SSL</value>
+  </data>
+  <data name="115" xml:space="preserve">
+    <value>connessione rifiutata; la tabella di connessione di invio è piena</value>
+  </data>
+  <data name="351" xml:space="preserve">
+    <value>Libreria di rete: fine della stringa prematura per nome-valore</value>
+  </data>
+  <data name="303" xml:space="preserve">
+    <value>Libreria di rete: errore di sintassi nome-valore</value>
+  </data>
+  <data name="1017" xml:space="preserve">
+    <value>nome utente/password non validi; connessione rifiutata</value>
+  </data>
+  <data name="1013" xml:space="preserve">
+    <value>l'utente ha richiesto di annullare l'operazione corrente</value>
+  </data>
+  <data name="1005" xml:space="preserve">
+    <value>password non introdotta: connessione rifiutata</value>
+  </data>
+  <data name="1841" xml:space="preserve">
+    <value>l'anno (completo) deve essere compreso tra -4713 e +9999, ed essere diverso da 0</value>
+  </data>
+  <data name="1878" xml:space="preserve">
+    <value>campo specificato non trovato in datetime o interval</value>
+  </data>
+  <data name="3134" xml:space="preserve">
+    <value>Le connessioni a questa versione del server non sono più supportate.</value>
+  </data>
+  <data name="3135" xml:space="preserve">
+    <value>Connessione interrotta</value>
+  </data>
+  <data name="3136" xml:space="preserve">
+    <value>Timeout connessione in entrata</value>
+  </data>
+  <data name="3137" xml:space="preserve">
+    <value>Errore interno del protocollo TTC: [%s] [%s] [%s] [%s] [%s] [%s] [%s] [%s]</value>
+  </data>
+  <data name="3130" xml:space="preserve">
+    <value>Richiesto il buffer per la parte successiva da estrarre</value>
+  </data>
+  <data name="3131" xml:space="preserve">
+    <value>Fornito buffer non valido per la parte successiva</value>
+  </data>
+  <data name="3133" xml:space="preserve">
+    <value>Errore di funzione piggyback</value>
+  </data>
+  <data name="3116" xml:space="preserve">
+    <value>Lunghezza del buffer non valida passata alla routine di conversione</value>
+  </data>
+  <data name="3114" xml:space="preserve">
+    <value>Non connesso a ORACLE</value>
+  </data>
+  <data name="3113" xml:space="preserve">
+    <value>Fine del file sul canale di comunicazione</value>
+  </data>
+  <data name="3111" xml:space="preserve">
+    <value>Interruzione ricevuta sul canale di comunicazione</value>
+  </data>
+  <data name="3125" xml:space="preserve">
+    <value>Violazione del protocollo client-server</value>
+  </data>
+  <data name="3124" xml:space="preserve">
+    <value>Errore interno two-task</value>
+  </data>
+  <data name="3127" xml:space="preserve">
+    <value>Fino a quando l'operazione attiva non termina, non saranno consentite nuove operazioni.</value>
+  </data>
+  <data name="3120" xml:space="preserve">
+    <value>Routine di conversione two-task: overflow numero intero</value>
+  </data>
+  <data name="3129" xml:space="preserve">
+    <value>Richiesta parte successiva da inserire</value>
+  </data>
+  <data name="3107" xml:space="preserve">
+    <value>Underflow del buffer Oranet</value>
+  </data>
+  <data name="3106" xml:space="preserve">
+    <value>Errore irrimediabile del protocollo di comunicazione 'two-task'</value>
+  </data>
+  <data name="3105" xml:space="preserve">
+    <value>Errore di protocollo interno</value>
+  </data>
+  <data name="3109" xml:space="preserve">
+    <value>Overflow della capacità del buffer Oranet</value>
+  </data>
+</root>

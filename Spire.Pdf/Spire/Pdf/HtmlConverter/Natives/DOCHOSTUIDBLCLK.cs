@@ -1,0 +1,15 @@
+﻿using System;
+
+namespace Spire.Pdf.HtmlConverter.Natives
+{
+	// Token: 0x02000DCE RID: 3534
+	internal enum DOCHOSTUIDBLCLK
+	{
+		// Token: 0x0400531C RID: 21276
+		DOCHOSTUIDBLCLK_DEFAULT,
+		// Token: 0x0400531D RID: 21277
+		DOCHOSTUIDBLCLK_SHOWPROPERTIES,
+		// Token: 0x0400531E RID: 21278
+		DOCHOSTUIDBLCLK_SHOWCODE
+	}
+}

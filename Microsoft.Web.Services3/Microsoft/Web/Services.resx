@@ -1,0 +1,2305 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Cryptography_Xml_SignatureMethodRequired" xml:space="preserve">
+    <value>A signature method is required.</value>
+  </data>
+  <data name="MessageProcessingTerminatedByFilter" xml:space="preserve">
+    <value>Processing of the message was terminated by SOAP filter {0}</value>
+  </data>
+  <data name="Cryptography_Xml_SelfReferenceRequiresContext" xml:space="preserve">
+    <value>An XmlDocument context is required to resolve the Reference URI {0}.</value>
+  </data>
+  <data name="SignatureTokenRequirementCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: signature token is not of the required type</value>
+  </data>
+  <data name="Cryptography_Xml_TransformIncorrectInputType" xml:space="preserve">
+    <value>The input type was not valid for this transform.</value>
+  </data>
+  <data name="ProtectionOrderCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: protection order requirement is not satisfied</value>
+  </data>
+  <data name="unsafe_UnableToFreeKerbCredHandle" xml:space="preserve">
+    <value>The credential handle for the Kerberos token could not be released. UnableToFreeKerbCredHandle returned {0}.</value>
+  </data>
+  <data name="WSE2420" xml:space="preserve">
+    <value>WSE2420: Key material is missing.</value>
+  </data>
+  <data name="WSE2421" xml:space="preserve">
+    <value>WSE2421: Failed to recover the key material of the token.</value>
+  </data>
+  <data name="WSE2422" xml:space="preserve">
+    <value>WSE2422: Failed to recover the lifetime of the token.</value>
+  </data>
+  <data name="WSE2423" xml:space="preserve">
+    <value>WSE2423: Key element does not contain any key material.</value>
+  </data>
+  <data name="WSE2424" xml:space="preserve">
+    <value>WSE2424: The securityToken argument was not of type {0}.</value>
+  </data>
+  <data name="WSE2427" xml:space="preserve">
+    <value>WSE2427: Duplicate Security Token Identifier.</value>
+  </data>
+  <data name="WSE2428" xml:space="preserve">
+    <value>WSE2428: Security Token has an invalid Identifier.</value>
+  </data>
+  <data name="WSE2429" xml:space="preserve">
+    <value>WSE2429: Security Token has an invalid Identifier.</value>
+  </data>
+  <data name="WSE2402" xml:space="preserve">
+    <value>WSE2402: Key size is not valid.</value>
+  </data>
+  <data name="WSE2403" xml:space="preserve">
+    <value>WSE2403: KeyBytes size is not valid.</value>
+  </data>
+  <data name="WSE2400" xml:space="preserve">
+    <value>WSE2400: The key to be unwrapped has invalid size.</value>
+  </data>
+  <data name="WSE2401" xml:space="preserve">
+    <value>WSE2401: The key to be wrapped has invalid size.</value>
+  </data>
+  <data name="WSE2407" xml:space="preserve">
+    <value>WSE2407: Cannot set the principal for a token: set the BaseToken principal instead.</value>
+  </data>
+  <data name="WSE2404" xml:space="preserve">
+    <value>WSE2404: DerivedKeyToken must be derived from a SecurityToken type.</value>
+  </data>
+  <data name="WSE2408" xml:space="preserve">
+    <value>WSE2408: IssuedTokenCache should be flushed. It has reached its capacity.</value>
+  </data>
+  <data name="WSE2409" xml:space="preserve">
+    <value>WSE2409: The token can not be cached because it doesn't have either internal reference or external reference.</value>
+  </data>
+  <data name="WSE2430" xml:space="preserve">
+    <value>WSE2430: Security Token has an invalid Identifier.</value>
+  </data>
+  <data name="WSE2439" xml:space="preserve">
+    <value>WSE2439: The incoming Username token must contain both nonce and creation time if the password was sent in hash.</value>
+  </data>
+  <data name="WSE2464" xml:space="preserve">
+    <value>WSE2464: The input type is not supported.</value>
+  </data>
+  <data name="WSE2465" xml:space="preserve">
+    <value>WSE2465: The output type is not supported.</value>
+  </data>
+  <data name="WSE2466" xml:space="preserve">
+    <value>WSE2466: The input is invalid because it is not an Xml document nor an Xml node list.</value>
+  </data>
+  <data name="WSE2467" xml:space="preserve">
+    <value>WSE2467: The input type must be derived from Stream class.</value>
+  </data>
+  <data name="WSE2460" xml:space="preserve">
+    <value>WSE2460: Invalid Reader State.</value>
+  </data>
+  <data name="WSE2461" xml:space="preserve">
+    <value>WSE2461: Unexpected EOF From Reader.</value>
+  </data>
+  <data name="WSE2462" xml:space="preserve">
+    <value>WSE2462: Unsupported node type in Reader.</value>
+  </data>
+  <data name="WSE2463" xml:space="preserve">
+    <value>WSE2463: The input is invalid because it is not a stream, an Xml document or an Xml node list.</value>
+  </data>
+  <data name="WSE2468" xml:space="preserve">
+    <value>WSE2468: The input object must be either XmlDocument, XmlElement, XmlReader, XmlNodeList or Stream.</value>
+  </data>
+  <data name="WSE2469" xml:space="preserve">
+    <value>WSE2469: Collection contains objects that are not SecurityTokens</value>
+  </data>
+  <data name="WSE2412" xml:space="preserve">
+    <value>WSE2412: Key already established.</value>
+  </data>
+  <data name="WSE2411" xml:space="preserve">
+    <value>WSE2411: Cannot set the principal for a Kerberos token.</value>
+  </data>
+  <data name="WSE2410" xml:space="preserve">
+    <value>WSE2410: The KerberosToken only doesn't support Delegation. Use Impersonation if you want to use windows constrained delegation.</value>
+  </data>
+  <data name="WSE2417" xml:space="preserve">
+    <value>WSE2417: Can only cancel a security context token.</value>
+  </data>
+  <data name="WSE2416" xml:space="preserve">
+    <value>WSE2416: Service token cannot be reset.</value>
+  </data>
+  <data name="WSE2415" xml:space="preserve">
+    <value>WSE2415: Service token must support data encryption.</value>
+  </data>
+  <data name="WSE2419" xml:space="preserve">
+    <value>WSE2419: The encoded token info has an unknown format.</value>
+  </data>
+  <data name="WSE2418" xml:space="preserve">
+    <value>WSE2418: The encoded token info has an unknown format.</value>
+  </data>
+  <data name="WSE2447" xml:space="preserve">
+    <value>WSE2447: The securityToken argument was not of type {0}.</value>
+  </data>
+  <data name="WSE2442" xml:space="preserve">
+    <value>WSE2442: Incorrect Token Type.</value>
+  </data>
+  <data name="WSE2443" xml:space="preserve">
+    <value>WSE2443: Password must exist to call LogonUser.</value>
+  </data>
+  <data name="WSE2457" xml:space="preserve">
+    <value>WSE2457: Node to be compared to is not an XmlNode Type.</value>
+  </data>
+  <data name="WSE2456" xml:space="preserve">
+    <value>WSE2456: Node to be compared to is not an XmlNode Type.</value>
+  </data>
+  <data name="WSE2455" xml:space="preserve">
+    <value>WSE2455: Input object is not an AttributeEntry.</value>
+  </data>
+  <data name="WSE2454" xml:space="preserve">
+    <value>WSE2454: Input object is not an AttributeEntry.</value>
+  </data>
+  <data name="WSE2459" xml:space="preserve">
+    <value>WSE2459: Unable to find prefix: {0} in element: {1}.</value>
+  </data>
+  <data name="WSE2458" xml:space="preserve">
+    <value>WSE2458: Node to be compared to is not an XmlNode Type.</value>
+  </data>
+  <data name="WSE2340" xml:space="preserve">
+    <value>WSE2340: External references are not supported.</value>
+  </data>
+  <data name="WSE2345" xml:space="preserve">
+    <value>WSE2345: Cannot do hashing while transforming.</value>
+  </data>
+  <data name="WSE2347" xml:space="preserve">
+    <value>WSE2347: Transform chain is empty.</value>
+  </data>
+  <data name="WSE2346" xml:space="preserve">
+    <value>WSE2346: Transform chain is empty.</value>
+  </data>
+  <data name="WSE2349" xml:space="preserve">
+    <value>WSE2349: Incorrect size for key material.</value>
+  </data>
+  <data name="WSE2348" xml:space="preserve">
+    <value>WSE2348: Store location specified in the configuration is not valid.</value>
+  </data>
+  <data name="WSE2350" xml:space="preserve">
+    <value>WSE2350: Key Type. is not valid</value>
+  </data>
+  <data name="WSE2351" xml:space="preserve">
+    <value>WSE2351: Incorrect size for key material, expected {0} bytes.</value>
+  </data>
+  <data name="WSE2352" xml:space="preserve">
+    <value>WSE2352: Signature Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2353" xml:space="preserve">
+    <value>WSE2353: Encryption Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2354" xml:space="preserve">
+    <value>WSE2354: KeyExchange Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2355" xml:space="preserve">
+    <value>WSE2355: Key Size is not valid.</value>
+  </data>
+  <data name="WSE2356" xml:space="preserve">
+    <value>WSE2356: KeyBytes Size is not valid.</value>
+  </data>
+  <data name="WSE2357" xml:space="preserve">
+    <value>WSE2357: Key Size is not valid.</value>
+  </data>
+  <data name="WSE2358" xml:space="preserve">
+    <value>WSE2358: KeyBytes Size is not valid.</value>
+  </data>
+  <data name="WSE2359" xml:space="preserve">
+    <value>WSE2359: Encryption Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2363" xml:space="preserve">
+    <value>WSE2363: Key Size is not valid.</value>
+  </data>
+  <data name="WSE2362" xml:space="preserve">
+    <value>WSE2362: KeyBytes Size is not valid.</value>
+  </data>
+  <data name="WSE2361" xml:space="preserve">
+    <value>WSE2361: Key Size is not valid.</value>
+  </data>
+  <data name="WSE2360" xml:space="preserve">
+    <value>WSE2360: KeyExchange Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2367" xml:space="preserve">
+    <value>WSE2367: Key Size is not valid.</value>
+  </data>
+  <data name="WSE2366" xml:space="preserve">
+    <value>WSE2366: KeyExchange Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2365" xml:space="preserve">
+    <value>WSE2365: Encryption Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2364" xml:space="preserve">
+    <value>WSE2364: KeyBytes Size is not valid.</value>
+  </data>
+  <data name="WSE2369" xml:space="preserve">
+    <value>WSE2369: Key Size is not valid.</value>
+  </data>
+  <data name="WSE2368" xml:space="preserve">
+    <value>WSE2368: KeyBytes Size is not valid.</value>
+  </data>
+  <data name="WSE2373" xml:space="preserve">
+    <value>WSE2373: The key size is invalid.</value>
+  </data>
+  <data name="WSE2370" xml:space="preserve">
+    <value>WSE2370: KeyBytes Size is not valid.</value>
+  </data>
+  <data name="WSE2371" xml:space="preserve">
+    <value>WSE2371: The key to be unwrapped failed the checksum test.</value>
+  </data>
+  <data name="WSE2376" xml:space="preserve">
+    <value>WSE2376: Failed to create Symmetric EncryptionFormatter named {0}.</value>
+  </data>
+  <data name="WSE2377" xml:space="preserve">
+    <value>WSE2377: Failed to create Symmetric EncryptionFormatter named {0}.</value>
+  </data>
+  <data name="WSE2375" xml:space="preserve">
+    <value>WSE2375: Unsupported DefaultSessionKeyAlgorithm value.</value>
+  </data>
+  <data name="WSE2378" xml:space="preserve">
+    <value>WSE2378: Explicit parameters are not supported.</value>
+  </data>
+  <data name="WSE2379" xml:space="preserve">
+    <value>WSE2379: The specified KeyAlgorithm name is not recognized: {0}.</value>
+  </data>
+  <data name="WSE2304" xml:space="preserve">
+    <value>WSE2304: The request message does not contain a valid RequestSecurityToken element.</value>
+  </data>
+  <data name="WSE2307" xml:space="preserve">
+    <value>WSE2307: Request for issuing a security token is not supported.</value>
+  </data>
+  <data name="WSE2301" xml:space="preserve">
+    <value>WSE2301: Cannot override SecurityToken ValueType.</value>
+  </data>
+  <data name="WSE2300" xml:space="preserve">
+    <value>WSE2300: Cannot override SecurityToken identifier.</value>
+  </data>
+  <data name="WSE2302" xml:space="preserve">
+    <value>WSE2302: Request for canceling a security token is not supported.</value>
+  </data>
+  <data name="WSE2314" xml:space="preserve">
+    <value>WSE2314: Request for renewing a security token is not supported.</value>
+  </data>
+  <data name="WSE2316" xml:space="preserve">
+    <value>WSE2316: The request message does not contain a valid RequestSecurityToken element.</value>
+  </data>
+  <data name="WSE2310" xml:space="preserve">
+    <value>WSE2310: The request message does not contain a valid RequestSecurityToken element.</value>
+  </data>
+  <data name="WSE2312" xml:space="preserve">
+    <value>WSE2312: The request message does not contain a valid RequestSecurityTokenResponse element.</value>
+  </data>
+  <data name="WSE2319" xml:space="preserve">
+    <value>WSE2319: The request message does not contain a valid RequestSecurityTokenResponse element.</value>
+  </data>
+  <data name="WSE2326" xml:space="preserve">
+    <value>WSE2326: The request message does not contain a valid RequestSecurityTokenResponse element.</value>
+  </data>
+  <data name="WSE2324" xml:space="preserve">
+    <value>WSE2324: The request message does not contain a valid RequestSecurityToken element.</value>
+  </data>
+  <data name="WSE2321" xml:space="preserve">
+    <value>WSE2321: Request for validating a security token is not supported.</value>
+  </data>
+  <data name="WSE2330" xml:space="preserve">
+    <value>WSE2330: The incoming message contains a RequestType which is not supported: {0}.</value>
+  </data>
+  <data name="WSE2339" xml:space="preserve">
+    <value>WSE2339: Duplicate Signature confirmation element.</value>
+  </data>
+  <data name="WSE2389" xml:space="preserve">
+    <value>WSE2389: Cryptography_InvalidOID.</value>
+  </data>
+  <data name="WSE2388" xml:space="preserve">
+    <value>WSE2388: Key Type is not valid.</value>
+  </data>
+  <data name="WSE2385" xml:space="preserve">
+    <value>WSE2385: Incorrect Key Type.</value>
+  </data>
+  <data name="WSE2384" xml:space="preserve">
+    <value>WSE2384: Incorrect Key Type.</value>
+  </data>
+  <data name="WSE2387" xml:space="preserve">
+    <value>WSE2387: OAEP Parameterization is not supported.</value>
+  </data>
+  <data name="WSE2386" xml:space="preserve">
+    <value>WSE2386: KeyExchange Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2381" xml:space="preserve">
+    <value>WSE2381: Encryption Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2380" xml:space="preserve">
+    <value>WSE2380: The PSHA1 algorithm can't seek backward.</value>
+  </data>
+  <data name="WSE2383" xml:space="preserve">
+    <value>WSE2383: KeyExchange Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2382" xml:space="preserve">
+    <value>WSE2382: Key Type is not valid.</value>
+  </data>
+  <data name="WSE2398" xml:space="preserve">
+    <value>WSE2398: Key size is not valid.</value>
+  </data>
+  <data name="WSE2399" xml:space="preserve">
+    <value>WSE2399: KeyBytes size is not valid.</value>
+  </data>
+  <data name="WSE2394" xml:space="preserve">
+    <value>WSE2394: Incorrect size for key material.</value>
+  </data>
+  <data name="WSE2395" xml:space="preserve">
+    <value>WSE2395: Value specified is a known weak TripleDES key.</value>
+  </data>
+  <data name="WSE2396" xml:space="preserve">
+    <value>WSE2396: KeyExchange Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2397" xml:space="preserve">
+    <value>WSE2397: Signature Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2390" xml:space="preserve">
+    <value>WSE2390: Cryptography_InvalidOID.</value>
+  </data>
+  <data name="WSE2391" xml:space="preserve">
+    <value>WSE2391: Encryption Formatter load failed for algorithm {0}.</value>
+  </data>
+  <data name="WSE2392" xml:space="preserve">
+    <value>WSE2392: Incorrect size for key material.</value>
+  </data>
+  <data name="WSE2393" xml:space="preserve">
+    <value>WSE2393: Key Type is not valid.</value>
+  </data>
+  <data name="WSE2242" xml:space="preserve">
+    <value>WSE2242: Failed to retrieve a token to cancel from RequestSecurityToken.</value>
+  </data>
+  <data name="WSE2243" xml:space="preserve">
+    <value>WSE2243: Failed to retrieve RequestSecurityToken.</value>
+  </data>
+  <data name="WSE2244" xml:space="preserve">
+    <value>WSE2244: Only support SecurityTokenServiceAsyncResult type.</value>
+  </data>
+  <data name="WSE2246" xml:space="preserve">
+    <value>WSE2246: Failed to retrieve RequestSecurityToken.</value>
+  </data>
+  <data name="WSE2247" xml:space="preserve">
+    <value>WSE2247: Only support SecurityTokenServiceAsyncResult type.</value>
+  </data>
+  <data name="WSE2248" xml:space="preserve">
+    <value>WSE2248: The expiration time must not be in the past at the construction of a Lifetime object.</value>
+  </data>
+  <data name="WSE2249" xml:space="preserve">
+    <value>WSE2249: The expiration time must not be prior to the creation time at the construction of a Lifetime object.</value>
+  </data>
+  <data name="WSE2268" xml:space="preserve">
+    <value>WSE2268: The message does not contain a valid request.</value>
+  </data>
+  <data name="WSE2251" xml:space="preserve">
+    <value>WSE2251: &lt;Expires&gt; element is referring to a date time that is earlier than the created date time. Created: .</value>
+  </data>
+  <data name="WSE2255" xml:space="preserve">
+    <value>WSE2255: The cancel operation must be signed.</value>
+  </data>
+  <data name="WSE2254" xml:space="preserve">
+    <value>WSE2254: RequestedSecurityToken can only have one child node.</value>
+  </data>
+  <data name="WSE2257" xml:space="preserve">
+    <value>WSE2257: The cancel operation must be signed.</value>
+  </data>
+  <data name="WSE2256" xml:space="preserve">
+    <value>WSE2256: Protection requirements not satisfied.</value>
+  </data>
+  <data name="WSE2204" xml:space="preserve">
+    <value>WSE2204: Cannot write content twice to a stream.</value>
+  </data>
+  <data name="WSE2200" xml:space="preserve">
+    <value>WSE2200: Reset operation cannot be performed before EOF.</value>
+  </data>
+  <data name="WSE2201" xml:space="preserve">
+    <value>WSE2201: The content stream has been read already.</value>
+  </data>
+  <data name="WSE2202" xml:space="preserve">
+    <value>WSE2202: The stream is not in a valid format.</value>
+  </data>
+  <data name="WSE2203" xml:space="preserve">
+    <value>WSE2203: Line length is too Small.</value>
+  </data>
+  <data name="WSE2208" xml:space="preserve">
+    <value>WSE2208: ReadContentAsBase64 and ReadContentAsBinHex method calls cannot be mixed with calls to ReadElementContentAsBase64 and ReadElementContentAsBinHex.</value>
+  </data>
+  <data name="WSE2209" xml:space="preserve">
+    <value>WSE2209: Can't read binary content on non XopContentsNodes.</value>
+  </data>
+  <data name="WSE2273" xml:space="preserve">
+    <value>WSE2273: The message does not contain a valid request.</value>
+  </data>
+  <data name="WSE2275" xml:space="preserve">
+    <value>WSE2275: The message does not contain a valid request.</value>
+  </data>
+  <data name="WSE2226" xml:space="preserve">
+    <value>WSE2226: The input was not a valid {0} element because it contains incorrect Type attribute. It can only be either Element or Content.</value>
+  </data>
+  <data name="WSE2223" xml:space="preserve">
+    <value>WSE2223: Failed to create Symmetric EncryptionFormatter for algorithm .</value>
+  </data>
+  <data name="WSE2215" xml:space="preserve">
+    <value>WSE2215: Object to be compared to is not a Via Type.</value>
+  </data>
+  <data name="WSE2214" xml:space="preserve">
+    <value>WSE2214: A query for referral from the referral cache is not valid.</value>
+  </data>
+  <data name="WSE2217" xml:space="preserve">
+    <value>WSE2217: element is not valid and it needs to be under XmlEncryption namespace and its local name needs to be "CipherData".</value>
+  </data>
+  <data name="WSE2216" xml:space="preserve">
+    <value>WSE2216: element is not valid and it needs to be under referral namespace and its local name needs to be "Via".</value>
+  </data>
+  <data name="WSE2211" xml:space="preserve">
+    <value>WSE2211: Res.GetString(Res.Xml_InvalidOperation).</value>
+  </data>
+  <data name="WSE2210" xml:space="preserve">
+    <value>WSE2210: ReadContentAsBase64 and ReadContentAsBinHex method calls cannot be mixed with calls to ReadElementContentAsBase64 and ReadElementContentAsBinHex.</value>
+  </data>
+  <data name="WSE2213" xml:space="preserve">
+    <value>WSE2213: The method or operation is not implemented.</value>
+  </data>
+  <data name="WSE2212" xml:space="preserve">
+    <value>WSE2212: Res.GetString(Res.Xnr_ResolveEntity).</value>
+  </data>
+  <data name="WSE2219" xml:space="preserve">
+    <value>WSE2219: Security token service is not secure unless a policy is set on it. Please set the policy on the security token service before using it.</value>
+  </data>
+  <data name="WSE2218" xml:space="preserve">
+    <value>WSE2218: Client proxy to the security token service is not secure unless a policy is set on the proxy. Please set the policy before using the proxy.</value>
+  </data>
+  <data name="WSE2238" xml:space="preserve">
+    <value>WSE2238: element has incorrect local name or namespace. The runtime is expecting an EncryptionMethod element.</value>
+  </data>
+  <data name="WSE2288" xml:space="preserve">
+    <value>WSE2288: Failed to retrieve a token to cancel from RequestSecurityToken.</value>
+  </data>
+  <data name="WSE2289" xml:space="preserve">
+    <value>WSE2289: Failed to retrieve RequestSecurityToken.</value>
+  </data>
+  <data name="WSE2284" xml:space="preserve">
+    <value>WSE2284: cancelTarget must support digital signature.</value>
+  </data>
+  <data name="WSE2283" xml:space="preserve">
+    <value>WSE2283: The token to be cancelled must support digital signature.</value>
+  </data>
+  <data name="WSE2299" xml:space="preserve">
+    <value>WSE2299: Cannot override SecurityToken identifier.</value>
+  </data>
+  <data name="WSE2298" xml:space="preserve">
+    <value>WSE2298: Cannot override SecurityToken KeyIdentifier.</value>
+  </data>
+  <data name="WSE2294" xml:space="preserve">
+    <value>WSE2294: Duplicate security elements are not supported.</value>
+  </data>
+  <data name="WSE2297" xml:space="preserve">
+    <value>WSE2297: Cannot override SecurityToken.</value>
+  </data>
+  <data name="WSE2290" xml:space="preserve">
+    <value>WSE2290: Result must be of a SecurityTokenServiceAsyncResult type.</value>
+  </data>
+  <data name="WSE2293" xml:space="preserve">
+    <value>WSE2293: Result must be of a SecurityTokenServiceAsyncResult type.</value>
+  </data>
+  <data name="WSE2292" xml:space="preserve">
+    <value>WSE2292: Failed to retrieve RequestSecurityToken.</value>
+  </data>
+  <data name="WSE2161" xml:space="preserve">
+    <value>WSE2161: Seek.</value>
+  </data>
+  <data name="WSE2160" xml:space="preserve">
+    <value>WSE2160: Position.</value>
+  </data>
+  <data name="WSE2163" xml:space="preserve">
+    <value>WSE2163: MIME header field contains invalid character.</value>
+  </data>
+  <data name="WSE2162" xml:space="preserve">
+    <value>WSE2162: SetLength.</value>
+  </data>
+  <data name="WSE2167" xml:space="preserve">
+    <value>WSE2167: The content type contains an unquoted escape character.</value>
+  </data>
+  <data name="WSE2166" xml:space="preserve">
+    <value>WSE2166: The content type has an incomplete quoted parameter.</value>
+  </data>
+  <data name="WSE2169" xml:space="preserve">
+    <value>WSE2169: Read operation is not supported.</value>
+  </data>
+  <data name="WSE2168" xml:space="preserve">
+    <value>WSE2168: The content type has an illegal base.</value>
+  </data>
+  <data name="WSE2170" xml:space="preserve">
+    <value>WSE2170: Write operation is not supported.</value>
+  </data>
+  <data name="WSE2173" xml:space="preserve">
+    <value>WSE2173: Seek operation is not supported.</value>
+  </data>
+  <data name="WSE2143" xml:space="preserve">
+    <value>WSE2143: Read Failure.</value>
+  </data>
+  <data name="WSE2142" xml:space="preserve">
+    <value>WSE2142: Socket is not connected.</value>
+  </data>
+  <data name="WSE2141" xml:space="preserve">
+    <value>WSE2141: Listener is already started.</value>
+  </data>
+  <data name="WSE2140" xml:space="preserve">
+    <value>WSE2140: Listener is not started.</value>
+  </data>
+  <data name="WSE2147" xml:space="preserve">
+    <value>WSE2147: Read Failure.</value>
+  </data>
+  <data name="WSE2146" xml:space="preserve">
+    <value>WSE2146: Write Failure.</value>
+  </data>
+  <data name="WSE2145" xml:space="preserve">
+    <value>WSE2145: Write Failure: Socket is not connected.</value>
+  </data>
+  <data name="WSE2144" xml:space="preserve">
+    <value>WSE2144: Read Failure.</value>
+  </data>
+  <data name="WSE2149" xml:space="preserve">
+    <value>WSE2149: Write Failure.</value>
+  </data>
+  <data name="WSE2148" xml:space="preserve">
+    <value>WSE2148: Read Failure.</value>
+  </data>
+  <data name="WSE2152" xml:space="preserve">
+    <value>WSE2152: receiverType is not a WebServiceReceiver Type.</value>
+  </data>
+  <data name="WSE2150" xml:space="preserve">
+    <value>WSE2150: Write Failure.</value>
+  </data>
+  <data name="WSE2151" xml:space="preserve">
+    <value>WSE2151: Scheme mismatch.</value>
+  </data>
+  <data name="WSE2156" xml:space="preserve">
+    <value>WSE2156: EndRead.</value>
+  </data>
+  <data name="WSE2157" xml:space="preserve">
+    <value>WSE2157: EndWrite.</value>
+  </data>
+  <data name="WSE2154" xml:space="preserve">
+    <value>WSE2154: BeginRead.</value>
+  </data>
+  <data name="WSE2155" xml:space="preserve">
+    <value>WSE2155: BeginWrite.</value>
+  </data>
+  <data name="WSE2158" xml:space="preserve">
+    <value>WSE2158: Length.</value>
+  </data>
+  <data name="WSE2159" xml:space="preserve">
+    <value>WSE2159: Position.</value>
+  </data>
+  <data name="WSE2125" xml:space="preserve">
+    <value>WSE2125: This method must be implemented for the policy assertion to be serializable.</value>
+  </data>
+  <data name="WSE2124" xml:space="preserve">
+    <value>WSE2124: This method must be implemented for the policy assertion to be serializable.</value>
+  </data>
+  <data name="WSE2127" xml:space="preserve">
+    <value>WSE2127: Operation timed out.</value>
+  </data>
+  <data name="WSE2126" xml:space="preserve">
+    <value>WSE2126: This method must be implemented for the policy assertion to be serializable.</value>
+  </data>
+  <data name="WSE2121" xml:space="preserve">
+    <value>WSE2121: Object to be compared to is not a ReferenceProperties Type.</value>
+  </data>
+  <data name="WSE2120" xml:space="preserve">
+    <value>WSE2120: Object to be compared to is not an EndpointReference Type.</value>
+  </data>
+  <data name="WSE2123" xml:space="preserve">
+    <value>WSE2123: More than one basic attached token found in the security header. Unable to determine the primary one.</value>
+  </data>
+  <data name="WSE2122" xml:space="preserve">
+    <value>WSE2122: Unable to use custom role provider for authorization because the role mapping feature of ASP.NET is disabled.</value>
+  </data>
+  <data name="WSE2129" xml:space="preserve">
+    <value>WSE2129: Can only request a response input channel.</value>
+  </data>
+  <data name="WSE2128" xml:space="preserve">
+    <value>WSE2128: An error occurred processing an outgoing fault response.</value>
+  </data>
+  <data name="WSE2134" xml:space="preserve">
+    <value>WSE2134: Output pipeline in the SoapReceiver attempts to terminate fault message processing. This is not supported.</value>
+  </data>
+  <data name="WSE2135" xml:space="preserve">
+    <value>WSE2135: Scheme not valid.</value>
+  </data>
+  <data name="WSE2136" xml:space="preserve">
+    <value>WSE2136: Not Connected.</value>
+  </data>
+  <data name="WSE2137" xml:space="preserve">
+    <value>WSE2137: Connection is closed.</value>
+  </data>
+  <data name="WSE2130" xml:space="preserve">
+    <value>WSE2130: Not valid for Request/Response method.</value>
+  </data>
+  <data name="WSE2131" xml:space="preserve">
+    <value>WSE2131: Missing or wrong MIME version.</value>
+  </data>
+  <data name="WSE2132" xml:space="preserve">
+    <value>WSE2132: Output pipeline in the SoapService attempts to terminate response message processing. This is not supported.</value>
+  </data>
+  <data name="WSE2133" xml:space="preserve">
+    <value>WSE2133: An error occurred processing an outgoing fault response.</value>
+  </data>
+  <data name="WSE2138" xml:space="preserve">
+    <value>WSE2138: Connection is closed.</value>
+  </data>
+  <data name="WSE2139" xml:space="preserve">
+    <value>WSE2139: Listener is not active.</value>
+  </data>
+  <data name="WSE2105" xml:space="preserve">
+    <value>WSE2105: The actor doesn't comply with the SOAP version that the document supports.</value>
+  </data>
+  <data name="WSE2104" xml:space="preserve">
+    <value>WSE2104: PolicyAttribute requires that the type specified derives from Policy.</value>
+  </data>
+  <data name="WSE2103" xml:space="preserve">
+    <value>WSE2103: Incorrect Key Type.</value>
+  </data>
+  <data name="WSE2102" xml:space="preserve">
+    <value>WSE2102: Explicit parameters are not supported.</value>
+  </data>
+  <data name="WSE2101" xml:space="preserve">
+    <value>WSE2101: The underlying stream doesn't exist for an HttpWebRequest.</value>
+  </data>
+  <data name="WSE2100" xml:space="preserve">
+    <value>WSE2100: Attribute must already be present in the XmlElement.</value>
+  </data>
+  <data name="WSE2109" xml:space="preserve">
+    <value>WSE2109: Soap:Fault must contain &lt;Code&gt; and &lt;Reason&gt; elements.</value>
+  </data>
+  <data name="WSE2116" xml:space="preserve">
+    <value>WSE2116: The object is not type of XmlQualifiedName.</value>
+  </data>
+  <data name="WSE2117" xml:space="preserve">
+    <value>WSE2117: The object is not type of XmlAttribute.</value>
+  </data>
+  <data name="WSE2114" xml:space="preserve">
+    <value>WSE2114: Filter {0} is not type of SoapInputFilter.</value>
+  </data>
+  <data name="WSE2115" xml:space="preserve">
+    <value>WSE2115: Invalid filter instance: {0}.</value>
+  </data>
+  <data name="WSE2113" xml:space="preserve">
+    <value>WSE2113: The input string must be either 1, 0, true, or false.</value>
+  </data>
+  <data name="WSE2118" xml:space="preserve">
+    <value>WSE2118: Output pipeline in the WseProtocol attempts to terminate response message processing. This is not supported.</value>
+  </data>
+  <data name="WSE2119" xml:space="preserve">
+    <value>WSE2119: Object to be compared to is not an Address Type.</value>
+  </data>
+  <data name="WSE2188" xml:space="preserve">
+    <value>WSE2188: MIME header field contains mismatched name.</value>
+  </data>
+  <data name="WSE2187" xml:space="preserve">
+    <value>WSE2187: MIME header field already exists.</value>
+  </data>
+  <data name="WSE2198" xml:space="preserve">
+    <value>WSE2198: Header collection list has changed.</value>
+  </data>
+  <data name="WSE2199" xml:space="preserve">
+    <value>WSE2199: Mime header field is malformed.</value>
+  </data>
+  <data name="WSE2194" xml:space="preserve">
+    <value>WSE2194: Index is out of bounds.</value>
+  </data>
+  <data name="WSE2195" xml:space="preserve">
+    <value>WSE2195: Item AccessorOnlySingleton.</value>
+  </data>
+  <data name="WSE2193" xml:space="preserve">
+    <value>WSE2193: Target array is too small.</value>
+  </data>
+  <data name="WSE2006" xml:space="preserve">
+    <value>WSE2006: EncryptedKeyToken in the security header of the incoming message is encrypted with a different security token than expected.</value>
+  </data>
+  <data name="WSE2007" xml:space="preserve">
+    <value>WSE2007: More than one {0} is present in the security header of the incoming message, but only one was expected.</value>
+  </data>
+  <data name="WSE2004" xml:space="preserve">
+    <value>WSE2004: Incoming message on the service does not meet confidentiality requirements. </value>
+  </data>
+  <data name="WSE2005" xml:space="preserve">
+    <value>WSE2005: Protection requirements in {0} are not satisfied.</value>
+  </data>
+  <data name="WSE2002" xml:space="preserve">
+    <value>WSE2002: Incoming message on the client does not meet confidentiality requirements. </value>
+  </data>
+  <data name="WSE2003" xml:space="preserve">
+    <value>WSE2003: Incoming message on the service does not meet integrity requirements. </value>
+  </data>
+  <data name="WSE2000" xml:space="preserve">
+    <value>WSE2000: PolicyAttribute cannot resolve policy name '{0}' to a policy instance. This may indicate that the policy file does not specify a policy with such name. </value>
+  </data>
+  <data name="WSE2001" xml:space="preserve">
+    <value>WSE2001: Incoming message on the client does not meet integrity requirements. </value>
+  </data>
+  <data name="WSE2008" xml:space="preserve">
+    <value>WSE2008: {0} is expected but not present in the security header of the incoming message.</value>
+  </data>
+  <data name="WSE2009" xml:space="preserve">
+    <value>WSE2009: Security requirements in {0} are not satisfied because the security header is not present in the incoming message.</value>
+  </data>
+  <data name="WSE2017" xml:space="preserve">
+    <value>WSE2017: The correlation state doesn't contain any security token that is required to validate the response message. </value>
+  </data>
+  <data name="WSE2016" xml:space="preserve">
+    <value>WSE2016: Username token used in the UsernameForCertificateAssertion must contain a password or a hashed password.</value>
+  </data>
+  <data name="WSE2015" xml:space="preserve">
+    <value>WSE2015: Policy file contains some unknown element '{0}'.</value>
+  </data>
+  <data name="WSE2014" xml:space="preserve">
+    <value>WSE2014: UsernameForCertificateAssertion does not support encryption before signing.</value>
+  </data>
+  <data name="WSE2013" xml:space="preserve">
+    <value>WSE2013: X509TokenProvider is unable to provide an X.509 token. There are no certificates in the certificate store that match the find value of '{0}'. </value>
+  </data>
+  <data name="WSE2012" xml:space="preserve">
+    <value>WSE2012: X509TokenProvider is unable to provide an X.509 token. There are multiple certificates in the certificate store that match the find value of '{0}'. </value>
+  </data>
+  <data name="WSE2011" xml:space="preserve">
+    <value>WSE2011: In {0}, encrypted key token cannot be retrieved from the request message. Encrypted key token from the request is required to secure the response message from the service. </value>
+  </data>
+  <data name="WSE2010" xml:space="preserve">
+    <value>WSE2010: In {0}, client cannot retrieve the security correlation state to validate response security.</value>
+  </data>
+  <data name="WSE2018" xml:space="preserve">
+    <value>WSE2018: MutualCertificate10Assertion does not allow protection order of encryption before signing. Consider using other protection order or the MutualCertificate11Assertion. </value>
+  </data>
+  <data name="WSE1500" xml:space="preserve">
+    <value>WSE1500: An unexpected threading error occurred while parsing configuration.</value>
+  </data>
+  <data name="WSE1501" xml:space="preserve">
+    <value>WSE1501: Cannot convert from given type: {0}.</value>
+  </data>
+  <data name="WSE1400" xml:space="preserve">
+    <value>WSE1400: Access to this property is not allowed since the context is still incomplete.</value>
+  </data>
+  <data name="WSE1612" xml:space="preserve">
+    <value>WSE1612: The content type specified for the XOP package does not contain a {1} parameter: {0}</value>
+  </data>
+  <data name="WSE1613" xml:space="preserve">
+    <value>WSE1613: Only text nodes can be read as streams.</value>
+  </data>
+  <data name="WSE1610" xml:space="preserve">
+    <value>WSE1610: The XOP package contained a MIME part missing a {0} header.</value>
+  </data>
+  <data name="WSE1611" xml:space="preserve">
+    <value>WSE1611: The content type specified for the XOP package has an invalid base: {0}</value>
+  </data>
+  <data name="WSE1616" xml:space="preserve">
+    <value>WSE1616: More than one XOP node references the resource with the following URI: {0}</value>
+  </data>
+  <data name="WSE1617" xml:space="preserve">
+    <value>WSE1617: Attributes in the XOP namespace are not allowed in XOP Include nodes.</value>
+  </data>
+  <data name="WSE1614" xml:space="preserve">
+    <value>WSE1614: Only MIME parts with the "binary" content-transfer-encoding are supported. A MIME part with the following content-transfer-encoding was found: {0}</value>
+  </data>
+  <data name="WSE1615" xml:space="preserve">
+    <value>WSE1615: Only one call to WriteStream is allowed for each element being written.</value>
+  </data>
+  <data name="WSE1618" xml:space="preserve">
+    <value>WSE1618: Child elements in the XOP namespace are not allowed in XOP Include nodes.</value>
+  </data>
+  <data name="WSE1619" xml:space="preserve">
+    <value>WSE1619: Only MIME parts with the "binary", "7bit", or "8bit" content-transfer-encoding are supported. A MIME part with the following content-transfer-encoding was found: {0}</value>
+  </data>
+  <data name="WSE1621" xml:space="preserve">
+    <value>WSE1621: The incoming message doesn't have the SOAP envelope as the first MIME part as required for security purposes.  Refer to the messaging/mtom/requireSoapEnvelopeFirst configuration section to turn this off.  It is recommended to turn this on for security reasons.</value>
+  </data>
+  <data name="WSE1620" xml:space="preserve">
+    <value>WSE1620: Please construct the SOAP envelope using the correct SOAP version when Mtom is enabled.</value>
+  </data>
+  <data name="WSE1623" xml:space="preserve">
+    <value>WSE1623: Pattern length is zero.</value>
+  </data>
+  <data name="WSE1622" xml:space="preserve">
+    <value>WSE1622: The incoming message contains more than {0} MIME parts.  Refer to the messaging/mtom/maxMimeParts configuration section for adjustment.</value>
+  </data>
+  <data name="WSE1603" xml:space="preserve">
+    <value>WSE1603: The content-type specified for the XOP document in the MIME multipart/related package does not specify a type parameter: {0}</value>
+  </data>
+  <data name="WSE1602" xml:space="preserve">
+    <value>WSE1602: The content-type specified for the XOP document in the MIME multipart/related package has an incorrect base: {0}</value>
+  </data>
+  <data name="WSE1601" xml:space="preserve">
+    <value>WSE1601: The following text data could not be converted to binary because it is not a proper Base64 encoding: {0}</value>
+  </data>
+  <data name="WSE1600" xml:space="preserve">
+    <value>WSE1600: Can't convert XopContentsNode data to Base64 encoded octets because the Locked property is set to true.</value>
+  </data>
+  <data name="WSE1607" xml:space="preserve">
+    <value>WSE1607: The charset specified in the content-type for the XOP document in the MIME multipart/related package is not a supported text encoding: {0}</value>
+  </data>
+  <data name="WSE1606" xml:space="preserve">
+    <value>WSE1606: The use of either the WriteBase64 or the WriteStream method to write the binary contents of any particular element is allowed; however, you may not use both.</value>
+  </data>
+  <data name="WSE1605" xml:space="preserve">
+    <value>WSE1605: A xop:Include element is missing an href attribute.</value>
+  </data>
+  <data name="WSE1604" xml:space="preserve">
+    <value>WSE1604: Elements in the {1} namespace with the {0} local name are not allowed in XopDocuments.</value>
+  </data>
+  <data name="WSE1609" xml:space="preserve">
+    <value>WSE1609: The XOP package contained a MIME part with an invalid content-id header value: {0}</value>
+  </data>
+  <data name="WSE1608" xml:space="preserve">
+    <value>WSE1608: No XOP parts were located in the stream for the specified content-id: {0}</value>
+  </data>
+  <data name="WSE1302" xml:space="preserve">
+    <value>WSE1302: The only supported Encoding Type is Base64Binary. </value>
+  </data>
+  <data name="WSE1303" xml:space="preserve">
+    <value>WSE1303: The EncodingType attribute for a &lt;KeyIdentifier&gt; element must be {0}. The value supplied was: {1}.</value>
+  </data>
+  <data name="WSE1300" xml:space="preserve">
+    <value>WSE1300: The encrypting token in an RST or RSTR cannot be a UsernameToken.</value>
+  </data>
+  <data name="WSE1301" xml:space="preserve">
+    <value>WSE1301: An RST or RSTR may not contain any unencrypted UsernameTokens.</value>
+  </data>
+  <data name="WSE3006" xml:space="preserve">
+    <value>WSE3006: The verificationMode attribute must be either "TrustedPeopleOnly", "ChainOnly" or "TrustedPeopleOrChain". The value supplied is: {0}.</value>
+  </data>
+  <data name="WSE3005" xml:space="preserve">
+    <value>WSE3005: The revocationMode attribute must be either "NoCheck", "Online" or "Offline". The value supplied is: {0}.</value>
+  </data>
+  <data name="WSE3004" xml:space="preserve">
+    <value>WSE3004: Cannot find the Credentials for the ultimate receiver.  Please check if the operation state have been copied from request message to the response message. </value>
+  </data>
+  <data name="WSE3003" xml:space="preserve">
+    <value>WSE3003: The certificate's trust chain could not be verified.  Please check if the certificate has been properly installed in the Trusted People Certificate store.  Or you might want to set allowTestRoot configuration section to true if this is a test certificate. </value>
+  </data>
+  <data name="WSE3002" xml:space="preserve">
+    <value>WSE3002: The receiver is expecting the key wrapping algorithm to be {0}, but the incoming message used {1}.  You can change the key wrapping algorithm through configuring security token manager.</value>
+  </data>
+  <data name="WSE3001" xml:space="preserve">
+    <value>WSE3001: Decrypting the cookie for the SecurityContextToken failed.</value>
+  </data>
+  <data name="unsafe_UnableToAcquireKerberosPrincipalName" xml:space="preserve">
+    <value>The principal name for the Kerberos token could not be acquired. The QueryCredentialsAttributes call returned the following error code: {0}.</value>
+  </data>
+  <data name="unsafe_UnableToRetrieveProcessHandle" xml:space="preserve">
+    <value>The handle for the current process could not be retrieved. The OpenProcessToken call returned the following error code: 0.</value>
+  </data>
+  <data name="Cryptography_Xml_InvalidSignatureTag" xml:space="preserve">
+    <value>The signature element is not valid.</value>
+  </data>
+  <data name="Cryptography_Xml_InvalidReference" xml:space="preserve">
+    <value>Malformed reference element.</value>
+  </data>
+  <data name="Cryptography_Xml_EnvelopedSignatureRequiresContext" xml:space="preserve">
+    <value>An XmlDocument context is required for enveloped transforms.</value>
+  </data>
+  <data name="ExitedFilter" xml:space="preserve">
+    <value>Exited SOAP filter {0}</value>
+  </data>
+  <data name="Cryptography_Xml_SignatureDescriptionNotCreated" xml:space="preserve">
+    <value>SignatureDescription could not be created for the signature algorithm supplied.</value>
+  </data>
+  <data name="UnprocessedMessage" xml:space="preserve">
+    <value>Unprocessed message</value>
+  </data>
+  <data name="UsernameTokenSignatureCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: username-password token is not signed</value>
+  </data>
+  <data name="WSE411" xml:space="preserve">
+    <value>WSE411: Could not parse the &lt;{0}&gt; policy element contained in a policy statement.</value>
+  </data>
+  <data name="WSE410" xml:space="preserve">
+    <value>WSE410: The following type derives from Microsoft.Web.Services2.Policy.PolicyAssertion but does not expose a constructor with an XmlElement as its only parameter: {0}.</value>
+  </data>
+  <data name="WSE413" xml:space="preserve">
+    <value>WSE413: The following type of PolicyElement cannot be validated: {0}.</value>
+  </data>
+  <data name="WSE412" xml:space="preserve">
+    <value>WSE412: Policy statements must not be empty.</value>
+  </data>
+  <data name="WSE415" xml:space="preserve">
+    <value>WSE415: It is not possible to validate a policy assertion with an unknown usage.</value>
+  </data>
+  <data name="WSE414" xml:space="preserve">
+    <value>WSE414: The following type of PolicyStatement cannot be validated: {0}.</value>
+  </data>
+  <data name="WSE417" xml:space="preserve">
+    <value>WSE417: The following value for the {0} attribute is illegal or unknown: {1}.</value>
+  </data>
+  <data name="WSE416" xml:space="preserve">
+    <value>WSE416: The following attribute is not implemented for the &lt;{1}&gt; element: {0}.</value>
+  </data>
+  <data name="WSE419" xml:space="preserve">
+    <value>WSE419: The {1} assertion can specify at most one of the &lt;{0}&gt; child element.</value>
+  </data>
+  <data name="WSE418" xml:space="preserve">
+    <value>WSE418: A SoapEnvelope passed to an assertion is either null or has a null SoapContext property.</value>
+  </data>
+  <data name="WSE401" xml:space="preserve">
+    <value>WSE401: A suitable security token could not be found to enforce policy on the outgoing message.</value>
+  </data>
+  <data name="WSE402" xml:space="preserve">
+    <value>WSE402: The message does not conform to the policy it was mapped to.</value>
+  </data>
+  <data name="WSE403" xml:space="preserve">
+    <value>WSE403: Intermediaries cannot enforce policy expressions on outgoing messages.</value>
+  </data>
+  <data name="WSE404" xml:space="preserve">
+    <value>WSE404: Intermediaries cannot verify policy expressions on incoming messages.</value>
+  </data>
+  <data name="WSE405" xml:space="preserve">
+    <value>WSE405: A satisfactory subset of policy assertions that could be enforced for the outgoing message could not be found.</value>
+  </data>
+  <data name="WSE406" xml:space="preserve">
+    <value>WSE406: The following element may not be empty: &lt;{0}&gt;.</value>
+  </data>
+  <data name="WSE407" xml:space="preserve">
+    <value>WSE407: The following qualified name is not supported as a value for the {1} attribute: {0}.</value>
+  </data>
+  <data name="WSE408" xml:space="preserve">
+    <value>WSE408: Policy Assertions require the presence of the wsp:Usage attribute where wsp is any prefix that resolves to the WS-Policy namespace. This attribute must be declared on the assertion itself or within a containing policy statement.</value>
+  </data>
+  <data name="WSE409" xml:space="preserve">
+    <value>WSE409: The following is not derived from Microsoft.Web.Services2.Policy.PolicyAssertion: {0}.</value>
+  </data>
+  <data name="WSE433" xml:space="preserve">
+    <value>WSE433: A SecurityToken assertion with the UsernameToken TokenType may not contain a &lt;TokenIssuer&gt; child element.</value>
+  </data>
+  <data name="WSE432" xml:space="preserve">
+    <value>WSE432: A SecurityToken assertion must have a &lt;TokenType&gt; child element.</value>
+  </data>
+  <data name="WSE431" xml:space="preserve">
+    <value>WSE431: The following algorithm type is not supported when enforcing Integrity assertions: {0}.</value>
+  </data>
+  <data name="WSE430" xml:space="preserve">
+    <value>WSE430: It is only possible to enforce the {0} algorithm type on Integrity assertions with the following algorithm URI: {1}.</value>
+  </data>
+  <data name="WSE437" xml:space="preserve">
+    <value>WSE437: The &lt;{0}&gt; element may not contain multiple child elements. However, choices can be specified within a &lt;OneOrMore&gt; child element.</value>
+  </data>
+  <data name="WSE436" xml:space="preserve">
+    <value>WSE436: SecurityToken assertions for Kerberos tokens MUST specify one and only one &lt;ServiceName&gt; claim.</value>
+  </data>
+  <data name="WSE435" xml:space="preserve">
+    <value>WSE435: The following token type for a SecurityToken assertion was not understood or configured correctly: {0}.</value>
+  </data>
+  <data name="WSE434" xml:space="preserve">
+    <value>WSE434: A SecurityToken assertion must have a non-empty &lt;TokenType&gt; element.</value>
+  </data>
+  <data name="WSE439" xml:space="preserve">
+    <value>WSE439: The MatchType attribute in the &lt;X509Extension&gt; element must be the following qualified name "wsse:Exact" where wsse is any prefix resolves to the following namespace {0}. Note that the WS-SecurityPolicy specification defines the following qualified name value as the default if a MatchType attribute is omitted: wsse:Prefix.</value>
+  </data>
+  <data name="WSE438" xml:space="preserve">
+    <value>WSE438: If a &lt;OneOrMore&gt; operator is found in the &lt;{0}&gt; element, no other child elements may be specified.</value>
+  </data>
+  <data name="WSE422" xml:space="preserve">
+    <value>WSE422: The &lt;Claims&gt; element is not supported as a child element of the Integrity assertion. If the Integrity assertion specifies security token assertions within the &lt;TokenInfo&gt; child element, they may specify a &lt;Claims&gt; element as a child of the security token assertion.</value>
+  </data>
+  <data name="WSE423" xml:space="preserve">
+    <value>WSE423: The Age attribute specified in a MessageAge assertion must be positive.</value>
+  </data>
+  <data name="WSE420" xml:space="preserve">
+    <value>WSE420: At most one &lt;Algorithm&gt; element may be specified in a Confidentiality assertion and it must have a Type attribute set to wsse:AlgEncryption where wsse is mapped to the WS-Security namespace.</value>
+  </data>
+  <data name="WSE421" xml:space="preserve">
+    <value>WSE421: The &lt;{0}&gt; child element was not understood or unsupported. Nesting Algorithm or MessageParts elements within policy operators is not supported.</value>
+  </data>
+  <data name="WSE426" xml:space="preserve">
+    <value>WSE426: The {0} assertion is either empty or contains no &lt;MessageParts&gt; child element.</value>
+  </data>
+  <data name="WSE427" xml:space="preserve">
+    <value>WSE427: The Confidentiality assertion does not support a &lt;MessageParts&gt; child element containing the "wse:Addressing" message part.</value>
+  </data>
+  <data name="WSE424" xml:space="preserve">
+    <value>WSE424: The following Dialect attribute value is not supported for the &lt;MessageParts&gt; element: {0}. Note that the WS-SecurityPolicy specification defines the following URI as the default if a Dialect attribute is omitted: http://www.w3.org/TR/1999/REC-xpath-19991116.</value>
+  </data>
+  <data name="WSE425" xml:space="preserve">
+    <value>WSE425: The following SOAP dialect message part is not formed correctly: {0}.</value>
+  </data>
+  <data name="WSE428" xml:space="preserve">
+    <value>WSE428: At most one &lt;{0}&gt; element may be specified as a claim on a SecurityToken assertion.</value>
+  </data>
+  <data name="WSE429" xml:space="preserve">
+    <value>WSE429: It is only possible to enforce the Confidentiality assertion using the following message parts in the SOAP message part dialect: wsp:Body() wse:UsernameToken().</value>
+  </data>
+  <data name="WSE455" xml:space="preserve">
+    <value>WSE455: All &lt;action&gt; elements require both the name and policy attributes.</value>
+  </data>
+  <data name="WSE454" xml:space="preserve">
+    <value>WSE454: Policy documents must have both a &lt;mappings&gt; element and a &lt;policies&gt; element.</value>
+  </data>
+  <data name="WSE457" xml:space="preserve">
+    <value>WSE457: The HTTP or HTTPS endpoint identified by the following URI is mapped to a set of policy expressions multiple times: {0}.</value>
+  </data>
+  <data name="WSE456" xml:space="preserve">
+    <value>WSE456: The &lt;{0}&gt; element was not expected to be a child of the &lt;{1}&gt; element.</value>
+  </data>
+  <data name="WSE451" xml:space="preserve">
+    <value>WSE451: The following policy document has an invalid root element; the document root must be a &lt;policies&gt; element: {0}.</value>
+  </data>
+  <data name="WSE450" xml:space="preserve">
+    <value>WSE450: The policy document in the following location could not be found: {0}.</value>
+  </data>
+  <data name="WSE453" xml:space="preserve">
+    <value>WSE453: An error was encountered loading or parsing the policy document in the following file: {0}.</value>
+  </data>
+  <data name="WSE452" xml:space="preserve">
+    <value>WSE452: A policy document may not contain more than one &lt;{0}&gt; element within the following parent element: &lt;{1}&gt;.</value>
+  </data>
+  <data name="WSE459" xml:space="preserve">
+    <value>WSE459: Policy expressions may not contain any nested Policy expressions.</value>
+  </data>
+  <data name="WSE458" xml:space="preserve">
+    <value>WSE458: Policy expressions may not contain any nested Policy expressions. The policy expression with the following wsu:Id attribute contained one or more nested policy expressions: {0}</value>
+  </data>
+  <data name="WSE444" xml:space="preserve">
+    <value>WSE444: Could not load a PolicyAssertion with the following type: {0}.</value>
+  </data>
+  <data name="WSE445" xml:space="preserve">
+    <value>WSE445: A policy expression with the following identifier attribute does not exist in the policy document but a mapping exists to it: {0}.</value>
+  </data>
+  <data name="WSE446" xml:space="preserve">
+    <value>WSE446: The following policy URI is not a valid fragment identifier: {0}.</value>
+  </data>
+  <data name="WSE447" xml:space="preserve">
+    <value>WSE447: Elements in a policy document must contain unique values for wsu:Id attributes. The following value was found more than once: {0}.</value>
+  </data>
+  <data name="WSE440" xml:space="preserve">
+    <value>WSE440: The only OID value supported in the &lt;X509Extension&gt; element is "2.5.29.14", which represents the key identifier for the X509 Certificate.</value>
+  </data>
+  <data name="WSE441" xml:space="preserve">
+    <value>WSE441: An &lt;X509Extension&gt; element describing the key identifier of an X509 Certificate must include the base 64 encoded key identifier value.</value>
+  </data>
+  <data name="WSE442" xml:space="preserve">
+    <value>WSE442: SecurityToken assertions for X509 tokens can specify one &lt;X509Extension&gt; claim for a given OID value.</value>
+  </data>
+  <data name="WSE443" xml:space="preserve">
+    <value>WSE443: A child element was encountered in the following element and was not expected to be there: &lt;{0}&gt;.</value>
+  </data>
+  <data name="WSE448" xml:space="preserve">
+    <value>WSE448: Unable to acquire a reader lock on the following policy document after {1} attempts: {0}.</value>
+  </data>
+  <data name="WSE449" xml:space="preserve">
+    <value>WSE449: Unable to upgrade a reader lock to a writer lock on the following policy document after {1} attempts: {0}.</value>
+  </data>
+  <data name="WSE470" xml:space="preserve">
+    <value>WSE470: EndpointReference is a required element in the AppliesTo.</value>
+  </data>
+  <data name="WSE466" xml:space="preserve">
+    <value>WSE466: A SoapEnvelope with a null Context or Context.Addressing property is not allowed for this call.</value>
+  </data>
+  <data name="WSE467" xml:space="preserve">
+    <value>WSE467: A SecurityToken assertion for a Kerberos token MUST specify one and only one &lt;ImpersonationLevel&gt; claim.</value>
+  </data>
+  <data name="WSE464" xml:space="preserve">
+    <value>WSE464: No policy could be found for this message.</value>
+  </data>
+  <data name="WSE465" xml:space="preserve">
+    <value>WSE465: The policy document has changed but due to deadlock, WSE has been unable to update the policy for messages.</value>
+  </data>
+  <data name="WSE462" xml:space="preserve">
+    <value>WSE462: The following exception was thrown during policy trace file serialization: {0}</value>
+  </data>
+  <data name="WSE463" xml:space="preserve">
+    <value>WSE463: The MessagePredicate assertion cannot be enforced on outgoing messages.</value>
+  </data>
+  <data name="WSE460" xml:space="preserve">
+    <value>WSE460: Multiple &lt;endpoint&gt; elements exist for the following URI: {0}</value>
+  </data>
+  <data name="WSE461" xml:space="preserve">
+    <value>WSE461: Multiple &lt;operation&gt; elements exist for the following request action: {0}</value>
+  </data>
+  <data name="WSE468" xml:space="preserve">
+    <value>WSE468: The &lt;ImpersonationLevel&gt; claim under the Kerberos token assertion only allows Identification or Impersonation. The value found in the policy file is: {0}.</value>
+  </data>
+  <data name="WSE469" xml:space="preserve">
+    <value>WSE469: A message with the following message ID is already being processed by the policy system: {0}</value>
+  </data>
+  <data name="WSE480" xml:space="preserve">
+    <value>WSE480: Encryption security token is not specified. Encryption token must be specified in order to encrypt. </value>
+  </data>
+  <data name="WSE481" xml:space="preserve">
+    <value>WSE481: ServiceActor must be empty string if secure conversation is enabled through the policy. </value>
+  </data>
+  <data name="WSE482" xml:space="preserve">
+    <value>WSE482: The built-in soap http router doesn't redirect the incoming request to the target method returned from the Pipeline.ProcessInputMessage method call.  In particular, an intermediary is unable to issue an SCT automatically as the WSE enabled ultimate receiver is.</value>
+  </data>
+  <data name="WSE631" xml:space="preserve">
+    <value>WSE631: Via is not an absolute URI.</value>
+  </data>
+  <data name="WSE630" xml:space="preserve">
+    <value>WSE630: Prefix element is not an absolute URI.</value>
+  </data>
+  <data name="WSE633" xml:space="preserve">
+    <value>WSE633: There is more than one Referral header in the message.</value>
+  </data>
+  <data name="WSE632" xml:space="preserve">
+    <value>WSE632: The following referral cache file must be on the local computer: {0}.</value>
+  </data>
+  <data name="WSE635" xml:space="preserve">
+    <value>WSE635: An Invalid Transport Address is specified.</value>
+  </data>
+  <data name="WSE634" xml:space="preserve">
+    <value>WSE634: The referral {0} does not contain a valid &lt;created&gt; value.</value>
+  </data>
+  <data name="WSE620" xml:space="preserve">
+    <value>WSE620: Error occurred with the registration to the Referral Service at {0} {1}.</value>
+  </data>
+  <data name="WSE621" xml:space="preserve">
+    <value>WSE621: Expected a {0} element, but found a {1} element.</value>
+  </data>
+  <data name="WSE622" xml:space="preserve">
+    <value>WSE622: Unrecognized element {0} in namespace {1}.</value>
+  </data>
+  <data name="WSE623" xml:space="preserve">
+    <value>WSE623: A duplicate referral with refId {0} was found.</value>
+  </data>
+  <data name="WSE624" xml:space="preserve">
+    <value>WSE624: The referral uses scheme {0} - only http and https are supported.</value>
+  </data>
+  <data name="WSE625" xml:space="preserve">
+    <value>WSE625: The referral changes transport from secure (https) to insecure (http).</value>
+  </data>
+  <data name="WSE626" xml:space="preserve">
+    <value>WSE626: Ttl cannot be negative.</value>
+  </data>
+  <data name="WSE627" xml:space="preserve">
+    <value>WSE627: Loop detected in the referral cache. Duplicate via was {0}.</value>
+  </data>
+  <data name="WSE628" xml:space="preserve">
+    <value>WSE628: The referral contains an invalid Ttl element that begins with a plus sign (+).</value>
+  </data>
+  <data name="WSE629" xml:space="preserve">
+    <value>WSE629: Exact element is not an absolute URI.</value>
+  </data>
+  <data name="WSE613" xml:space="preserve">
+    <value>WSE613: The referral ({0}) has invalid referral: {1}.</value>
+  </data>
+  <data name="WSE612" xml:space="preserve">
+    <value>WSE612: The referral does not contain a valid &lt;ttl&gt; value.</value>
+  </data>
+  <data name="WSE611" xml:space="preserve">
+    <value>WSE611: The referral contains an empty &lt;rid&gt; element.</value>
+  </data>
+  <data name="WSE610" xml:space="preserve">
+    <value>WSE610: The referral contains an empty &lt;via&gt; element.</value>
+  </data>
+  <data name="WSE617" xml:space="preserve">
+    <value>WSE617: ReferralCache configuration error: {0}.</value>
+  </data>
+  <data name="WSE616" xml:space="preserve">
+    <value>WSE616: ReferralCache ({0}) contains some invalid Referrals: {1}.</value>
+  </data>
+  <data name="WSE615" xml:space="preserve">
+    <value>WSE615: ReferralCache {0} was not found.</value>
+  </data>
+  <data name="WSE614" xml:space="preserve">
+    <value>WSE614: The referral is invalid: {0}.</value>
+  </data>
+  <data name="WSE619" xml:space="preserve">
+    <value>WSE619: ReferralCache ({0}) has invalid referral ({1}): {2}.</value>
+  </data>
+  <data name="WSE618" xml:space="preserve">
+    <value>WSE618: ReferralCache ({0}) load error.  Please make sure the referral cache file name is correct, the file is not read-only, the file contains valid referrals and the user account of the service has read/write permissions.</value>
+  </data>
+  <data name="WSE602" xml:space="preserve">
+    <value>WSE602: RefAddr does not contain a valid &lt;refAddr&gt; value.</value>
+  </data>
+  <data name="WSE603" xml:space="preserve">
+    <value>WSE603: RefAddr element is not an absolute URI.</value>
+  </data>
+  <data name="WSE600" xml:space="preserve">
+    <value>WSE600: Unable to unwrap a symmetric key using the private key of an X.509 certificate. Please check if the account '{0}' has permissions to read the private key of certificate with subject name '{1}' and thumbprint '{2}'. </value>
+  </data>
+  <data name="WSE601" xml:space="preserve">
+    <value>WSE601: The referral cache has not been configured for this application.</value>
+  </data>
+  <data name="WSE606" xml:space="preserve">
+    <value>WSE606: The referral must contain exactly one of the following child elements: &lt;exact&gt; or &lt;prefix&gt;.</value>
+  </data>
+  <data name="WSE607" xml:space="preserve">
+    <value>WSE607: The referral does not contain a valid &lt;desc&gt; value.</value>
+  </data>
+  <data name="WSE604" xml:space="preserve">
+    <value>WSE604: Registration failed.</value>
+  </data>
+  <data name="WSE605" xml:space="preserve">
+    <value>WSE605: The referral does not contain a valid &lt;refId&gt; value.</value>
+  </data>
+  <data name="WSE608" xml:space="preserve">
+    <value>WSE608: The referral does not contain a valid &lt;exact&gt; value.</value>
+  </data>
+  <data name="WSE609" xml:space="preserve">
+    <value>WSE609: The referral does not contain a valid &lt;prefix&gt; value.</value>
+  </data>
+  <data name="WSE510" xml:space="preserve">
+    <value>WSE510: The server failed to retrieve the security token indicated by the following &lt;KeyInfo&gt; element: {0}. Make sure the namespaces are correct.  If it is referencing an X509 security token, the certificate store tried was {1}.</value>
+  </data>
+  <data name="WSE511" xml:space="preserve">
+    <value>WSE511: It is invalid to use the security token {0} now because the token is either expired or postdated.</value>
+  </data>
+  <data name="WSE512" xml:space="preserve">
+    <value>WSE512: This derived key token's parent cannot be found. The reference to the parent token follows: {0}.</value>
+  </data>
+  <data name="WSE513" xml:space="preserve">
+    <value>WSE513: A duplicate element {0} was found in Signature element.</value>
+  </data>
+  <data name="WSE514" xml:space="preserve">
+    <value>WSE514: It is invalid to construct an entropy of size {0} because an entropy with a size bigger than {1} bytes is not allowed for security reason.</value>
+  </data>
+  <data name="WSE532" xml:space="preserve">
+    <value>WSE532: The ValueType for an X509 BinarySecurityToken must have the name "X509v3" and be in the following namespace: {0}.</value>
+  </data>
+  <data name="WSE533" xml:space="preserve">
+    <value>WSE533: The EncodingType attribute for a &lt;BinarySecurityToken&gt; element must be "http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-SOAP-message-security-1.0#Base64Binary". The value supplied was: {0}.</value>
+  </data>
+  <data name="WSE530" xml:space="preserve">
+    <value>WSE530: A &lt;Password&gt; element contains the following unrecognized ValueType attribute: {0}.</value>
+  </data>
+  <data name="WSE531" xml:space="preserve">
+    <value>WSE531: A &lt;BinarySecurityToken&gt; element without a ValueType attribute was found.</value>
+  </data>
+  <data name="WSE536" xml:space="preserve">
+    <value>WSE536: The storeLocation attribute must be either "CurrentUser" or "LocalMachine". The value supplied is: {0}.</value>
+  </data>
+  <data name="WSE537" xml:space="preserve">
+    <value>WSE537: The certificate's trust chain could not be verified with the following reason: {0}.</value>
+  </data>
+  <data name="WSE534" xml:space="preserve">
+    <value>WSE534: The following BinarySecurityToken ValueType is unsupported: {0}. Please check your configuration for registered BinarySecurityToken ValueTypes.</value>
+  </data>
+  <data name="WSE535" xml:space="preserve">
+    <value>WSE535: The following SecurityToken QName is unsupported: {0}. Please check your configuration for registered SecurityToken qnames.</value>
+  </data>
+  <data name="WSE538" xml:space="preserve">
+    <value>WSE538: Use the SoapContext.Security property to manipulate security settings for the actor corresponding to the final destination.</value>
+  </data>
+  <data name="WSE539" xml:space="preserve">
+    <value>WSE539: A security context for this actor is already contained in the SOAP context.</value>
+  </data>
+  <data name="WSE501" xml:space="preserve">
+    <value>WSE501: The encryption operation over the body element can not be performed because the body element is not found in the message.</value>
+  </data>
+  <data name="WSE503" xml:space="preserve">
+    <value>WSE503: The security token reference is referring to a token that does not match to the ValueType attribute of reference.</value>
+  </data>
+  <data name="WSE502" xml:space="preserve">
+    <value>WSE502: The target element referenced by the following id can not be found in the message: {0}.  Make sure that the element is present at the time when the signing or encryption operation is performed.</value>
+  </data>
+  <data name="WSE505" xml:space="preserve">
+    <value>WSE505: The specified security token does not have a key.</value>
+  </data>
+  <data name="WSE504" xml:space="preserve">
+    <value>WSE504: The token returned in the response does not match the token type specified in the request or the response.  The token type in the request or the response message is "{0}" while the token type in the requested SecurityToken is "{1}".</value>
+  </data>
+  <data name="WSE507" xml:space="preserve">
+    <value>WSE507: The order of security elements and security tokens will cause a processing failure on the receiving end, and they must be reordered to create a valid message.</value>
+  </data>
+  <data name="WSE506" xml:space="preserve">
+    <value>WSE506: A DerivedKeyToken's parent token, if present, must be added to the Tokens collection prior to the DerivedKeyToken itself.</value>
+  </data>
+  <data name="WSE509" xml:space="preserve">
+    <value>WSE509: The token's envelope signature is required.</value>
+  </data>
+  <data name="WSE508" xml:space="preserve">
+    <value>WSE508: Fail to retrieve the token referenced in a given KeyInfo.</value>
+  </data>
+  <data name="WSE554" xml:space="preserve">
+    <value>WSE554: A token with the following identifier is being evicted from the token cache: {0}.</value>
+  </data>
+  <data name="WSE555" xml:space="preserve">
+    <value>WSE555: A SecurityTokenReference KeyInfo clause with a relative reference cannot be resolved without a SoapContext. Provide a SoapContext explicitly or invoke this method during Pipeline processing.</value>
+  </data>
+  <data name="WSE556" xml:space="preserve">
+    <value>WSE556: Failed to load a transform element with algorithmUri pointing to STR-Transform.</value>
+  </data>
+  <data name="WSE557" xml:space="preserve">
+    <value>WSE557: Multiple child elements are not allowed in the &lt;Embedded&gt; element.</value>
+  </data>
+  <data name="WSE550" xml:space="preserve">
+    <value>WSE550: The built-in SecurityContextTokenServiceHandler can only handle requests for tokens with the following TokenType: {0}.</value>
+  </data>
+  <data name="WSE551" xml:space="preserve">
+    <value>WSE551: The built-in SecurityContextTokenServiceHandler can only handle RequestSecurityToken messages, not RequestSecurityTokenResponse messages.</value>
+  </data>
+  <data name="WSE552" xml:space="preserve">
+    <value>WSE552: One or more child nodes within a &lt;SecurityTokenReference&gt;, &lt;BaseTokenReference&gt;, or &lt;SupportingTokenReference&gt; element was not correctly formed.</value>
+  </data>
+  <data name="WSE553" xml:space="preserve">
+    <value>WSE553: The SecurityContextToken with the following Identifier was not recognized; either it was never established or it has expired: {0}.</value>
+  </data>
+  <data name="WSE558" xml:space="preserve">
+    <value>WSE558: The &lt;Length&gt; element contains a value that doesn't match the server's configuration.  The value found in the incoming message is {0}, and server only supports {1}.</value>
+  </data>
+  <data name="WSE559" xml:space="preserve">
+    <value>WSE559: A UsernameToken with a particular nonce value can only be used once within a given time period. The following base-64 encoded nonce value has already been used on a previous incoming message: {0}.</value>
+  </data>
+  <data name="WSE523" xml:space="preserve">
+    <value>WSE523: The CipherData contents are invalid.</value>
+  </data>
+  <data name="WSE522" xml:space="preserve">
+    <value>WSE522: The IdentityToken property may only be set once.</value>
+  </data>
+  <data name="WSE521" xml:space="preserve">
+    <value>WSE521: The receiver does not trust the certificate named as {0} in the message.</value>
+  </data>
+  <data name="WSE520" xml:space="preserve">
+    <value>WSE520: The Certificate Chain Engine failed to generate a chain.</value>
+  </data>
+  <data name="WSE527" xml:space="preserve">
+    <value>WSE527: The SecurityToken does not support data encryption.</value>
+  </data>
+  <data name="WSE526" xml:space="preserve">
+    <value>WSE526: The &lt;EncryptedData&gt; element referenced by the &lt;ReferenceList&gt; in the Security header could not be found.</value>
+  </data>
+  <data name="WSE525" xml:space="preserve">
+    <value>WSE525: The certificate store is already open.</value>
+  </data>
+  <data name="WSE524" xml:space="preserve">
+    <value>WSE524: The certificate store is not open. Call the Open or OpenRead method first.</value>
+  </data>
+  <data name="WSE529" xml:space="preserve">
+    <value>WSE529: The security token {0} has already expired.</value>
+  </data>
+  <data name="WSE528" xml:space="preserve">
+    <value>WSE528: The SecurityToken does not support creating digital signatures.</value>
+  </data>
+  <data name="WSE576" xml:space="preserve">
+    <value>WSE576: DerivedKeyToken error: cannot generate a reference to the parent token.</value>
+  </data>
+  <data name="WSE577" xml:space="preserve">
+    <value>WSE577: KeyIdentifier XML must specify an identifier.</value>
+  </data>
+  <data name="WSE574" xml:space="preserve">
+    <value>WSE574: The {0} configuration limit was exceeded.</value>
+  </data>
+  <data name="WSE575" xml:space="preserve">
+    <value>WSE575: The built-in UsernameTokenManager failed to provide a password. Please see the documentation for more details on the UsernameTokenManager.AuthenticateToken method.</value>
+  </data>
+  <data name="WSE572" xml:space="preserve">
+    <value>WSE572: An XmlDocument context is required for enveloped transforms.</value>
+  </data>
+  <data name="WSE573" xml:space="preserve">
+    <value>WSE573: The Encryption type "{0}" is not allowed for SOAP Headers.</value>
+  </data>
+  <data name="WSE570" xml:space="preserve">
+    <value>WSE570: A security token manager was not configured for the following value type: {0}.</value>
+  </data>
+  <data name="WSE571" xml:space="preserve">
+    <value>WSE571: A security token manager was not configured for the following token type: {0}.</value>
+  </data>
+  <data name="WSE578" xml:space="preserve">
+    <value>WSE578: KeyIdentifier error: valueType {0} does not map to a tokenType.</value>
+  </data>
+  <data name="WSE579" xml:space="preserve">
+    <value>WSE579: The skiMode attribute must be either "ThumbprintSHA1", "CAPI" or "RFC3280". The value supplied is: {0}.</value>
+  </data>
+  <data name="WSE545" xml:space="preserve">
+    <value>WSE545: An invalid &lt;DerivedKeyToken&gt; element was found.</value>
+  </data>
+  <data name="WSE544" xml:space="preserve">
+    <value>WSE544: A &lt;DerivedKeyToken&gt; element may contain a &lt;Generation&gt; or &lt;Offset&gt; element but not both.</value>
+  </data>
+  <data name="WSE547" xml:space="preserve">
+    <value>WSE547: An invalid &lt;Created&gt; element was found.</value>
+  </data>
+  <data name="WSE546" xml:space="preserve">
+    <value>WSE546: An invalid &lt;SecurityContextToken&gt; element was found.</value>
+  </data>
+  <data name="WSE541" xml:space="preserve">
+    <value>WSE541: The Encryption Type value for the SOAP:Body is not valid; it must be: {0}.</value>
+  </data>
+  <data name="WSE540" xml:space="preserve">
+    <value>WSE540: The Encryption Type value is not valid; it must be either {0} or {1}</value>
+  </data>
+  <data name="WSE543" xml:space="preserve">
+    <value>WSE543: The &lt;Identifier&gt; element cannot have an empty string</value>
+  </data>
+  <data name="WSE542" xml:space="preserve">
+    <value>WSE542: The UsernameToken security token does not have sufficient information to generate a key to sign messages with. Nonce, Password, and Created are required for key generation.</value>
+  </data>
+  <data name="WSE549" xml:space="preserve">
+    <value>WSE549: This version of the WSE only supports PSHA1 as a DerivedKeyToken key generation algorithm. Make sure that the Algorithm attribute in the &lt;DerivedKeyToken&gt; element is wsse:PSHA1 where wsse is any prefix that resolves to the WS-Security namespace.</value>
+  </data>
+  <data name="WSE548" xml:space="preserve">
+    <value>WSE548: An invalid &lt;Nonce&gt; element was found.</value>
+  </data>
+  <data name="WSE598" xml:space="preserve">
+    <value>WSE598: Constructing the cookie for the SecurityContextToken failed.</value>
+  </data>
+  <data name="WSE599" xml:space="preserve">
+    <value>WSE599: Encrypting the cookie for the SecurityContextToken failed.</value>
+  </data>
+  <data name="WSE590" xml:space="preserve">
+    <value>WSE590: Failed to resolve the following Key Info {0}.</value>
+  </data>
+  <data name="WSE591" xml:space="preserve">
+    <value>WSE591: The cancel request message must be signed either with the security token to cancel or with the original base token used to issuance request. </value>
+  </data>
+  <data name="WSE592" xml:space="preserve">
+    <value>WSE592: The cancel response message must be signed with the security token to cancel.</value>
+  </data>
+  <data name="WSE593" xml:space="preserve">
+    <value>WSE593: Unable to decrypt the key.  Please check if the process has the right permission to access the private key. </value>
+  </data>
+  <data name="WSE594" xml:space="preserve">
+    <value>WSE594: {0} call failed with the following error message: {1}.</value>
+  </data>
+  <data name="WSE595" xml:space="preserve">
+    <value>WSE595: Failed to convert the error code {0}. </value>
+  </data>
+  <data name="WSE596" xml:space="preserve">
+    <value>WSE596: The Kerberos token cannot be stored inside a SCT cookie as it is not reusable. Please override SecurityContextTokenManager.GetTokenInfoData method to store other information inside the cookie. </value>
+  </data>
+  <data name="WSE597" xml:space="preserve">
+    <value>WSE597: Requesting a SecurityContextToken from the TokenIssuer {0} failed.</value>
+  </data>
+  <data name="WSE567" xml:space="preserve">
+    <value>WSE567: The incoming Username token must contain both a nonce and a creation time for the replay detection feature.</value>
+  </data>
+  <data name="WSE566" xml:space="preserve">
+    <value>WSE566: The incoming Username token does not contain a password. The built-in UsernameTokenManager does not support this type of UsernameToken. Please see the documentation for more details on the UsernameTokenManager.AuthenticateToken method.</value>
+  </data>
+  <data name="WSE565" xml:space="preserve">
+    <value>WSE565: The password provided by the SecurityTokenManager does not match the one on the incoming token.</value>
+  </data>
+  <data name="WSE564" xml:space="preserve">
+    <value>WSE564: The UsernameToken must have a PasswordOption property equal to {0}.</value>
+  </data>
+  <data name="WSE563" xml:space="preserve">
+    <value>WSE563: The computed password digest doesn't match that of the incoming username token.</value>
+  </data>
+  <data name="WSE562" xml:space="preserve">
+    <value>WSE562: The incoming username token contains a password hash. The built-in UsernameTokenManager does not support this type of UsernameToken. Please see the documentation for more details on the UsernameTokenManager.AuthenticateToken method.</value>
+  </data>
+  <data name="WSE561" xml:space="preserve">
+    <value>WSE561: The securityToken argument was not of type {0}.</value>
+  </data>
+  <data name="WSE560" xml:space="preserve">
+    <value>WSE560: An incoming UsernameToken was created too far in the past to fit within the time window for replay detection. Therefore, the token is considered to be invalid.</value>
+  </data>
+  <data name="WSE569" xml:space="preserve">
+    <value>WSE569: The ValueType attribute for a Kerberos BinarySecurityToken must be the following qualified name "wsse:Kerberosv5ST" where wsse is any prefix resolves to the following namespace {0}.</value>
+  </data>
+  <data name="WSE568" xml:space="preserve">
+    <value>WSE568: The incoming username token contains an invalid username for window logon.</value>
+  </data>
+  <data name="WSE589" xml:space="preserve">
+    <value>WSE589: Cannot retrieve parent token reference for a derived key token.</value>
+  </data>
+  <data name="WSE588" xml:space="preserve">
+    <value>WSE588: Something inside SecurityContextToken state information has changed and it fails to verify.</value>
+  </data>
+  <data name="WSE581" xml:space="preserve">
+    <value>WSE581: A SignatureConfirmation value in the response message doesn't match the signature value sent in the corresponding request message.  {0} from the request was not found in the response signature confirmation. </value>
+  </data>
+  <data name="WSE580" xml:space="preserve">
+    <value>WSE580: A SignatureConfirmation element is being encrypted but not signed. </value>
+  </data>
+  <data name="WSE583" xml:space="preserve">
+    <value>WSE583: If a request is not signed and server supports signature confirmation, there should be one and only one SignatureConfirmation element in the response without a Value attribute.</value>
+  </data>
+  <data name="WSE582" xml:space="preserve">
+    <value>WSE582: SignatureConfirmation elements in the response is more than the signature elements in the request. The request contains {0} signatures, while the response contains {1} signature confirmations.</value>
+  </data>
+  <data name="WSE585" xml:space="preserve">
+    <value>WSE585: The security token to cancel can not be resolved from the incoming cancel request message.</value>
+  </data>
+  <data name="WSE584" xml:space="preserve">
+    <value>WSE584: The signatureConfirmation elements must be signed.</value>
+  </data>
+  <data name="WSE587" xml:space="preserve">
+    <value>WSE587: The EncodingType is not Base64, please use Identifier property instead and decode it as appropriate.</value>
+  </data>
+  <data name="WSE586" xml:space="preserve">
+    <value>WSE586: The signature confirmation cannot be verified because the correlated security object from the request cannot be found.</value>
+  </data>
+  <data name="WSE051" xml:space="preserve">
+    <value>WSE051: TraceOutputFilter error at file {0}: {1} Using the default file {2}.</value>
+  </data>
+  <data name="WSE050" xml:space="preserve">
+    <value>WSE050: The following exception was encountered: {0}.</value>
+  </data>
+  <data name="WSE053" xml:space="preserve">
+    <value>WSE053: TraceInputFilter error at file {0}: {1} Using the default file {2}.</value>
+  </data>
+  <data name="WSE052" xml:space="preserve">
+    <value>WSE052: An error occurred during the operation of the TraceOutputFilter: {0}.</value>
+  </data>
+  <data name="WSE054" xml:space="preserve">
+    <value>WSE054: An error occurred during the operation of the TraceInputFilter: {0}.</value>
+  </data>
+  <data name="WSE040" xml:space="preserve">
+    <value>WSE040: Type {0} could not be loaded. Please check the configuration file.</value>
+  </data>
+  <data name="WSE041" xml:space="preserve">
+    <value>WSE041: Type {0} does not implement {1}.</value>
+  </data>
+  <data name="WSE042" xml:space="preserve">
+    <value>WSE042: The {0} attribute on the {1} configuration section must be a valid XML QName. The malformed qualified name supplied is: {2}.</value>
+  </data>
+  <data name="WSE043" xml:space="preserve">
+    <value>WSE043: The {0} attribute on the {1} configuration section must not be empty.</value>
+  </data>
+  <data name="WSE044" xml:space="preserve">
+    <value>WSE044: A SecurityTokenManager instantiated from the following type returned a null or empty TokenType property: {0}.</value>
+  </data>
+  <data name="WSE045" xml:space="preserve">
+    <value>WSE045: The security token manager configured for the SecurityContextToken token type must expose a non-null TokenCache property.</value>
+  </data>
+  <data name="WSE046" xml:space="preserve">
+    <value>WSE046: The timeToleranceInSeconds configuration element's value cannot be set larger than 24 hours. The value found is {0}.</value>
+  </data>
+  <data name="WSE047" xml:space="preserve">
+    <value>WSE047: The replayDetection configuration element's windowInSeconds attribute cannot be set to a negative number. The value found is {0}.</value>
+  </data>
+  <data name="WSE048" xml:space="preserve">
+    <value>WSE048: The renewalWindowInSeconds configuration element's value cannot be set to a negative number. The value found is {0}.</value>
+  </data>
+  <data name="WSE049" xml:space="preserve">
+    <value>WSE049: The {0} configuration element's value must be positive or -1. A {1} set to -1 means infinite. The value found is {2}.</value>
+  </data>
+  <data name="WSE062" xml:space="preserve">
+    <value>WSE062: The Timestamp header's &lt;Expires&gt; element is not valid.</value>
+  </data>
+  <data name="WSE063" xml:space="preserve">
+    <value>WSE063: The timestamp {0} in the message is not valid. It must be in this UTC format: yyyy-MM-ddTHH:mm:ssZ.</value>
+  </data>
+  <data name="WSE060" xml:space="preserve">
+    <value>WSE060: The TtlInSeconds property cannot be set to any negative number with the exception of -1. A TtlInSeconds set to -1 means an infinite timeout.</value>
+  </data>
+  <data name="WSE061" xml:space="preserve">
+    <value>WSE061: The Timestamp header's &lt;Created&gt; element is not valid.</value>
+  </data>
+  <data name="WSE066" xml:space="preserve">
+    <value>WSE066: Timestamp is expired. This indicates a stale message but may also be caused by lack of synchronization between sender and receiver clocks. Make sure the clocks are synchronized or use the timeToleranceInSeconds element in the microsoft.web.services3 configuration section to adjust tolerance for lack of clock synchronization. </value>
+  </data>
+  <data name="WSE064" xml:space="preserve">
+    <value>WSE064: A &lt;Created&gt; or &lt;Expires&gt; element contains a ValueType attribute that is not valid. The only supported value for this attribute is xsd:dateTime. The value found has a namespace of {0} and the following name: {1}.</value>
+  </data>
+  <data name="WSE065" xml:space="preserve">
+    <value>WSE065: Creation time of the timestamp is in the future. This typically indicates lack of synchronization between sender and receiver clocks. Make sure the clocks are synchronized or use the timeToleranceInSeconds element in the microsoft.web.services3 configuration section to adjust tolerance for lack of clock synchronization. </value>
+  </data>
+  <data name="WSE017" xml:space="preserve">
+    <value>WSE017: Attribute {1} of the configuration element {0} must contain a positive integer dividable by 8 indicating the length of the derived key for signature in bits. </value>
+  </data>
+  <data name="WSE011" xml:space="preserve">
+    <value>WSE011: The input was not a valid SOAP message because the following header was not understood: {0}.</value>
+  </data>
+  <data name="WSE010" xml:space="preserve">
+    <value>WSE010: The character set indicated in the SOAP envelop does not match the character set specified in the HTTP header of the incoming request.</value>
+  </data>
+  <data name="WSE013" xml:space="preserve">
+    <value>WSE013: The message contains at least one duplicate addressing header {0} to sign.</value>
+  </data>
+  <data name="WSE012" xml:space="preserve">
+    <value>WSE012: The input was not a valid SOAP message because the following information is missing: {0}.</value>
+  </data>
+  <data name="WSE019" xml:space="preserve">
+    <value>WSE019: The input is not a valid {0} element. The value of the {1} attribute is not recognized. The value found is: {2}.</value>
+  </data>
+  <data name="WSE018" xml:space="preserve">
+    <value>WSE018: The static members of the WebServicesConfiguration class cannot be accessed, because the microsoft.web.services3 configuration section handler has not finished initializing.</value>
+  </data>
+  <data name="WSE004" xml:space="preserve">
+    <value>WSE004: The input was not a valid SOAP message because it has no &lt;Body&gt; element.</value>
+  </data>
+  <data name="WSE005" xml:space="preserve">
+    <value>WSE005: The input was not a valid SOAP message because it has either the wrong name or the wrong namespace. The name specified was: {0}. The namespace it was defined under was: {1}.</value>
+  </data>
+  <data name="WSE006" xml:space="preserve">
+    <value>WSE006: One or more SOAP elements named {0} already exist.</value>
+  </data>
+  <data name="WSE007" xml:space="preserve">
+    <value>WSE007: The SoapEnvelope or its SoapContext has already been processed by a Pipeline.</value>
+  </data>
+  <data name="WSE001" xml:space="preserve">
+    <value>WSE001: The input was not a valid {0} element because it contains more than one {1} child element.</value>
+  </data>
+  <data name="WSE002" xml:space="preserve">
+    <value>WSE002: The input was not a valid {0} element because it had either the wrong name or the wrong namespace. The name specified follows: {1}. The namespace it was defined under follows: {2}.</value>
+  </data>
+  <data name="WSE003" xml:space="preserve">
+    <value>WSE003: The input was not a valid SOAP message.</value>
+  </data>
+  <data name="WSE008" xml:space="preserve">
+    <value>WSE008: The input was not a valid SOAP message because it had more than one {0} header.</value>
+  </data>
+  <data name="WSE009" xml:space="preserve">
+    <value>WSE009: The input was not a valid SOAP message because it had more than one element with the following ID value: {0}.</value>
+  </data>
+  <data name="WSE037" xml:space="preserve">
+    <value>WSE037: Type {0} has no suitable constructor.</value>
+  </data>
+  <data name="WSE036" xml:space="preserve">
+    <value>WSE036: The KeyAlgorithm named {0} was not of the expected type {1}</value>
+  </data>
+  <data name="WSE035" xml:space="preserve">
+    <value>WSE035: The timeToleranceInSeconds configuration element's value cannot be set to a negative number. The value found is {0}.</value>
+  </data>
+  <data name="WSE034" xml:space="preserve">
+    <value>WSE034: The ttlInSeconds configuration element's value cannot be set to any negative number with the exception of -1. A ttlInSeconds set to -1 means an infinite timeout. The value found is {0}.</value>
+  </data>
+  <data name="WSE033" xml:space="preserve">
+    <value>WSE033: The {0} configuration element's value must be positive. The value found was {1}.</value>
+  </data>
+  <data name="WSE032" xml:space="preserve">
+    <value>WSE032: There was an error loading the microsoft.web.services3 configuration section.</value>
+  </data>
+  <data name="WSE031" xml:space="preserve">
+    <value>WSE031: Filter: {0} could not be loaded. Please check the configuration file.</value>
+  </data>
+  <data name="WSE030" xml:space="preserve">
+    <value>WSE030: Filter: {0} has no suitable constructor.</value>
+  </data>
+  <data name="WSE039" xml:space="preserve">
+    <value>WSE039: Type {0} does not derive from SecurityContextTokenService.</value>
+  </data>
+  <data name="WSE038" xml:space="preserve">
+    <value>WSE038: Type {0} could not be constructed.</value>
+  </data>
+  <data name="WSE027" xml:space="preserve">
+    <value>WSE027: The Key Algorithm {0} specified in the configuration file is not supported.</value>
+  </data>
+  <data name="WSE024" xml:space="preserve">
+    <value>WSE024: The file {0} must be on the local machine. UNC paths or mapped drives are not supported.</value>
+  </data>
+  <data name="WSE025" xml:space="preserve">
+    <value>WSE025: The input is not a valid {0} element because this required child element is missing: {1}.</value>
+  </data>
+  <data name="WSE022" xml:space="preserve">
+    <value>WSE022: The input is not a valid {0} element because this attribute is unrecognized: {1}.</value>
+  </data>
+  <data name="WSE023" xml:space="preserve">
+    <value>WSE023: The input is not a valid {0} element because this required attribute is missing: {1}.</value>
+  </data>
+  <data name="WSE020" xml:space="preserve">
+    <value>WSE020: The input is not a valid {0} element. The value of the {1} attribute must be positive or -1. The value found is {2}.</value>
+  </data>
+  <data name="WSE021" xml:space="preserve">
+    <value>WSE021: Unrecognized child nodes are not allowed in the following node: {0}.</value>
+  </data>
+  <data name="WSE028" xml:space="preserve">
+    <value>WSE028: An unrecognized configuration element was found: {0}.</value>
+  </data>
+  <data name="WSE029" xml:space="preserve">
+    <value>WSE029: Filter: {0} is not derived from {1}.</value>
+  </data>
+  <data name="WSE712" xml:space="preserve">
+    <value>WSE712: The RequestSecurityToken message must have its SOAP Body signed. Timestamp and the Addressing headers, if present, must also be signed.</value>
+  </data>
+  <data name="WSE713" xml:space="preserve">
+    <value>WSE713: The RequestSecurityToken message must be signed with a token that supports Data Encryption since the SecurityContextTokenService uses that signing token to encrypt the key.</value>
+  </data>
+  <data name="WSE710" xml:space="preserve">
+    <value>WSE710: A server token is required for SecurityContextToken Service. This token is used to sign outgoing RequestSecurityTokenResponse messages and is configured by the &lt;serverToken&gt; configuration element.</value>
+  </data>
+  <data name="WSE711" xml:space="preserve">
+    <value>WSE711: The RequestSecurityToken message must be signed.</value>
+  </data>
+  <data name="WSE716" xml:space="preserve">
+    <value>WSE716: &lt;SecurityTokenReference&gt; child elements within &lt;RequestSecurityTokenResponse&gt; elements are unsupported.</value>
+  </data>
+  <data name="WSE717" xml:space="preserve">
+    <value>WSE717: The &lt;RequestSecurityToken&gt; element contained one or more invalid child elements and/or attributes.</value>
+  </data>
+  <data name="WSE715" xml:space="preserve">
+    <value>WSE715: A &lt;RequestedSecurityToken&gt; element must have a valid security token enclosed as a child element.</value>
+  </data>
+  <data name="WSE718" xml:space="preserve">
+    <value>WSE718: The &lt;RequestType&gt; element is required.</value>
+  </data>
+  <data name="WSE719" xml:space="preserve">
+    <value>WSE719: The &lt;RequestSecurityTokenResponse&gt; element contained one or more invalid child elements and/or attributes.</value>
+  </data>
+  <data name="WSE721" xml:space="preserve">
+    <value>WSE721: Failed to resolve the service key info registered for URI:{0}.</value>
+  </data>
+  <data name="WSE720" xml:space="preserve">
+    <value>WSE720: The following request type is unsupported:{0}.</value>
+  </data>
+  <data name="WSE703" xml:space="preserve">
+    <value>WSE703: A &lt;Base&gt; element may have one and only one child element.</value>
+  </data>
+  <data name="WSE702" xml:space="preserve">
+    <value>WSE702: The RequestSecurityToken element contains more than one &lt;Context&gt; attribute.</value>
+  </data>
+  <data name="WSE701" xml:space="preserve">
+    <value>WSE701: The RequestSecurityTokenResponse element contains more than one &lt;Context&gt; attribute.</value>
+  </data>
+  <data name="WSE707" xml:space="preserve">
+    <value>WSE707: Multiple signatures in a RequestSecurityTokenResponse message without a base token are not supported.</value>
+  </data>
+  <data name="WSE706" xml:space="preserve">
+    <value>WSE706: The issued SecurityToken is either not current or requires immediate renewal.</value>
+  </data>
+  <data name="WSE705" xml:space="preserve">
+    <value>WSE705: A &lt;Lifetime&gt; element contains an unknown element: {0}.</value>
+  </data>
+  <data name="WSE704" xml:space="preserve">
+    <value>WSE704: A &lt;Supporting&gt; element must have at least one child element.</value>
+  </data>
+  <data name="WSE709" xml:space="preserve">
+    <value>WSE709: The RequestSecurityTokenResponse message must be signed.</value>
+  </data>
+  <data name="WSE708" xml:space="preserve">
+    <value>WSE708: Multiple signatures in a RequestSecurityToken message without a base token are not supported.</value>
+  </data>
+  <data name="WSE206" xml:space="preserve">
+    <value>WSE206: The Reference Properties element contains some invalid child elements.  For security reasons, those child elements are not allowed to use the WS-Addressing namespace. </value>
+  </data>
+  <data name="WSE207" xml:space="preserve">
+    <value>WSE207: The Reference Parameters element contains some invalid child elements.  For security reasons, those child elements are not allowed to use the WS-Addressing namespace. </value>
+  </data>
+  <data name="WSE204" xml:space="preserve">
+    <value>WSE204: An address element is required in an EndpointReference.</value>
+  </data>
+  <data name="WSE205" xml:space="preserve">
+    <value>WSE205: RelationshipType attribute can only be of reply type. The following value was found: {0}.</value>
+  </data>
+  <data name="WSE202" xml:space="preserve">
+    <value>WSE202: The Action header is required when other address headers are present.</value>
+  </data>
+  <data name="WSE203" xml:space="preserve">
+    <value>WSE203: The MessageID header is required if the ReplyTo header is present.</value>
+  </data>
+  <data name="WSE201" xml:space="preserve">
+    <value>WSE201: The To header is required if any of other address headers are present.</value>
+  </data>
+  <data name="WSE105" xml:space="preserve">
+    <value>WSE105: An invalid IAsyncResult type was found, the following type was expected: {0}.</value>
+  </data>
+  <data name="WSE104" xml:space="preserve">
+    <value>WSE104: An asynchronous callback raised an exception.</value>
+  </data>
+  <data name="WSE101" xml:space="preserve">
+    <value>WSE101: An asynchronous operation raised an exception.</value>
+  </data>
+  <data name="WSE103" xml:space="preserve">
+    <value>WSE103: The IAsyncResult is not valid. Do not invoke the End portion of an asynchronous operation with a null IAsyncResult.</value>
+  </data>
+  <data name="WSE102" xml:space="preserve">
+    <value>WSE102: The asynchronous operation has already completed. Invoke just once the End portion of an asynchronous operation, with an instance of IAsyncResult.</value>
+  </data>
+  <data name="WSE352" xml:space="preserve">
+    <value>WSE352: The size of the record {0} exceed its limit.  The current record has {1} bytes, and the current limit for one record is {1}. </value>
+  </data>
+  <data name="WSE350" xml:space="preserve">
+    <value>WSE350: In the record {0}, the number of bytes in the Data field is less than {1}, which is the value indicated in the ContentLength field.</value>
+  </data>
+  <data name="WSE351" xml:space="preserve">
+    <value>WSE351: In the record {0}, the number of bytes in the Data field is more than {1}, which is the value indicated in the ContentLength field. The first extra byte found is: {2}.</value>
+  </data>
+  <data name="WSE334" xml:space="preserve">
+    <value>WSE334: The following URI is incorrectly formatted: {0}.</value>
+  </data>
+  <data name="WSE335" xml:space="preserve">
+    <value>WSE335: The typeFormat parameter must not be 0 (Type_T=Unchanged).</value>
+  </data>
+  <data name="WSE336" xml:space="preserve">
+    <value>WSE336: The media type name length must be greater than zero.</value>
+  </data>
+  <data name="WSE337" xml:space="preserve">
+    <value>WSE337: The type name for TypeFormatEnum.None must be null or zero-length.</value>
+  </data>
+  <data name="WSE330" xml:space="preserve">
+    <value>WSE330: Only the first framed record can have the MessageBegin flag set.</value>
+  </data>
+  <data name="WSE331" xml:space="preserve">
+    <value>WSE331: The {0} or {1} content type was expected in the framed record containing the SOAP payload, but the {2} content type was found instead.</value>
+  </data>
+  <data name="WSE332" xml:space="preserve">
+    <value>WSE332: The length of the encoded identifier exceeds 64 KB.</value>
+  </data>
+  <data name="WSE333" xml:space="preserve">
+    <value>WSE333: The length of the encoded type exceeds 64 KB.</value>
+  </data>
+  <data name="WSE338" xml:space="preserve">
+    <value>WSE338: The read or write operation failed because the stream is closed.</value>
+  </data>
+  <data name="WSE339" xml:space="preserve">
+    <value>WSE339: The FramingRecord does not allow write operations.</value>
+  </data>
+  <data name="WSE343" xml:space="preserve">
+    <value>WSE343: The FramingWriter cannot write to the specified stream.</value>
+  </data>
+  <data name="WSE342" xml:space="preserve">
+    <value>WSE342: Failed to read from stream.</value>
+  </data>
+  <data name="WSE341" xml:space="preserve">
+    <value>WSE341: The FramingRecord does not allow read operations.</value>
+  </data>
+  <data name="WSE340" xml:space="preserve">
+    <value>WSE340: The number of bytes written exceeds the specified content length.</value>
+  </data>
+  <data name="WSE347" xml:space="preserve">
+    <value>WSE347: The padding in the identifier field is incorrect. The byte found in the padding field is {0}, which should be 0.</value>
+  </data>
+  <data name="WSE346" xml:space="preserve">
+    <value>WSE346: The padding in the Option field is incorrect. The byte found in the padding field is {0}, which should be 0.</value>
+  </data>
+  <data name="WSE345" xml:space="preserve">
+    <value>WSE345: The default chunk size must be greater than zero.</value>
+  </data>
+  <data name="WSE344" xml:space="preserve">
+    <value>WSE344: The FramingWriter is closed. It cannot create any new records.</value>
+  </data>
+  <data name="WSE349" xml:space="preserve">
+    <value>WSE349: In the record {0}, the padding in the Data field is incorrect. The byte found in the padding field is {1}, which should be 0.</value>
+  </data>
+  <data name="WSE348" xml:space="preserve">
+    <value>WSE348: The padding in the Type field is incorrect, The byte found in the padding field is {0}, which should be 0.</value>
+  </data>
+  <data name="WSE316" xml:space="preserve">
+    <value>WSE316: The Type_Length of the final record chunk must be zero .</value>
+  </data>
+  <data name="WSE317" xml:space="preserve">
+    <value>WSE317: The Type_T of the middle record chunk must be 0 (Type_T=Unchanged).</value>
+  </data>
+  <data name="WSE314" xml:space="preserve">
+    <value>WSE314: The Type_T of the final record chunk must be 0 (Type_T=Unchanged).</value>
+  </data>
+  <data name="WSE315" xml:space="preserve">
+    <value>WSE315: The ID_Length of the final record chunk must be zero.</value>
+  </data>
+  <data name="WSE312" xml:space="preserve">
+    <value>WSE312: The middle record chunk must not be the last record.</value>
+  </data>
+  <data name="WSE313" xml:space="preserve">
+    <value>WSE313: The TYPE Format of the first framed record must be Absolute URI.</value>
+  </data>
+  <data name="WSE310" xml:space="preserve">
+    <value>WSE310: The TYPE Format and the TYPE fields are not matched.</value>
+  </data>
+  <data name="WSE311" xml:space="preserve">
+    <value>WSE311: The Type_T of non_chunked record must not be 0 (Type_T=Unchanged).</value>
+  </data>
+  <data name="WSE318" xml:space="preserve">
+    <value>WSE318: The ID_Length of the middle record must be zero.</value>
+  </data>
+  <data name="WSE319" xml:space="preserve">
+    <value>WSE319: The initial record chunk must not be the last record.</value>
+  </data>
+  <data name="WSE325" xml:space="preserve">
+    <value>WSE325: The ContentLength must be positive or -1 for chunked.</value>
+  </data>
+  <data name="WSE324" xml:space="preserve">
+    <value>WSE324: An attachment with the identifier {0} already exists in the collection.</value>
+  </data>
+  <data name="WSE327" xml:space="preserve">
+    <value>WSE327: The ChunkSize property must be positive.</value>
+  </data>
+  <data name="WSE326" xml:space="preserve">
+    <value>WSE326: This property is only supported when reading a record.</value>
+  </data>
+  <data name="WSE321" xml:space="preserve">
+    <value>WSE321: The provided stream does not support reading.</value>
+  </data>
+  <data name="WSE320" xml:space="preserve">
+    <value>WSE320: The Type_T of initial record chunk must not be 0 (TYPE_T=Unchanged).</value>
+  </data>
+  <data name="WSE323" xml:space="preserve">
+    <value>WSE323: The operation failed because the FramingReader is closed.</value>
+  </data>
+  <data name="WSE322" xml:space="preserve">
+    <value>WSE322: The provided stream does not support writing.</value>
+  </data>
+  <data name="WSE329" xml:space="preserve">
+    <value>WSE329: The last framed record must have the MessageEnd flag set.</value>
+  </data>
+  <data name="WSE328" xml:space="preserve">
+    <value>WSE328: The first framed record must have the MessageBegin flag set.</value>
+  </data>
+  <data name="WSE307" xml:space="preserve">
+    <value>WSE307: When the type format is Unknown, the TYPE_LENGTH and DATA_LENGTH fields must be zero.</value>
+  </data>
+  <data name="WSE306" xml:space="preserve">
+    <value>WSE306: The framed record should have the following version: {1}. Instead, the framed record contains the following version: {0}.</value>
+  </data>
+  <data name="WSE305" xml:space="preserve">
+    <value>WSE305: The RESRVD field must be zero.</value>
+  </data>
+  <data name="WSE304" xml:space="preserve">
+    <value>WSE304: An unrecognized typeFormat was discovered in the framed record.</value>
+  </data>
+  <data name="WSE303" xml:space="preserve">
+    <value>WSE303: The writer needs to be closed because the framed writer has written the last record.</value>
+  </data>
+  <data name="WSE302" xml:space="preserve">
+    <value>WSE302: This framed record was not constructed to use chunked mode, therefore its ChunkSize can not be modified.</value>
+  </data>
+  <data name="WSE301" xml:space="preserve">
+    <value>WSE301: This framed record has been closed, therefore its ChunkSize can not be modified.</value>
+  </data>
+  <data name="WSE309" xml:space="preserve">
+    <value>WSE309: The Type_T of the middle record chunk must not be 0 (Type_T=Unchanged).</value>
+  </data>
+  <data name="WSE308" xml:space="preserve">
+    <value>WSE308: When the type format is Unknown, the TYPE_LENGTH field value must be zero.</value>
+  </data>
+  <data name="WSE848" xml:space="preserve">
+    <value>WSE848: The input argument result is not type of {0}.</value>
+  </data>
+  <data name="WSE840" xml:space="preserve">
+    <value>WSE840: Required header '{0}' is missing.</value>
+  </data>
+  <data name="WSE841" xml:space="preserve">
+    <value>WSE841: An error occured processing an outgoing fault response.</value>
+  </data>
+  <data name="WSE842" xml:space="preserve">
+    <value>WSE842: The service pipeline could not be created.</value>
+  </data>
+  <data name="WSE843" xml:space="preserve">
+    <value>WSE843: The service is unavailable.</value>
+  </data>
+  <data name="WSE844" xml:space="preserve">
+    <value>WSE844: The incoming message doesn't contain the correct information to deserialize input parameters for method {0}.</value>
+  </data>
+  <data name="WSE845" xml:space="preserve">
+    <value>WSE845: If a SOAP method returns a Soap envelope, it must not be the same instance as the request Soap envelope.</value>
+  </data>
+  <data name="WSE846" xml:space="preserve">
+    <value>WSE846: The &lt;wsa:To&gt; header must match the actor URI value of the web service. The actor URI value can be explicitly specified using SoapActorAttribute on the ASMX class. In the absence of the attribute, the actor URI is assumed to be equal to the HTTP Request Url of the incoming message. The &lt;To&gt; header received contained "{0}" while the receiver is expecting "{1}".</value>
+  </data>
+  <data name="WSE847" xml:space="preserve">
+    <value>WSE847: Error trying to listen on port {0}. Please make sure that it is not in use.</value>
+  </data>
+  <data name="WSE819" xml:space="preserve">
+    <value>WSE819: The following SoapMethod has more than one parameter: {0}. These types of methods are not supported in WSE SoapServices. Try to encapsulate all parameters in a data structure or use SoapReceiver instead of SoapService.</value>
+  </data>
+  <data name="WSE818" xml:space="preserve">
+    <value>WSE818: A FaultTo header is not allowed in the request-response messaging pattern. Use one way messaging pattern instead if the FaultTo header is necessary.</value>
+  </data>
+  <data name="WSE815" xml:space="preserve">
+    <value>WSE815: The HTTP SOAPAction header contains a value of {0}. The WS-Addressing Action header contains a value of {1}.  They must be the same if both headers are present.</value>
+  </data>
+  <data name="WSE814" xml:space="preserve">
+    <value>WSE814: The following transport scheme is not supported by this transport implementation: {0}.</value>
+  </data>
+  <data name="WSE817" xml:space="preserve">
+    <value>WSE817: The &lt;To&gt; header must match the Actor attribute on this receiver. The &lt;To&gt; header contained "{0}" whereas the Actor attribute was "{1}".</value>
+  </data>
+  <data name="WSE816" xml:space="preserve">
+    <value>WSE816: The &lt;To&gt; header must match the value of an incoming message's HTTP Request Url if the SOAP receiver does not have an actor name. The &lt;To&gt; header received contained "{0}" while the HTTP Request Url was "{1}".</value>
+  </data>
+  <data name="WSE811" xml:space="preserve">
+    <value>WSE811: Action must be specified if the message is not a response.</value>
+  </data>
+  <data name="WSE810" xml:space="preserve">
+    <value>WSE810: Invalid attempt to reprocess a SoapEnvelope or SoapContext.</value>
+  </data>
+  <data name="WSE813" xml:space="preserve">
+    <value>WSE813: The following transport address could not be mapped to a local network interface: {0}.</value>
+  </data>
+  <data name="WSE812" xml:space="preserve">
+    <value>WSE812: IdleTimeout must be at least 30000 milliseconds.</value>
+  </data>
+  <data name="WSE808" xml:space="preserve">
+    <value>WSE808: The following transport scheme is not supported: {0}.</value>
+  </data>
+  <data name="WSE809" xml:space="preserve">
+    <value>WSE809: Destination property has not been set, Send is invalid at this time.</value>
+  </data>
+  <data name="WSE804" xml:space="preserve">
+    <value>WSE804: The AnonymousRole and AnyRole addresses are not valid transport addresses.</value>
+  </data>
+  <data name="WSE805" xml:space="preserve">
+    <value>WSE805: An HTTP response was received that used the following unsupported ContentType: {0}.</value>
+  </data>
+  <data name="WSE806" xml:space="preserve">
+    <value>WSE806: Attachment serialization is not supported by this formatter.</value>
+  </data>
+  <data name="WSE807" xml:space="preserve">
+    <value>WSE807: A SoapReceiver has already been registered for the specified EndpointReference.</value>
+  </data>
+  <data name="WSE801" xml:space="preserve">
+    <value>WSE801: Channel is closed.</value>
+  </data>
+  <data name="WSE802" xml:space="preserve">
+    <value>WSE802: Unsupported SoapChannelCapabilities Flags.</value>
+  </data>
+  <data name="WSE803" xml:space="preserve">
+    <value>WSE803: A valid HttpContext is required for Active HTTP Listening.</value>
+  </data>
+  <data name="WSE839" xml:space="preserve">
+    <value>WSE839: An HTTP response was received that used the following content type: {0}. The following content type was expected: {1}.</value>
+  </data>
+  <data name="WSE838" xml:space="preserve">
+    <value>WSE838: WSAddressing action of the response message doesn't match the SOAP method ResponseAction declaration.  The value found in the response message is {0}, and the value declared in the SOAP method is {1}.</value>
+  </data>
+  <data name="WSE837" xml:space="preserve">
+    <value>WSE837: SoapVersion of the response message doesn't match the SOAP version of the request message.  The value found in the request message is {0}, and the value found in the response message is {1}.</value>
+  </data>
+  <data name="WSE836" xml:space="preserve">
+    <value>WSE836: SoapVersion of the envelope doesn't match the SOAP version of the proxy.  The value found in the SOAP envelope is {0}, and the value specified in the proxy is {1}.</value>
+  </data>
+  <data name="WSE835" xml:space="preserve">
+    <value>WSE835: The ReplyTo header must use the AnonymousRole for SoapClient Request-Response. Use one way messaging pattern if the ReplyTo header is not AnonymousRole.</value>
+  </data>
+  <data name="WSE834" xml:space="preserve">
+    <value>WSE834: The {0} configuration element's value must be positive, no more than {1}, or -1 (unlimited). The value found was {2}.</value>
+  </data>
+  <data name="WSE833" xml:space="preserve">
+    <value>WSE833: A connection exceeded its timeout during a send or receive operation.</value>
+  </data>
+  <data name="WSE832" xml:space="preserve">
+    <value>WSE832: The thread exceeded the executionTimeout limit while processing a message.</value>
+  </data>
+  <data name="WSE831" xml:space="preserve">
+    <value>WSE831: The value for {0} must not be less than the value for {1}.</value>
+  </data>
+  <data name="WSE830" xml:space="preserve">
+    <value>WSE830: {0} must be at least {1} milliseconds. The value found was: {2}.</value>
+  </data>
+  <data name="WSE828" xml:space="preserve">
+    <value>WSE828: The inbound connection limit cannot be zero or less than -1. The value found was: {0}.</value>
+  </data>
+  <data name="WSE829" xml:space="preserve">
+    <value>WSE829: The outbound connection limit cannot be zero or less than -1. The value found was: {0}.</value>
+  </data>
+  <data name="WSE826" xml:space="preserve">
+    <value>WSE826: The inbound connection limit of {0} connections was exceeded. The connection was rejected.</value>
+  </data>
+  <data name="WSE827" xml:space="preserve">
+    <value>WSE827: The outbound connection limit of {0} connections was exceeded. The connection was rejected.</value>
+  </data>
+  <data name="WSE824" xml:space="preserve">
+    <value>WSE824: The service type cannot be retrieved correctly.</value>
+  </data>
+  <data name="WSE825" xml:space="preserve">
+    <value>WSE825: An inbound connection from {0} was rejected.</value>
+  </data>
+  <data name="WSE822" xml:space="preserve">
+    <value>WSE822: An element with the same key already exists in the collection.</value>
+  </data>
+  <data name="WSE823" xml:space="preserve">
+    <value>WSE823: The type {0} has more than one method registered to handle the SoapMethod {1}.</value>
+  </data>
+  <data name="WSE820" xml:space="preserve">
+    <value>WSE820: Web Service methods cannot be static.</value>
+  </data>
+  <data name="WSE821" xml:space="preserve">
+    <value>WSE821: A channel must have a corresponding endpoint.</value>
+  </data>
+  <data name="WSE914" xml:space="preserve">
+    <value>WSE914: This instance of derived key token does not support encryption, decryption, or key wrapping. It can only be used to sign or verify signature. Please make sure that the length of the derived key matches the length of the key required by the symmetric encryption algorithm configured for the derived key token manager. </value>
+  </data>
+  <data name="WSE910" xml:space="preserve">
+    <value>WSE910: An error happened during the processing of a response message, and you can find the error in the inner exception.  You can also find the response message in the Response property.</value>
+  </data>
+  <data name="WSE911" xml:space="preserve">
+    <value>WSE911: Fail to receive the response message.</value>
+  </data>
+  <data name="WSE912" xml:space="preserve">
+    <value>WSE912: The SOAP version in the request message is not supported by the receiver. The request message is using {0}.</value>
+  </data>
+  <data name="WSE913" xml:space="preserve">
+    <value>WSE913: The content type header in the request message is not supported by the receiver. The request message is using {0}.</value>
+  </data>
+  <data name="WSE909" xml:space="preserve">
+    <value>WSE909: The key retrieval for KerberosToken is not supported on Windows 2000 server.</value>
+  </data>
+  <data name="WSE908" xml:space="preserve">
+    <value>WSE908: The &lt;{0}&gt; element must not contain an empty child text node.</value>
+  </data>
+  <data name="WSE905" xml:space="preserve">
+    <value>WSE905: The &lt;{0}&gt; element should not have any attributes other than namespace declarations.</value>
+  </data>
+  <data name="WSE904" xml:space="preserve">
+    <value>WSE904: The &lt;{0}&gt; element should not have any child nodes other than text.</value>
+  </data>
+  <data name="WSE907" xml:space="preserve">
+    <value>WSE907: The &lt;{0}&gt; element should not have any child nodes other than text.</value>
+  </data>
+  <data name="WSE906" xml:space="preserve">
+    <value>WSE906: The &lt;{0}&gt; element should not have any child nodes other than text.</value>
+  </data>
+  <data name="WSE901" xml:space="preserve">
+    <value>WSE901: The following QName is improperly formed: {0}.</value>
+  </data>
+  <data name="WSE903" xml:space="preserve">
+    <value>WSE903: No suitable constructor could be found to deserialize type {0}.</value>
+  </data>
+  <data name="WSE902" xml:space="preserve">
+    <value>WSE902: The namespace for the following prefix could not be resolved: {0}.</value>
+  </data>
+  <data name="unsafe_UnableToRetrieveKerbTicket" xml:space="preserve">
+    <value>The Kerberos ticket could not be retrieved. The RetrieveKerbTicket call failed with the following message: {0}.</value>
+  </data>
+  <data name="Cryptography_Xml_UnknownKeyValueType" xml:space="preserve">
+    <value>Unknown key value type.</value>
+  </data>
+  <data name="TimestampCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: timestamp is not present</value>
+  </data>
+  <data name="ExceptionThrownWhenProcessingMessage" xml:space="preserve">
+    <value>Exception thrown: {0}</value>
+  </data>
+  <data name="Cryptography_Xml_LoadKeyFailed" xml:space="preserve">
+    <value>A signing key is not loaded.</value>
+  </data>
+  <data name="Cryptography_Xml_CreateHashAlgorithmFailed" xml:space="preserve">
+    <value>Could not create the hash algorithm object.</value>
+  </data>
+  <data name="Cryptography_Xml_CreatedKeyFailed" xml:space="preserve">
+    <value>Failed to create the signing key.</value>
+  </data>
+  <data name="CustomHeaderSignatureCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: signature does not cover Soap header {1}:{0}</value>
+  </data>
+  <data name="EncryptionTokenCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: encryption token is not correlated to a security token from the request</value>
+  </data>
+  <data name="Cryptography_Xml_ReferenceElementRequired" xml:space="preserve">
+    <value>At least one Reference element is required.</value>
+  </data>
+  <data name="unsafe_UnableToAdjustTokenPrivilege" xml:space="preserve">
+    <value>The Kerberos token's privileges could not be adjusted. The last error message is: {0}.</value>
+  </data>
+  <data name="Cryptography_Xml_UnknownTransform" xml:space="preserve">
+    <value>An unknown transform has been encountered.</value>
+  </data>
+  <data name="SignatureConfirmationCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: signature confirmation is not present or not protected properly</value>
+  </data>
+  <data name="unsafe_UnableToGetLogonSessionData" xml:space="preserve">
+    <value>The Logon Session Data could not be acquired. The LsaGetLogonSessionData returned the following error code: {0}.</value>
+  </data>
+  <data name="unsafe_UnableToValidateIncomingKerbST" xml:space="preserve">
+    <value>The incoming Kerberos service ticket could not be validated. The LsaLogonUser call failed with the following message: {0}. The substatus is: {1}.</value>
+  </data>
+  <data name="Cryptography_Xml_KeyInfoRequired" xml:space="preserve">
+    <value>A KeyInfo element is required to check the signature.</value>
+  </data>
+  <data name="SignatureEncryptionCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: signature or signature confirmation is not encrypted</value>
+  </data>
+  <data name="unsafe_UnableToAcquireKerberosCredentialHandle" xml:space="preserve">
+    <value>The Kerberos credential handle could not be acquired. The AcquireCredentialsHandle call returned the following error code: {0}.</value>
+  </data>
+  <data name="Cryptography_Xml_DigestMethodRequired" xml:space="preserve">
+    <value>A DigestMethod must be specified on a Reference before generating XML.</value>
+  </data>
+  <data name="unsafe_UnableToDeregisterLogonProcess" xml:space="preserve">
+    <value>The LsaDeregisterLogonProcess process failed with the following message: {0}.</value>
+  </data>
+  <data name="Cryptography_Xml_SignedInfoRequired" xml:space="preserve">
+    <value>Signature requires a SignedInfo.</value>
+  </data>
+  <data name="BodyEncryptionCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: body of the message is not encrypted, or is encrypted with a token of an unexpected type</value>
+  </data>
+  <data name="unsafe_UnableToAcquireKerbAuthPackage" xml:space="preserve">
+    <value>The Kerberos authentication package could not be acquired. The LsaCallAuthenticationPackage call failed with the following message: {0}.</value>
+  </data>
+  <data name="unsafe_UnableToAdjustTokenPrivilegeNoErrorCode" xml:space="preserve">
+    <value>The Kerberos token's privileges could not be adjusted.</value>
+  </data>
+  <data name="Cryptography_Xml_SoapHeader" xml:space="preserve">
+    <value>The Encryption Type="{0}" is not allowed for SOAP Headers</value>
+  </data>
+  <data name="Cryptography_Xml_SignatureMethodKeyMismatch" xml:space="preserve">
+    <value>The key does not fit the SignatureMethod.</value>
+  </data>
+  <data name="Cryptography_Xml_InvalidElement" xml:space="preserve">
+    <value>Malformed element {0}.</value>
+  </data>
+  <data name="Cryptography_Xml_SignatureValueRequired" xml:space="preserve">
+    <value>Signature requires a SignatureValue.</value>
+  </data>
+  <data name="unsafe_UnableToLsaConnectUntrusted" xml:space="preserve">
+    <value>The current logon handle could not be acquired. The LsaConnectUntrusted call failed with the following message: {0}.</value>
+  </data>
+  <data name="SignatureOptionsCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: signature does not cover the '{0}' element of the message</value>
+  </data>
+  <data name="Cryptography_Xml_InvalidSignatureLength" xml:space="preserve">
+    <value>The length of the signature with a MAC should be less than the hash output length.</value>
+  </data>
+  <data name="DerivedKeyTokenCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: signature and encryption derived key token is the same</value>
+  </data>
+  <data name="Cryptography_Xml_DigestValueRequired" xml:space="preserve">
+    <value>A Reference must contain a DigestValue.</value>
+  </data>
+  <data name="EnteringFilter" xml:space="preserve">
+    <value>Entering SOAP filter {0}</value>
+  </data>
+  <data name="unsafe_UnableToLookupTCBPrivilege" xml:space="preserve">
+    <value>The TCB privilege for the current account could not be looked up. The LookupPrivilegeValue call returned the following error code: 0.</value>
+  </data>
+  <data name="UsernameTokenEncryptionCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: username-password token is not encrypted</value>
+  </data>
+  <data name="SignatureTokenCheckFailed" xml:space="preserve">
+    <value>Protection requirements not satisfied: signature token is not correlated to a security token from the request</value>
+  </data>
+  <data name="ProcessedMessage" xml:space="preserve">
+    <value>Processed message</value>
+  </data>
+  <data name="Cryptography_Xml_CreateTransformFailed" xml:space="preserve">
+    <value>Could not create the XML transformation identified by the URI {0}.</value>
+  </data>
+  <data name="Cryptography_Xml_InvalidSignatureLength2" xml:space="preserve">
+    <value>The length in bits of the signature with a MAC should be a multiple of 8.</value>
+  </data>
+</root>

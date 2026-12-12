@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90440436-06EE-4ED4-9324-760046A2B129}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Google.Apis.Calendar.v3</RootNamespace>
+    <AssemblyName>Google.Apis.Calendar.v3</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AclResource.cs" />
+    <Compile Include="CalendarBaseServiceRequest.cs" />
+    <Compile Include="CalendarListResource.cs" />
+    <Compile Include="CalendarService.cs" />
+    <Compile Include="CalendarsResource.cs" />
+    <Compile Include="ChannelsResource.cs" />
+    <Compile Include="ColorsResource.cs" />
+    <Compile Include="Data\Acl.cs" />
+    <Compile Include="Data\AclRule.cs" />
+    <Compile Include="Data\Calendar.cs" />
+    <Compile Include="Data\CalendarList.cs" />
+    <Compile Include="Data\CalendarListEntry.cs" />
+    <Compile Include="Data\CalendarNotification.cs" />
+    <Compile Include="Data\Channel.cs" />
+    <Compile Include="Data\ColorDefinition.cs" />
+    <Compile Include="Data\Colors.cs" />
+    <Compile Include="Data\DeepLinkData.cs" />
+    <Compile Include="Data\DisplayInfo.cs" />
+    <Compile Include="Data\Error.cs" />
+    <Compile Include="Data\Event.cs" />
+    <Compile Include="Data\EventAttachment.cs" />
+    <Compile Include="Data\EventAttendee.cs" />
+    <Compile Include="Data\EventDateTime.cs" />
+    <Compile Include="Data\EventHabitInstance.cs" />
+    <Compile Include="Data\EventReminder.cs" />
+    <Compile Include="Data\Events.cs" />
+    <Compile Include="Data\FreeBusyCalendar.cs" />
+    <Compile Include="Data\FreeBusyGroup.cs" />
+    <Compile Include="Data\FreeBusyRequest.cs" />
+    <Compile Include="Data\FreeBusyRequestItem.cs" />
+    <Compile Include="Data\FreeBusyResponse.cs" />
+    <Compile Include="Data\HabitInstanceData.cs" />
+    <Compile Include="Data\LaunchInfo.cs" />
+    <Compile Include="Data\Link.cs" />
+    <Compile Include="Data\Setting.cs" />
+    <Compile Include="Data\Settings.cs" />
+    <Compile Include="Data\TimePeriod.cs" />
+    <Compile Include="EventsResource.cs" />
+    <Compile Include="FreebusyResource.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SettingsResource.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Google.Apis.Core\Google.Apis.Core.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B12A}</Project>
+      <Name>Google.Apis.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Google.Apis\Google.Apis.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B12B}</Project>
+      <Name>Google.Apis</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Newtonsoft.Json\Newtonsoft.Json.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B154}</Project>
+      <Name>Newtonsoft.Json</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

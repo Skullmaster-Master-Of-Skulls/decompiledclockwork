@@ -1,0 +1,748 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-2903" xml:space="preserve">
+    <value>객체 속성 및 모음 요소에 대해서는 {0}에서 {1}(으)로의 변환이 지원되지 않습니다.</value>
+  </data>
+  <data name="-2902" xml:space="preserve">
+    <value>사용자 정의 유형 {0}은(는) {1} 요구 사항을 구현하지 않습니다.</value>
+  </data>
+  <data name="-2901" xml:space="preserve">
+    <value>{0}에 대한 사용자 정의 유형 매핑이 지정되지 않았거나 부적합합니다.</value>
+  </data>
+  <data name="-2905" xml:space="preserve">
+    <value>객체 속성이 사용자 정의 유형 멤버에 매핑되어 있지 않습니다.</value>
+  </data>
+  <data name="-2904" xml:space="preserve">
+    <value>객체 속성 및 모음 요소에 대해서는 {0}에서 {1}(으)로의 매핑이 지원되지 않습니다.</value>
+  </data>
+  <data name="-2950" xml:space="preserve">
+    <value>'{0}' 섹션은 구성 파일당 한 번만 나타날 수 있습니다.</value>
+  </data>
+  <data name="-2802" xml:space="preserve">
+    <value>Oracle Database Server에 대해 설정되는 초당 세션 수</value>
+  </data>
+  <data name="-2803" xml:space="preserve">
+    <value>Oracle Database Server에 대해 처리되는 초당 세션 수</value>
+  </data>
+  <data name="-2801" xml:space="preserve">
+    <value>Oracle Data Provider for .NET의 다양한 성능 카운터를 표시합니다.</value>
+  </data>
+  <data name="-2806" xml:space="preserve">
+    <value>총 활성 접속 풀 수</value>
+  </data>
+  <data name="-2807" xml:space="preserve">
+    <value>사용 중인 총 접속 수</value>
+  </data>
+  <data name="-2804" xml:space="preserve">
+    <value>접속 풀에서 보내는 초당 활성 접속 수</value>
+  </data>
+  <data name="-2805" xml:space="preserve">
+    <value>접속 풀로 돌려 보내는 초당 활성 접속 수</value>
+  </data>
+  <data name="-2808" xml:space="preserve">
+    <value>모든 접속 풀에서 사용할 수 있는 총 접속 수</value>
+  </data>
+  <data name="-2809" xml:space="preserve">
+    <value>곧 삭제될 수 있는 비활성 접속 풀 수</value>
+  </data>
+  <data name="-2813" xml:space="preserve">
+    <value>풀에서 곧 사용할 수 있게 될 접속 수입니다. 이러한 접속은 사용자에 의해 종료되었지만 현재 특정 작업(예: 트랜잭션 완료)을 기다리고 있습니다. 작업이 완료되면 사용 가능한 접속으로 다시 풀에 지정될 수 있습니다.</value>
+  </data>
+  <data name="-2812" xml:space="preserve">
+    <value>암시적으로 수집된 불필요한 접속 수</value>
+  </data>
+  <data name="-2811" xml:space="preserve">
+    <value>풀링된 활성 접속 수</value>
+  </data>
+  <data name="-2810" xml:space="preserve">
+    <value>풀링되지 않은 활성 접속 수</value>
+  </data>
+  <data name="-2300" xml:space="preserve">
+    <value>유니코드 바이트 배열 작업의 경우 특정 매개변수가 짝수 값이어야 합니다.</value>
+  </data>
+  <data name="-2201" xml:space="preserve">
+    <value>파일이 이미 열려 있습니다.</value>
+  </data>
+  <data name="-2202" xml:space="preserve">
+    <value>종료된 객체에 대해 부적합한 작업입니다.</value>
+  </data>
+  <data name="-2750" xml:space="preserve">
+    <value>대량 복사 작업이 진행 중입니다.</value>
+  </data>
+  <data name="-2751" xml:space="preserve">
+    <value>매핑 모음의 모든 매핑은 이름별 또는 서수별 매핑이어야 합니다.</value>
+  </data>
+  <data name="-2752" xml:space="preserve">
+    <value>OracleRowsCopied 이벤트에서는 이 작업이 지원되지 않습니다.</value>
+  </data>
+  <data name="-2753" xml:space="preserve">
+    <value>대량 복사 작업이 중단됨</value>
+  </data>
+  <data name="-2754" xml:space="preserve">
+    <value>행 '{0}' 열 '{1}'에 오류 발생</value>
+  </data>
+  <data name="-2755" xml:space="preserve">
+    <value>대량 복사 작업 시간이 초과됨</value>
+  </data>
+  <data name="-2705" xml:space="preserve">
+    <value>이 작업은 내부 컨텍스트 접속으로 생성된 객체에서 지원되지 않습니다.</value>
+  </data>
+  <data name="-2704" xml:space="preserve">
+    <value>컨텍스트 접속이 이미 설정되었습니다.</value>
+  </data>
+  <data name="-2706" xml:space="preserve">
+    <value>사용자 정의 유형은 컨텍스트 접속에서 지원되지 않습니다.</value>
+  </data>
+  <data name="-2701" xml:space="preserve">
+    <value>이 작업은 비Oracle-CLR 스레드에서 지원되지 않습니다.</value>
+  </data>
+  <data name="-2703" xml:space="preserve">
+    <value>이 작업은 컨텍스트 접속에서 지원되지 않습니다.</value>
+  </data>
+  <data name="-2702" xml:space="preserve">
+    <value>이 작업은 Oracle .NET 내장 프로시저에서 지원되지 않습니다.</value>
+  </data>
+  <data name="-2651" xml:space="preserve">
+    <value>OracleNotificationRequest 객체가 명령에 존재합니다.</value>
+  </data>
+  <data name="-2653" xml:space="preserve">
+    <value>통지 등록이 등록되지 않은 상태입니다.</value>
+  </data>
+  <data name="-2652" xml:space="preserve">
+    <value>통지 리스너가 이미 시작되었습니다.</value>
+  </data>
+  <data name="-2655" xml:space="preserve">
+    <value>통지 요청과 연관된 OracleDependency 인스턴스가 존재하지 않습니다.</value>
+  </data>
+  <data name="-2654" xml:space="preserve">
+    <value>데이터베이스 변경 통지 기능은 이 버전의 데이터베이스에서 지원되지 않습니다.</value>
+  </data>
+  <data name="-2656" xml:space="preserve">
+    <value>통지 포트를 사용할 수 없습니다.</value>
+  </data>
+  <data name="-2601" xml:space="preserve">
+    <value>제공자 유형은 .NET 유형으로 나타낼 수 없습니다.</value>
+  </data>
+  <data name="-2602" xml:space="preserve">
+    <value>{0}바이트 또는 문자보다 큰 오프셋은 지원되지 않습니다.</value>
+  </data>
+  <data name="-2502" xml:space="preserve">
+    <value>널 데이터에 부적합한 작업입니다.</value>
+  </data>
+  <data name="-2501" xml:space="preserve">
+    <value>비교할 두 유형에 서로 다른 대조가 있습니다.</value>
+  </data>
+  <data name="-1300" xml:space="preserve">
+    <value>OracleParameter 객체가 이미 모음에 포함되어 있습니다.</value>
+  </data>
+  <data name="-1010" xml:space="preserve">
+    <value>이 작업의 경우 객체가 동일한 접속을 사용해야 합니다.</value>
+  </data>
+  <data name="-1011" xml:space="preserve">
+    <value>'승격 가능한 트랜잭션' 속성이 '로컬'로 설정된 경우 하나의 접속만 트랜잭션 컨텍스트에서 허용됩니다.</value>
+  </data>
+  <data name="-1012" xml:space="preserve">
+    <value>풀링된 접속 요청 시간이 초과되었습니다.</value>
+  </data>
+  <data name="-1013" xml:space="preserve">
+    <value>OCI 자동 튜닝이 일부 ODP.NET 기능과 호환되지 않습니다.</value>
+  </data>
+  <data name="-1014" xml:space="preserve">
+    <value>접속과 연관된 트랜잭션이 완료되었지만 아직 배치되지 않았습니다. 이 접속에서 SQL 문을 실행할 트랜잭션을 배치하십시오.</value>
+  </data>
+  <data name="-1015" xml:space="preserve">
+    <value>해당 기능은 Oracle Database 버전 {0}에서 사용할 수 없습니다.</value>
+  </data>
+  <data name="-1016" xml:space="preserve">
+    <value>서비스 재배치 접속 시간 초과</value>
+  </data>
+  <data name="-1032" xml:space="preserve">
+    <value>'{0}' 스키마는 '{1}' 제한을 초과하여 지원하지 않습니다.</value>
+  </data>
+  <data name="-1033" xml:space="preserve">
+    <value>데이터베이스에서 '{0}' 메타데이터 인출을 실패했습니다.</value>
+  </data>
+  <data name="-1030" xml:space="preserve">
+    <value>요청된 모음 '{0}'은(는) 정의되지 않았습니다.</value>
+  </data>
+  <data name="-1031" xml:space="preserve">
+    <value>이 버전의 데이터베이스는 '{0}' 스키마를 지원하지 않습니다.</value>
+  </data>
+  <data name="-1036" xml:space="preserve">
+    <value>사용자 정의된 XML 파일 '{0}'을(를) 찾을 수 없습니다.</value>
+  </data>
+  <data name="-1034" xml:space="preserve">
+    <value>'{0}' 모음에 대해 지정된 PopulationString이 없습니다.</value>
+  </data>
+  <data name="-1035" xml:space="preserve">
+    <value>'{0}' 모음에 대한 XML 메타데이터 스트림을 가져올 수 없습니다.</value>
+  </data>
+  <data name="-1009" xml:space="preserve">
+    <value>'{0}'은(는) 부적합한 값 '{1}'(으)로 설정할 수 없습니다.</value>
+  </data>
+  <data name="-1008" xml:space="preserve">
+    <value>'{0}'은(는) 부적합한 접속 문자열 속성입니다.</value>
+  </data>
+  <data name="-1001" xml:space="preserve">
+    <value>이 작업을 위해서는 접속을 설정해야 합니다.</value>
+  </data>
+  <data name="-1000" xml:space="preserve">
+    <value>접속 요청 시간이 초과되었습니다.</value>
+  </data>
+  <data name="-1003" xml:space="preserve">
+    <value>접속이 설정된 경우 ConnectionString 속성을 설정할 수 없습니다.</value>
+  </data>
+  <data name="-1002" xml:space="preserve">
+    <value>IsolationLevel은 ReadCommitted 또는 Serializable이어야 합니다.</value>
+  </data>
+  <data name="-1005" xml:space="preserve">
+    <value>접속이 이미 설정되어 있습니다.</value>
+  </data>
+  <data name="-1004" xml:space="preserve">
+    <value>이 객체는 다시 설정된 접속을 사용할 수 없습니다.</value>
+  </data>
+  <data name="-1007" xml:space="preserve">
+    <value>접속 문자열 형식이 잘못되었습니다.</value>
+  </data>
+  <data name="-1006" xml:space="preserve">
+    <value>접속이 이미 로컬 또는 분산 트랜잭션의 일부입니다.</value>
+  </data>
+  <data name="-1054" xml:space="preserve">
+    <value>Oracle Services for Microsoft Transaction Server(관리)에는 .NET Framework 4.5.2 이상이 필요합니다.</value>
+  </data>
+  <data name="-1050" xml:space="preserve">
+    <value>분산 트랜잭션에 편입할 수 없습니다.</value>
+  </data>
+  <data name="-1051" xml:space="preserve">
+    <value>OraMTS를 로드할 수 없습니다.</value>
+  </data>
+  <data name="-1052" xml:space="preserve">
+    <value>승격 가능한 트랜잭션에 Oracle Database 11.1.0.7.0 또는 이후 버전이 필요합니다.</value>
+  </data>
+  <data name="-1053" xml:space="preserve">
+    <value>가능한 원인은 복구 서비스 호스트 이름의 크기와 관련되었을 수 있습니다.</value>
+  </data>
+  <data name="-1556" xml:space="preserve">
+    <value>이 작업에 대한 선택 목록에는 PRIMARY KEY, ROWID 또는 UNIQUE NOT NULL 열이 필요합니다.</value>
+  </data>
+  <data name="-1504" xml:space="preserve">
+    <value>부적합한 데이터 길이가 요청되었습니다.</value>
+  </data>
+  <data name="-1505" xml:space="preserve">
+    <value>제공된 데이터가 없을 때 읽으려는 부적합한 시도입니다.</value>
+  </data>
+  <data name="-1501" xml:space="preserve">
+    <value>열에 널 데이터가 있습니다.</value>
+  </data>
+  <data name="-1502" xml:space="preserve">
+    <value>결과 집합에서 지정된 열을 찾을 수 없습니다.</value>
+  </data>
+  <data name="-1503" xml:space="preserve">
+    <value>부적합한 열 인덱스가 지정되었습니다.</value>
+  </data>
+  <data name="-1202" xml:space="preserve">
+    <value>{0}이(가) 부적합합니다.</value>
+  </data>
+  <data name="-1201" xml:space="preserve">
+    <value>매개변수 바인딩이 부적합합니다.</value>
+  </data>
+  <data name="-1704" xml:space="preserve">
+    <value>매개변수 위치 {0}에 지원되지 않는 PL/SQL 데이터 유형이 있습니다.</value>
+  </data>
+  <data name="-1702" xml:space="preserve">
+    <value>동적 SQL 생성을 실패했습니다. 키 정보를 찾을 수 없습니다.</value>
+  </data>
+  <data name="-1703" xml:space="preserve">
+    <value>{0}은(는) {1}을(를) 지원하지 않습니다.</value>
+  </data>
+  <data name="-1701" xml:space="preserve">
+    <value>동적 SQL 생성을 실패했습니다. 기본 테이블을 찾을 수 없거나 둘 이상의 기본 테이블이 발견되었습니다.</value>
+  </data>
+  <data name="-1450" xml:space="preserve">
+    <value>지원되지 않는 열 데이터 유형입니다.</value>
+  </data>
+  <data name="-1602" xml:space="preserve">
+    <value>OracleCommand.BindByName 속성값은 OracleDataAdapter에서 각 명령에 대해 동일해야 합니다.</value>
+  </data>
+  <data name="-1601" xml:space="preserve">
+    <value>안전한 유형 매핑에 대해 지원되지 않는 유형이 지정되었습니다.</value>
+  </data>
+  <data name="-1600" xml:space="preserve">
+    <value>현재 결과 집합은 전달만 가능합니다.</value>
+  </data>
+  <data name="-4000" xml:space="preserve">
+    <value>TimesTen 데이터베이스 버전이 필요한 최소 버전인 {0}보다 낮습니다.</value>
+  </data>
+  <data name="-3100" xml:space="preserve">
+    <value>Oracle 문자를 유니코드에 매핑할 수 없습니다.</value>
+  </data>
+  <data name="-3101" xml:space="preserve">
+    <value>유니코드를 Oracle 문자에 매핑할 수 없습니다.</value>
+  </data>
+  <data name="-3000" xml:space="preserve">
+    <value>데이터 제공자 내부 오류</value>
+  </data>
+  <data name="-3508" xml:space="preserve">
+    <value>ONS: {0}: {1}이(가) 존재하지 않습니다!</value>
+  </data>
+  <data name="-3506" xml:space="preserve">
+    <value>ONS: 노드 목록이 구성되지 않았습니다.</value>
+  </data>
+  <data name="-3507" xml:space="preserve">
+    <value>ONS: 구성 파일에서 포트 항목을 찾을 수 없습니다. </value>
+  </data>
+  <data name="-3504" xml:space="preserve">
+    <value>ONS: 가입 요청이 {0}밀리초 후 시간 초과되었습니다. 가능한 원인: OPMN이 실행 중이 아니거나, 중복된 포트 값을 사용하여 대체 ORACLE_HOME에서 OPMN을 실행 중이거나, OPMN이 잘못 구성되었을 수 있습니다.</value>
+  </data>
+  <data name="-3505" xml:space="preserve">
+    <value>ONS: 알 수 없는 이유로 인해 가입을 실패했습니다.</value>
+  </data>
+  <data name="-3502" xml:space="preserve">
+    <value>ONS: {0}: 제공된 ONS 구성에 잘못된 형식의 노드('host:port' 필요): {1}</value>
+  </data>
+  <data name="-3503" xml:space="preserve">
+    <value>ONS: {0}: 구성에서 서버 노드를 가져오는 중 오류 발생:{1}</value>
+  </data>
+  <data name="-3500" xml:space="preserve">
+    <value>ONS: {0}: 치명적 host:port 목록 구문 분석 오류: {1}</value>
+  </data>
+  <data name="-3501" xml:space="preserve">
+    <value>ONS: {0}: 적합한 host:port 값 없음: {1}</value>
+  </data>
+  <data name="-6800" xml:space="preserve">
+    <value>네트워크 이름 지정: 발견되었거나 구성된 LDAP 서버가 없습니다.</value>
+  </data>
+  <data name="-6503" xml:space="preserve">
+    <value>네트워크 라이브러리: OraBuf는 최소한 하나 이상의 데이터 세그먼트를 포함해야 합니다.</value>
+  </data>
+  <data name="-6502" xml:space="preserve">
+    <value>네트워크 라이브러리: OraBuf 크기 오버플로우</value>
+  </data>
+  <data name="-6501" xml:space="preserve">
+    <value>네트워크 라이브러리: OraBuf 세그먼트는 단조 방식으로 증가해야 합니다.</value>
+  </data>
+  <data name="-6500" xml:space="preserve">
+    <value>네트워크 라이브러리: TNS 접속 문자열 누락</value>
+  </data>
+  <data name="-6403" xml:space="preserve">
+    <value>네트워크 전송: TCP 전송 주소 접속 실패</value>
+  </data>
+  <data name="-6400" xml:space="preserve">
+    <value>네트워크 전송: 전자 지갑 위치 구문 분석 중 SSL 실패</value>
+  </data>
+  <data name="-6309" xml:space="preserve">
+    <value>고유 서비스: 부적합한 드라이버 이름</value>
+  </data>
+  <data name="-6308" xml:space="preserve">
+    <value>고유 서비스: 서비스 클래스를 초기화하는 데 실패했습니다.</value>
+  </data>
+  <data name="-6307" xml:space="preserve">
+    <value>고유 서비스: 부적합한 NA 인증 상태가 수신되었습니다.</value>
+  </data>
+  <data name="-6306" xml:space="preserve">
+    <value>고유 서비스: 부적합한 NA 슈퍼바이져 상태가 수신되었습니다.</value>
+  </data>
+  <data name="-6314" xml:space="preserve">
+    <value>고유 서비스: 예상치 않은 NA 패킷 유형</value>
+  </data>
+  <data name="-6310" xml:space="preserve">
+    <value>고유 서비스: 배열 헤더 오류(매직 또는 유형 오류)</value>
+  </data>
+  <data name="-6312" xml:space="preserve">
+    <value>고유 서비스: 부적합한 NA 패킷 유형 길이</value>
+  </data>
+  <data name="-6313" xml:space="preserve">
+    <value>고유 서비스: 부적합한 NA 패킷 유형</value>
+  </data>
+  <data name="-6329" xml:space="preserve">
+    <value>고유 서비스: NTS 인증 부적합한 SSPI 패킷</value>
+  </data>
+  <data name="-6328" xml:space="preserve">
+    <value>고유 서비스: NTS 인증 SSPI 프로토콜 오류</value>
+  </data>
+  <data name="-6321" xml:space="preserve">
+    <value>고유 서비스: 완전하지 않은 NA 서비스가 서버에서 수신되었습니다.</value>
+  </data>
+  <data name="-6320" xml:space="preserve">
+    <value>고유 서비스: 부적합한 NA 서비스가 서버에서 수신되었습니다.</value>
+  </data>
+  <data name="-6330" xml:space="preserve">
+    <value>NA Kerberos5: 다음 단계에서 인증 핸드쉐이크 실패: %s</value>
+  </data>
+  <data name="-6331" xml:space="preserve">
+    <value>NTS Kerberos5: 다음 단계에서 인증 핸드쉐이크 실패: %s</value>
+  </data>
+  <data name="-6002" xml:space="preserve">
+    <value>Oracle 통신: 수신 끝점이 설정되지 않은 상태로 응답이 시도되었습니다.</value>
+  </data>
+  <data name="-6000" xml:space="preserve">
+    <value>Oracle 통신: 중단/재설정 모드가 아닐 때 재설정이 시도되었습니다.</value>
+  </data>
+  <data name="-6001" xml:space="preserve">
+    <value>Oracle 통신: 서버에 접속하는 데 실패했거나 접속 문자열을 구문 분석하는 데 실패했습니다.</value>
+  </data>
+  <data name="-5001" xml:space="preserve">
+    <value>테이블/뷰에 정의된 기본 키가 없습니다. 엔티티가 읽기 전용입니다.</value>
+  </data>
+  <data name="-5000" xml:space="preserve">
+    <value>Niladic 함수는 매개변수를 가질 수 없습니다.</value>
+  </data>
+  <data name="-5002" xml:space="preserve">
+    <value>이 기능은 LINQ에서 엔티티로만 호출할 수 있습니다.</value>
+  </data>
+  <data name="-7502" xml:space="preserve">
+    <value>접속이 열려 있으면 {0} 속성을 설정할 수 없습니다.</value>
+  </data>
+  <data name="-7503" xml:space="preserve">
+    <value>접속이 닫혀 있으면 {0} 속성을 설정할 수 없습니다.</value>
+  </data>
+  <data name="-7500" xml:space="preserve">
+    <value>{1} 기능을 사용하려면 Oracle Database {0} 이상이 필요합니다.</value>
+  </data>
+  <data name="-7501" xml:space="preserve">
+    <value>{1} 속성이 설정되어 있으면 {0} 속성도 설정해야 합니다.</value>
+  </data>
+  <data name="-7504" xml:space="preserve">
+    <value>{0} 속성은 cpversion 2.0 이상으로만 액세스할 수 있습니다.</value>
+  </data>
+  <data name="-7505" xml:space="preserve">
+    <value>요청된 접속을 설정할 수 없습니다.</value>
+  </data>
+  <data name="-7601" xml:space="preserve">
+    <value>{0} 속성은 {1}에 대해서만 지원됩니다.</value>
+  </data>
+  <data name="-7600" xml:space="preserve">
+    <value>세션 태그의 길이[{0}]가 허용된 최대값을 초과했습니다.</value>
+  </data>
+  <data name="-7100" xml:space="preserve">
+    <value>Oracle Database 버전 {1}에 있는 {0} 저장 영역의 XmlType이 지원되지 않습니다.</value>
+  </data>
+  <data name="-7101" xml:space="preserve">
+    <value>XMLType 클라이언트측 디코딩 내부 오류: [{0}], [{1}]</value>
+  </data>
+  <data name="-7001" xml:space="preserve">
+    <value>{0}이(가) 접속 문자열에서 누락되었습니다.</value>
+  </data>
+  <data name="-7000" xml:space="preserve">
+    <value>{0}은(는) 널이 아니어야 합니다.</value>
+  </data>
+  <data name="16550" xml:space="preserve">
+    <value>결과가 잘림</value>
+  </data>
+  <data name="12614" xml:space="preserve">
+    <value>네트워크 세션: 전송이 서버에 접속되어 있지 않습니다.</value>
+  </data>
+  <data name="12618" xml:space="preserve">
+    <value>네트워크 세션: 부적합한 NS 버전</value>
+  </data>
+  <data name="12649" xml:space="preserve">
+    <value>고유 서비스: 알 수 없는 암호화 또는 데이터 무결성 알고리즘</value>
+  </data>
+  <data name="12637" xml:space="preserve">
+    <value>고유 서비스: 패킷 수신 실패</value>
+  </data>
+  <data name="12521" xml:space="preserve">
+    <value>TNS:리스너가 현재 접속 기술자에서 요청한 인스턴스를 알지 못합니다.</value>
+  </data>
+  <data name="12520" xml:space="preserve">
+    <value>TNS:리스너가 요청한 유형의 서버에서 사용할 수 있는 처리기를 찾을 수 없습니다.</value>
+  </data>
+  <data name="12523" xml:space="preserve">
+    <value>TNS:리스너가 클라이언트 접속에 적합한 인스턴스를 찾을 수 없습니다.</value>
+  </data>
+  <data name="12522" xml:space="preserve">
+    <value>TNS:리스너가 제공된 INSTANCE_ROLE에서 사용 가능한 인스턴스를 찾을 수 없습니다.</value>
+  </data>
+  <data name="12525" xml:space="preserve">
+    <value>TNS:리스너가 허용된 시간에 클라이언트의 요청을 수신하지 않았습니다.</value>
+  </data>
+  <data name="12524" xml:space="preserve">
+    <value>TNS:리스너가 접속 기술자에 제공된 HANDLER_NAME을 분석할 수 없습니다.</value>
+  </data>
+  <data name="12527" xml:space="preserve">
+    <value>TNS:리스너: 모든 인스턴스가 제한 모드에 있거나 새 접속을 차단하고 있습니다.</value>
+  </data>
+  <data name="12526" xml:space="preserve">
+    <value>TNS:리스너: 모든 해당 인스턴스가 제한 모드에 있습니다.</value>
+  </data>
+  <data name="12529" xml:space="preserve">
+    <value>TNS:접속 요청이 현재 필터링 규칙에 준하여 거부되었습니다.</value>
+  </data>
+  <data name="12528" xml:space="preserve">
+    <value>TNS:리스너: 모든 해당 인스턴스가 새 접속을 차단하고 있습니다.</value>
+  </data>
+  <data name="12532" xml:space="preserve">
+    <value>네트워크 세션: 부적합한 인수</value>
+  </data>
+  <data name="12533" xml:space="preserve">
+    <value>네트워크 세션: 접속 전송 주소 구문 오류</value>
+  </data>
+  <data name="12537" xml:space="preserve">
+    <value>네트워크 세션: 파일 끝</value>
+  </data>
+  <data name="12538" xml:space="preserve">
+    <value>네트워크 세션: 부적합한(전송) "프로토콜" 사양</value>
+  </data>
+  <data name="12539" xml:space="preserve">
+    <value>네트워크 세션: 부적합한 NS 패킷 크기(표시 패킷)</value>
+  </data>
+  <data name="12502" xml:space="preserve">
+    <value>TNS:리스너가 클라이언트로부터 CONNECT_DATA를 수신하지 못했습니다.</value>
+  </data>
+  <data name="12500" xml:space="preserve">
+    <value>TNS:리스너가 전용 서버 프로세스를 시작하는데 실패했습니다.</value>
+  </data>
+  <data name="12505" xml:space="preserve">
+    <value>TNS:리스너가 현재 접속 기술자에서 제공한 SID를 알지 못합니다.</value>
+  </data>
+  <data name="12504" xml:space="preserve">
+    <value>TNS:리스너에 CONNECT_DATA의 SERVICE_NAME이 제공되지 않았습니다.</value>
+  </data>
+  <data name="12509" xml:space="preserve">
+    <value>TNS:리스너가 클라이언트를 서비스 핸들러로 재지정하는 데 실패했습니다.</value>
+  </data>
+  <data name="12508" xml:space="preserve">
+    <value>TNS:리스너가 받은 명령을 분석하지 못했습니다.</value>
+  </data>
+  <data name="12513" xml:space="preserve">
+    <value>TNS:서비스 처리기가 있지만 다른 프로토콜로 등록되어 있습니다.</value>
+  </data>
+  <data name="12510" xml:space="preserve">
+    <value>TNS:데이터베이스에 요청을 처리할 자원이 일시적으로 부족합니다.</value>
+  </data>
+  <data name="12511" xml:space="preserve">
+    <value>TNS:서비스 처리기가 발견되었지만 연결을 허용할 수 없습니다.</value>
+  </data>
+  <data name="12516" xml:space="preserve">
+    <value>TNS:리스너가 프로토콜 스택과 일치하는 처리기를 찾을 수 없습니다.</value>
+  </data>
+  <data name="12514" xml:space="preserve">
+    <value>TNS:리스너가 현재 접속 기술자에서 요청한 서비스를 알지 못합니다.</value>
+  </data>
+  <data name="12515" xml:space="preserve">
+    <value>TNS:이것을 다룰 수 있는 리스너가 없습니다.</value>
+  </data>
+  <data name="12518" xml:space="preserve">
+    <value>TNS:리스너가 클라이언트 접속을 다룰 수 없습니다.</value>
+  </data>
+  <data name="12519" xml:space="preserve">
+    <value>TNS:적절한 서비스 처리기가 없습니다.</value>
+  </data>
+  <data name="12566" xml:space="preserve">
+    <value>네트워크 세션: 알 수 없거나 잘못된 형식의 NS 패킷이 수신되었습니다.</value>
+  </data>
+  <data name="12570" xml:space="preserve">
+    <value>네트워크 세션: 예상치 않은 패킷 읽기 오류</value>
+  </data>
+  <data name="12545" xml:space="preserve">
+    <value>네트워크 전송: 접속 호스트 이름을 분석할 수 없습니다.</value>
+  </data>
+  <data name="12541" xml:space="preserve">
+    <value>TNS:리스너가 없습니다.</value>
+  </data>
+  <data name="12550" xml:space="preserve">
+    <value>네트워크 세션: 접속 주소 구문 분석 오류</value>
+  </data>
+  <data name="12592" xml:space="preserve">
+    <value>네트워크 세션: 부적합한 NS 패킷 형식(표시 패킷)</value>
+  </data>
+  <data name="12154" xml:space="preserve">
+    <value>TNS:지정된 접속 식별자를 분석할 수 없습니다.</value>
+  </data>
+  <data name="13412" xml:space="preserve">
+    <value>부적합한 배율 매개변수</value>
+  </data>
+  <data name="13154" xml:space="preserve">
+    <value>지정된 정밀도가 부적합합니다.</value>
+  </data>
+  <data name="24344" xml:space="preserve">
+    <value>컴파일 오류가 생겼습니다</value>
+  </data>
+  <data name="24347" xml:space="preserve">
+    <value>함수 합계에 있는 NULL 열에 경고가 있습니다</value>
+  </data>
+  <data name="24348" xml:space="preserve">
+    <value>Where절 없이 업데이트 또는 삭제합니다</value>
+  </data>
+  <data name="24365" xml:space="preserve">
+    <value>문자 변환에 오류입니다</value>
+  </data>
+  <data name="24369" xml:space="preserve">
+    <value>하나 이상의 바인드 처리에 요구된 콜백이 등록되지 않았습니다.</value>
+  </data>
+  <data name="24439" xml:space="preserve">
+    <value>PLSQL 컴파일 경고와 함께 성공</value>
+  </data>
+  <data name="22053" xml:space="preserve">
+    <value>오버플로우 오류</value>
+  </data>
+  <data name="28041" xml:space="preserve">
+    <value>인증 프로토콜 내부 오류</value>
+  </data>
+  <data name="28150" xml:space="preserve">
+    <value>프록시는 클라이언트로 접속하는 데 인증되지 않았습니다.</value>
+  </data>
+  <data name="29973" xml:space="preserve">
+    <value>변경 통지 등록 중 질의 또는 작업이 지원되지 않습니다.</value>
+  </data>
+  <data name="29003" xml:space="preserve">
+    <value>SSL 전송이 일치하지 않는 서버 인증서를 발견했습니다.</value>
+  </data>
+  <data name="38802" xml:space="preserve">
+    <value>버전이 존재하지 않습니다.</value>
+  </data>
+  <data name="-11" xml:space="preserve">
+    <value>제공자가 Oracle 클라이언트 버전과 호환되지 않습니다.</value>
+  </data>
+  <data name="-10" xml:space="preserve">
+    <value>메모리를 할당할 수 없습니다.</value>
+  </data>
+  <data name="-12" xml:space="preserve">
+    <value>Oracle 오류 ORA-{0}이(가) 발생했습니다.</value>
+  </data>
+  <data name="542" xml:space="preserve">
+    <value>SSL 핸드쉐이크 중 실패</value>
+  </data>
+  <data name="115" xml:space="preserve">
+    <value>연결이 거절됨; 디스패처 연결 레이블이 FULL 상태입니다</value>
+  </data>
+  <data name="351" xml:space="preserve">
+    <value>네트워크 라이브러리: 이름-값에서 너무 이른 문자열 끝 표시입니다.</value>
+  </data>
+  <data name="303" xml:space="preserve">
+    <value>네트워크 라이브러리: 이름-값 구문 오류</value>
+  </data>
+  <data name="1017" xml:space="preserve">
+    <value>사용자 이름/비밀번호가 부적합합니다. 로그온이 거부되었습니다.</value>
+  </data>
+  <data name="1013" xml:space="preserve">
+    <value>사용자가 현재 작업의 취소를 요청했습니다.</value>
+  </data>
+  <data name="1005" xml:space="preserve">
+    <value>널 비밀번호가 입력되었습니다. 로그온이 허락되지 않습니다.</value>
+  </data>
+  <data name="1841" xml:space="preserve">
+    <value>년은 영이 아닌 -4713 과 +4713 사이의 값으로 지정해야 합니다.</value>
+  </data>
+  <data name="1878" xml:space="preserve">
+    <value>날짜 시간 또는 간격에서 지정된 필드를 찾을 수 없습니다.</value>
+  </data>
+  <data name="3134" xml:space="preserve">
+    <value>이 서버 버전에 대한 접속을 더 이상 지원하지 않습니다.</value>
+  </data>
+  <data name="3135" xml:space="preserve">
+    <value>접속이 끊겼습니다.</value>
+  </data>
+  <data name="3136" xml:space="preserve">
+    <value>인바운드 접속 시간이 초과되었습니다.</value>
+  </data>
+  <data name="3137" xml:space="preserve">
+    <value>TTC 프로토콜 내부 오류: [%s] [%s] [%s] [%s] [%s] [%s] [%s] [%s]</value>
+  </data>
+  <data name="3130" xml:space="preserve">
+    <value>다음 구분이 인출 되도록 요청한 버퍼입니다.</value>
+  </data>
+  <data name="3131" xml:space="preserve">
+    <value>다음 구분에 대해 부적합한 버퍼가 제공되었습니다.</value>
+  </data>
+  <data name="3133" xml:space="preserve">
+    <value>piggyback 함수 오류</value>
+  </data>
+  <data name="3116" xml:space="preserve">
+    <value>부적합한 버퍼 길이가 변환 루틴으로 전달되었습니다.</value>
+  </data>
+  <data name="3114" xml:space="preserve">
+    <value>ORACLE에 접속되어 있지 않습니다.</value>
+  </data>
+  <data name="3113" xml:space="preserve">
+    <value>통신 채널에 EOF 가 있습니다.</value>
+  </data>
+  <data name="3111" xml:space="preserve">
+    <value>통신 채널에서 브레이크를 수신했습니다.</value>
+  </data>
+  <data name="3125" xml:space="preserve">
+    <value>클라이언트-서버 프로토콜에 위배됩니다</value>
+  </data>
+  <data name="3124" xml:space="preserve">
+    <value>Two-task 내부 오류입니다.</value>
+  </data>
+  <data name="3127" xml:space="preserve">
+    <value>활성 작업이 종료되기 전에는 새로운 작업을 할 수 없습니다.</value>
+  </data>
+  <data name="3120" xml:space="preserve">
+    <value>Two-task 변환 루틴: 정수 오버플로우</value>
+  </data>
+  <data name="3129" xml:space="preserve">
+    <value>다음 구분이 삽입되도록 요청했습니다.</value>
+  </data>
+  <data name="3107" xml:space="preserve">
+    <value>Oranet 버퍼 언더플로우입니다.</value>
+  </data>
+  <data name="3106" xml:space="preserve">
+    <value>치명적인 two-task 통신 프로토콜 오류입니다.</value>
+  </data>
+  <data name="3105" xml:space="preserve">
+    <value>내부 프로토콜 오류</value>
+  </data>
+  <data name="3109" xml:space="preserve">
+    <value>Oranet 버퍼 오버플로우입니다.</value>
+  </data>
+</root>

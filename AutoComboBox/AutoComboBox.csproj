@@ -1,0 +1,1077 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90440436-06EE-4ED4-9324-760046A2B0A8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AutoComboBox</RootNamespace>
+    <AssemblyName>AutoComboBox</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common.UI.ClientManager.ClientCaching" />
+    <Reference Include="Common.UI.ClientManager.WinForms.Core" />
+    <Reference Include="Common.UI.ClientManager.WinForms.Core.Impl" />
+    <Reference Include="Common.UI.WinForms.CoreComponents" />
+    <Reference Include="DevComponents.DotNetBar2" />
+    <Reference Include="SpellCheckerEx" />
+    <Reference Include="System.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccessibilityWrappers\AccessibleDevComponentsExplorerBar\AccDevComponentsExplorerBar.cs" />
+    <Compile Include="AttachmentsControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AttachmentsControl.Designer.cs">
+      <DependentUpon>AttachmentsControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AutoComboBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AutoComboBox.Designer.cs">
+      <DependentUpon>AutoComboBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AutoComboBoxAccessibleObject.cs" />
+    <Compile Include="CheckBoxAutoResizeMode.cs" />
+    <Compile Include="ControlPadding.cs" />
+    <Compile Include="CustomControl\OrientAbleTextControls\Direction.cs" />
+    <Compile Include="CustomControl\OrientAbleTextControls\Orientation.cs" />
+    <Compile Include="CustomControl\OrientAbleTextControls\OrientedTextLabel.cs" />
+    <Compile Include="CustomProgressBar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomProgressBar.Designer.cs">
+      <DependentUpon>CustomProgressBar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataChangedEventHandler.cs" />
+    <Compile Include="DataGridNoActiveCellColumn.cs" />
+    <Compile Include="DataState.cs" />
+    <Compile Include="DataTableView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataTableView.Designer.cs">
+      <DependentUpon>DataTableView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataTableViewProperties.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataTableViewProperties.Designer.cs">
+      <DependentUpon>DataTableViewProperties.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DateRangeInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DateRangeInput.Designer.cs">
+      <DependentUpon>DateRangeInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DateScope.cs" />
+    <Compile Include="DateScopePicker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DateScopePicker.Designer.cs">
+      <DependentUpon>DateScopePicker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DateScopes.cs" />
+    <Compile Include="EdgePadding.cs" />
+    <Compile Include="eStartupCursorLocation.cs" />
+    <Compile Include="ExportClass.cs" />
+    <Compile Include="ExportTypeChooser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExportTypeChooser.Designer.cs">
+      <DependentUpon>ExportTypeChooser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FilterColumns.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FilterColumns.Designer.cs">
+      <DependentUpon>FilterColumns.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HelperControls\FilterPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HelperControls\FilterPanel.Designer.cs">
+      <DependentUpon>FilterPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HelperForms\DataGridView2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HelperForms\DataGridView2.Designer.cs">
+      <DependentUpon>DataGridView2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HelperForms\FrmAccommodationExpiryPresetDatesEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HelperForms\FrmAccommodationExpiryPresetDatesEdit.Designer.cs">
+      <DependentUpon>FrmAccommodationExpiryPresetDatesEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HelperForms\HtmlMessageBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HelperForms\HtmlMessageBox.Designer.cs">
+      <DependentUpon>HtmlMessageBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ImportSettingsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ImportSettingsDialog.Designer.cs">
+      <DependentUpon>ImportSettingsDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputBox.Designer.cs">
+      <DependentUpon>InputBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputBoxButtons.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputBoxButtons.Designer.cs">
+      <DependentUpon>InputBoxButtons.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputCheckedList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputCheckedList.Designer.cs">
+      <DependentUpon>InputCheckedList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\AccessibilityOptions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\AccessibilityOptions.Designer.cs">
+      <DependentUpon>AccessibilityOptions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\AppDelete.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\AppDelete.Designer.cs">
+      <DependentUpon>AppDelete.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\AppDeleteButton.cs" />
+    <Compile Include="InputDialogControls\AppDeleteButtonLayout.cs" />
+    <Compile Include="InputDialogControls\AppDeleteFunctionality.cs" />
+    <Compile Include="InputDialogControls\DateRangeInputAcc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\DateRangeInputAcc.Designer.cs">
+      <DependentUpon>DateRangeInputAcc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\frmSaveClose.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\frmSaveClose.Designer.cs">
+      <DependentUpon>frmSaveClose.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\IconPicker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\IconPicker.Designer.cs">
+      <DependentUpon>IconPicker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\InputDataTableWithFilter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\InputDataTableWithFilter.Designer.cs">
+      <DependentUpon>InputDataTableWithFilter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\InputPersonChooser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\InputPersonChooser.Designer.cs">
+      <DependentUpon>InputPersonChooser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\NotesZoom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\NotesZoom.Designer.cs">
+      <DependentUpon>NotesZoom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\NotesZoom2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\NotesZoom2.Designer.cs">
+      <DependentUpon>NotesZoom2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\ShowTextDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\ShowTextDialog.Designer.cs">
+      <DependentUpon>ShowTextDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\TableFilters\TableFilter.cs" />
+    <Compile Include="InputDialogControls\TableFilters\TableFilterCollection.cs" />
+    <Compile Include="InputDialogControls\TableFilters\TableFilterComparerType.cs" />
+    <Compile Include="InputDialogControls\TableFilters\TableFilterControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\TableFilters\TableFilterControl.Designer.cs">
+      <DependentUpon>TableFilterControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\TableFilters\TableFilterControlCollection.cs" />
+    <Compile Include="InputDialogControls\TableFilters\TableFilterList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\TableFilters\TableFilterList.Designer.cs">
+      <DependentUpon>TableFilterList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputDialogControls\TableFilters\TableFiltersSelectionDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputDialogControls\TableFilters\TableFiltersSelectionDialog.Designer.cs">
+      <DependentUpon>TableFiltersSelectionDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputList.Designer.cs">
+      <DependentUpon>InputList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputListView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputListView.Designer.cs">
+      <DependentUpon>InputListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputMultipleOrderedItems.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputMultipleOrderedItems.Designer.cs">
+      <DependentUpon>InputMultipleOrderedItems.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputPassword.Designer.cs">
+      <DependentUpon>InputPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputRichTextBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputRichTextBox.Designer.cs">
+      <DependentUpon>InputRichTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ItemChangingEventArgs.cs" />
+    <Compile Include="ListBoxItem.cs" />
+    <Compile Include="ListViewColumn.cs" />
+    <Compile Include="ListViewEx.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ListViewEx.Designer.cs">
+      <DependentUpon>ListViewEx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ListViewItemEx.cs" />
+    <Compile Include="ListViewMultipleColCompare.cs" />
+    <Compile Include="ListViewSettings.cs" />
+    <Compile Include="MaskCodeType.cs" />
+    <Compile Include="MaskRule.cs" />
+    <Compile Include="MyBorderStyle.cs" />
+    <Compile Include="MyButton.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyButton.Designer.cs">
+      <DependentUpon>MyButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyCheckBox.Designer.cs">
+      <DependentUpon>MyCheckBox.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="MyControls\AccommodationControl2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\AccommodationControl2.Designer.cs">
+      <DependentUpon>AccommodationControl2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\AccommodationControlPopup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\AccommodationControlPopup.Designer.cs">
+      <DependentUpon>AccommodationControlPopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\AccommodationControlType.cs" />
+    <Compile Include="MyControls\CustomTableControls\BtmPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\BtmPanel.Designer.cs">
+      <DependentUpon>BtmPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\CellPersistObject.cs" />
+    <Compile Include="MyControls\CustomTableControls\CheckBoxDef.cs" />
+    <Compile Include="MyControls\CustomTableControls\CheckBoxEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\CheckBoxEditor.Designer.cs">
+      <DependentUpon>CheckBoxEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\CheckBoxEditorFactory.cs" />
+    <Compile Include="MyControls\CustomTableControls\ColCellPersistObject.cs" />
+    <Compile Include="MyControls\CustomTableControls\ColPersistObject.cs" />
+    <Compile Include="MyControls\CustomTableControls\ColumnDefinition.cs" />
+    <Compile Include="MyControls\CustomTableControls\ColumnDefinitionUIEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\ColumnDefinitionUIEditor.Designer.cs">
+      <DependentUpon>ColumnDefinitionUIEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\ColumnDefinitionUIEditorForm.cs" />
+    <Compile Include="MyControls\CustomTableControls\ColumnTypeDef.cs" />
+    <Compile Include="MyControls\CustomTableControls\ColumnTypeDefEnum.cs" />
+    <Compile Include="MyControls\CustomTableControls\ColumnTypeDefUtil.cs" />
+    <Compile Include="MyControls\CustomTableControls\ColumnTypeEditorFactory.cs" />
+    <Compile Include="MyControls\CustomTableControls\ColumnTypeEditorPanel.cs" />
+    <Compile Include="MyControls\CustomTableControls\ColumnTypeEditUtil.cs" />
+    <Compile Include="MyControls\CustomTableControls\ColumnTypeManager.cs" />
+    <Compile Include="MyControls\CustomTableControls\CustomTable.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\CustomTable.Designer.cs">
+      <DependentUpon>CustomTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\DateDef.cs" />
+    <Compile Include="MyControls\CustomTableControls\DateEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\DateEditor.Designer.cs">
+      <DependentUpon>DateEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\DateEditorFactory.cs" />
+    <Compile Include="MyControls\CustomTableControls\DroplistDef.cs" />
+    <Compile Include="MyControls\CustomTableControls\DroplistEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\DroplistEditor.Designer.cs">
+      <DependentUpon>DroplistEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\DroplistEditorFactory.cs" />
+    <Compile Include="MyControls\CustomTableControls\FileNameDef.cs" />
+    <Compile Include="MyControls\CustomTableControls\FileNameEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\FileNameEditor.Designer.cs">
+      <DependentUpon>FileNameEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\FileNameEditorFactory.cs" />
+    <Compile Include="MyControls\CustomTableControls\NotesDef.cs" />
+    <Compile Include="MyControls\CustomTableControls\NotesEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\NotesEditor.Designer.cs">
+      <DependentUpon>NotesEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\NotesEditorFactory.cs" />
+    <Compile Include="MyControls\CustomTableControls\RowEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\RowEdit.Designer.cs">
+      <DependentUpon>RowEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\RowEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\RowEditForm.Designer.cs">
+      <DependentUpon>RowEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\RowPersistObject.cs" />
+    <Compile Include="MyControls\CustomTableControls\TableColsPersistObject.cs" />
+    <Compile Include="MyControls\CustomTableControls\TablePersistObject.cs" />
+    <Compile Include="MyControls\CustomTableControls\TableProperty.cs" />
+    <Compile Include="MyControls\CustomTableControls\TablePropertyEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\TablePropertyEditor.Designer.cs">
+      <DependentUpon>TablePropertyEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\TablePropertyEditorEditor.cs" />
+    <Compile Include="MyControls\CustomTableControls\TablePropertyEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\TablePropertyEditorForm.Designer.cs">
+      <DependentUpon>TablePropertyEditorForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\TopPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\TopPanel.Designer.cs">
+      <DependentUpon>TopPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\WhoenteredDef.cs" />
+    <Compile Include="MyControls\CustomTableControls\WhoenteredEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\WhoenteredEditor.Designer.cs">
+      <DependentUpon>WhoenteredEditor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\CustomTableControls\WhoenteredEditorFactory.cs" />
+    <Compile Include="MyControls\CustomTableControls\XMLPersistUtil.cs" />
+    <Compile Include="MyControls\DateDefaultValue.cs" />
+    <Compile Include="MyControls\ExtendedRichTextBox\ClockWorkDocumentEventArgs.cs" />
+    <Compile Include="MyControls\ExtendedRichTextBox\ExtendedRichTextBoxCtrl.cs" />
+    <Compile Include="MyControls\ExtendedRichTextBox\RtfColor.cs" />
+    <Compile Include="MyControls\ExtendedRichTextBox\ScrollBarInformation.cs" />
+    <Compile Include="MyControls\ExtendedRichTextBox\UnderlineColor.cs" />
+    <Compile Include="MyControls\ExtendedRichTextBox\UnderlineStyle.cs" />
+    <Compile Include="MyControls\HtmlGroup.cs" />
+    <Compile Include="MyControls\HtmlRichTextBox.cs" />
+    <Compile Include="MyControls\IDisabled.cs" />
+    <Compile Include="MyControls\ListSelect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\ListSelect.Designer.cs">
+      <DependentUpon>ListSelect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\ListSelectItem.cs" />
+    <Compile Include="MyControls\MultiDatabaseItemSelect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MultiDatabaseItemSelect.Designer.cs">
+      <DependentUpon>MultiDatabaseItemSelect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MultiLineTextBox\MultiLineItem.cs" />
+    <Compile Include="MyControls\MultiLineTextBox\MultiLineItemCollection.cs" />
+    <Compile Include="MyControls\MultiLineTextBox\MultiLineItemComparer.cs" />
+    <Compile Include="MyControls\MultiLineTextBox\MyMultiLinePopupEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MultiLineTextBox\MyMultiLinePopupEdit.Designer.cs">
+      <DependentUpon>MyMultiLinePopupEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MultiLineTextBox\MyMultilineTextBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MultiLineTextBox\MyMultilineTextBox.Designer.cs">
+      <DependentUpon>MyMultilineTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MultiLineTextBox\MyMultilineTextBoxWithEditingControls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MultiLineTextBox\MyMultilineTextBoxWithEditingControls.Designer.cs">
+      <DependentUpon>MyMultilineTextBoxWithEditingControls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MultiLineTextBox\NTextBox.cs" />
+    <Compile Include="MyControls\MultiLineTextBox\ReverseComparer.cs" />
+    <Compile Include="MyControls\MyDataGridView.cs" />
+    <Compile Include="MyControls\MyDateTimePickerAcc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyDateTimePickerAcc.Designer.cs">
+      <DependentUpon>MyDateTimePickerAcc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyDateTimePickerForAccommodationsExpiry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyDateTimePickerForAccommodationsExpiry.Designer.cs">
+      <DependentUpon>MyDateTimePickerForAccommodationsExpiry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyDevComponentsTextBox.cs" />
+    <Compile Include="MyControls\MyDynamicControl.cs" />
+    <Compile Include="MyControls\MyExpandableGroupBox.cs" />
+    <Compile Include="MyControls\MyFile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyFile.Designer.cs">
+      <DependentUpon>MyFile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyInfoBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyInfoBox.Designer.cs">
+      <DependentUpon>MyInfoBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyLayoutPanel.cs" />
+    <Compile Include="MyControls\MyMaskedTextBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyMaskedTextBox.Designer.cs">
+      <DependentUpon>MyMaskedTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyMonthCalendar.cs" />
+    <Compile Include="MyControls\MyMultiCheckbox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyMultiCheckbox.Designer.cs">
+      <DependentUpon>MyMultiCheckbox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyMultiCheckBox2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyMultiCheckBox2.Designer.cs">
+      <DependentUpon>MyMultiCheckBox2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyPasswordStrength.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyPasswordStrength.Designer.cs">
+      <DependentUpon>MyPasswordStrength.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyPersonChooser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyPersonChooser.Designer.cs">
+      <DependentUpon>MyPersonChooser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyPicture.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyPicture.Designer.cs">
+      <DependentUpon>MyPicture.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyPictureBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyPictureBox.Designer.cs">
+      <DependentUpon>MyPictureBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyRadioGroupPrimary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyRadioGroupPrimary.Designer.cs">
+      <DependentUpon>MyRadioGroupPrimary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyRadioGroupPrimaryCheckboxMultiple.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyRadioGroupPrimaryCheckboxMultiple.Designer.cs">
+      <DependentUpon>MyRadioGroupPrimaryCheckboxMultiple.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyRichText.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyRichText.Designer.cs">
+      <DependentUpon>MyRichText.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyTempPasswordControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyTempPasswordControl.Designer.cs">
+      <DependentUpon>MyTempPasswordControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyTimePicker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyTimePicker.Designer.cs">
+      <DependentUpon>MyTimePicker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyTimePickerAcc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyTimePickerAcc.Designer.cs">
+      <DependentUpon>MyTimePickerAcc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\MyWebBrowser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\MyWebBrowser.Designer.cs">
+      <DependentUpon>MyWebBrowser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\RadioGroupPrimaryType.cs" />
+    <Compile Include="MyControls\SearchControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\SearchControl.Designer.cs">
+      <DependentUpon>SearchControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\SearchMatchResult.cs" />
+    <Compile Include="MyControls\TimeOfDaySlider.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyControls\TimeOfDaySlider.Designer.cs">
+      <DependentUpon>TimeOfDaySlider.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyControls\TreeViewMS.cs" />
+    <Compile Include="MyDataGrid.Designer.cs">
+      <DependentUpon>MyDataGrid.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="MyDataGridTextBoxColumn.cs" />
+    <Compile Include="MyDateTimePicker.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyDateTimePicker.Designer.cs">
+      <DependentUpon>MyDateTimePicker.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyGraphicsRoutines.cs" />
+    <Compile Include="MyLabel.cs" />
+    <Compile Include="MyMenuItem.cs" />
+    <Compile Include="MyPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyPanel.Designer.cs">
+      <DependentUpon>MyPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyProgressScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyProgressScreen.Designer.cs">
+      <DependentUpon>MyProgressScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyRadioButton.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyRadioButton.Designer.cs">
+      <DependentUpon>MyRadioButton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyRadioGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyRadioGroup.Designer.cs">
+      <DependentUpon>MyRadioGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MySplitter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MySplitter.Designer.cs">
+      <DependentUpon>MySplitter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyTabControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyTabControl.Designer.cs">
+      <DependentUpon>MyTabControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyTabPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyTabPage.Designer.cs">
+      <DependentUpon>MyTabPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyTextBox.Designer.cs">
+      <DependentUpon>MyTextBox.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="MyTreeView.cs" />
+    <Compile Include="PasswordListManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PasswordListManager.Designer.cs">
+      <DependentUpon>PasswordListManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PleaseWait.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PleaseWait.Designer.cs">
+      <DependentUpon>PleaseWait.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <DependentUpon>Resources.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="RichTextBoxPrintCtrl.Designer.cs">
+      <DependentUpon>RichTextBoxPrintCtrl.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="RtfColor.cs" />
+    <Compile Include="SchoolYearChooserCtrl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SchoolYearChooserCtrl.Designer.cs">
+      <DependentUpon>SchoolYearChooserCtrl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SecureTextBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SecureTextBox.Designer.cs">
+      <DependentUpon>SecureTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SessionChooser2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SessionChooser2.Designer.cs">
+      <DependentUpon>SessionChooser2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SessionEventArgs.cs" />
+    <Compile Include="ShowMode.cs" />
+    <Compile Include="SqlLocator.cs" />
+    <Compile Include="SubItemClickEventArgs.cs" />
+    <Compile Include="SubItemClickEventHandler.cs" />
+    <Compile Include="TextBoxLabelled.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TextBoxLabelled.Designer.cs">
+      <DependentUpon>TextBoxLabelled.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TimeBlockChooser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TimeBlockChooser.Designer.cs">
+      <DependentUpon>TimeBlockChooser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ToolboxButton.cs" />
+    <Compile Include="ToolStripCheckbox.cs" />
+    <Compile Include="Utility.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AttachmentsControl.resx">
+      <DependentUpon>AttachmentsControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AutoComboBox.resx">
+      <DependentUpon>AutoComboBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomProgressBar.resx">
+      <DependentUpon>CustomProgressBar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataTableView.resx">
+      <DependentUpon>DataTableView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataTableViewProperties.resx">
+      <DependentUpon>DataTableViewProperties.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DateRangeInput.resx">
+      <DependentUpon>DateRangeInput.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DateScopePicker.resx">
+      <DependentUpon>DateScopePicker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExportTypeChooser.resx">
+      <DependentUpon>ExportTypeChooser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FilterColumns.resx">
+      <DependentUpon>FilterColumns.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HelperControls\FilterPanel.resx">
+      <DependentUpon>FilterPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HelperForms\DataGridView2.resx">
+      <DependentUpon>DataGridView2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HelperForms\FrmAccommodationExpiryPresetDatesEdit.resx">
+      <DependentUpon>FrmAccommodationExpiryPresetDatesEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HelperForms\HtmlMessageBox.resx">
+      <DependentUpon>HtmlMessageBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ImportSettingsDialog.resx">
+      <DependentUpon>ImportSettingsDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputBox.resx">
+      <DependentUpon>InputBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputBoxButtons.resx">
+      <DependentUpon>InputBoxButtons.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputCheckedList.resx">
+      <DependentUpon>InputCheckedList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\AccessibilityOptions.resx">
+      <DependentUpon>AccessibilityOptions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\AppDelete.resx">
+      <DependentUpon>AppDelete.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\DateRangeInputAcc.resx">
+      <DependentUpon>DateRangeInputAcc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\frmSaveClose.resx">
+      <DependentUpon>frmSaveClose.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\IconPicker.resx">
+      <DependentUpon>IconPicker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\InputDataTableWithFilter.resx">
+      <DependentUpon>InputDataTableWithFilter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\InputPersonChooser.resx">
+      <DependentUpon>InputPersonChooser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\NotesZoom.resx">
+      <DependentUpon>NotesZoom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\NotesZoom2.resx">
+      <DependentUpon>NotesZoom2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\ShowTextDialog.resx">
+      <DependentUpon>ShowTextDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\TableFilters\TableFilterControl.resx">
+      <DependentUpon>TableFilterControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\TableFilters\TableFilterList.resx">
+      <DependentUpon>TableFilterList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputDialogControls\TableFilters\TableFiltersSelectionDialog.resx">
+      <DependentUpon>TableFiltersSelectionDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputList.resx">
+      <DependentUpon>InputList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputListView.resx">
+      <DependentUpon>InputListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputMultipleOrderedItems.resx">
+      <DependentUpon>InputMultipleOrderedItems.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputPassword.resx">
+      <DependentUpon>InputPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputRichTextBox.resx">
+      <DependentUpon>InputRichTextBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListViewEx.resx">
+      <DependentUpon>ListViewEx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyButton.resx">
+      <DependentUpon>MyButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyCheckBox.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>MyCheckBox.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\AccommodationControl2.resx">
+      <DependentUpon>AccommodationControl2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\AccommodationControlPopup.resx">
+      <DependentUpon>AccommodationControlPopup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\BtmPanel.resx">
+      <DependentUpon>BtmPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\CheckBoxEditor.resx">
+      <DependentUpon>CheckBoxEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\ColumnDefinitionUIEditor.resx">
+      <DependentUpon>ColumnDefinitionUIEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\CustomTable.resx">
+      <DependentUpon>CustomTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\DateEditor.resx">
+      <DependentUpon>DateEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\DroplistEditor.resx">
+      <DependentUpon>DroplistEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\FileNameEditor.resx">
+      <DependentUpon>FileNameEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\NotesEditor.resx">
+      <DependentUpon>NotesEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\RowEdit.resx">
+      <DependentUpon>RowEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\RowEditForm.resx">
+      <DependentUpon>RowEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\TablePropertyEditor.resx">
+      <DependentUpon>TablePropertyEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\TablePropertyEditorForm.resx">
+      <DependentUpon>TablePropertyEditorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\TopPanel.resx">
+      <DependentUpon>TopPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\CustomTableControls\WhoenteredEditor.resx">
+      <DependentUpon>WhoenteredEditor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\ListSelect.resx">
+      <DependentUpon>ListSelect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MultiDatabaseItemSelect.resx">
+      <DependentUpon>MultiDatabaseItemSelect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MultiLineTextBox\MyMultiLinePopupEdit.resx">
+      <DependentUpon>MyMultiLinePopupEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MultiLineTextBox\MyMultilineTextBox.resx">
+      <DependentUpon>MyMultilineTextBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MultiLineTextBox\MyMultilineTextBoxWithEditingControls.resx">
+      <DependentUpon>MyMultilineTextBoxWithEditingControls.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyDateTimePickerAcc.resx">
+      <DependentUpon>MyDateTimePickerAcc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyDateTimePickerForAccommodationsExpiry.resx">
+      <DependentUpon>MyDateTimePickerForAccommodationsExpiry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyFile.resx">
+      <DependentUpon>MyFile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyInfoBox.resx">
+      <DependentUpon>MyInfoBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyMaskedTextBox.resx">
+      <DependentUpon>MyMaskedTextBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyMultiCheckbox.resx">
+      <DependentUpon>MyMultiCheckbox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyPasswordStrength.resx">
+      <DependentUpon>MyPasswordStrength.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyPersonChooser.resx">
+      <DependentUpon>MyPersonChooser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyPicture.resx">
+      <DependentUpon>MyPicture.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyRadioGroupPrimary.resx">
+      <DependentUpon>MyRadioGroupPrimary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyRadioGroupPrimaryCheckboxMultiple.resx">
+      <DependentUpon>MyRadioGroupPrimaryCheckboxMultiple.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyRichText.resx">
+      <DependentUpon>MyRichText.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyTempPasswordControl.resx">
+      <DependentUpon>MyTempPasswordControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyTimePicker.resx">
+      <DependentUpon>MyTimePicker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyTimePickerAcc.resx">
+      <DependentUpon>MyTimePickerAcc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\MyWebBrowser.resx">
+      <DependentUpon>MyWebBrowser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\SearchControl.resx">
+      <DependentUpon>SearchControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyControls\TimeOfDaySlider.resx">
+      <DependentUpon>TimeOfDaySlider.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyDataGrid.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>MyDataGrid.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyDateTimePicker.resx">
+      <DependentUpon>MyDateTimePicker.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyPanel.resx">
+      <DependentUpon>MyPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyProgressScreen.resx">
+      <DependentUpon>MyProgressScreen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyRadioButton.resx">
+      <DependentUpon>MyRadioButton.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyRadioGroup.resx">
+      <DependentUpon>MyRadioGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MySplitter.resx">
+      <DependentUpon>MySplitter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyTabControl.resx">
+      <DependentUpon>MyTabControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyTabPage.resx">
+      <DependentUpon>MyTabPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyTextBox.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>MyTextBox.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PasswordListManager.resx">
+      <DependentUpon>PasswordListManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PleaseWait.resx">
+      <DependentUpon>PleaseWait.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RichTextBoxPrintCtrl.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>RichTextBoxPrintCtrl.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SchoolYearChooserCtrl.resx">
+      <DependentUpon>SchoolYearChooserCtrl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SessionChooser2.resx">
+      <DependentUpon>SessionChooser2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TextBoxLabelled.resx">
+      <DependentUpon>TextBoxLabelled.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TimeBlockChooser.resx">
+      <DependentUpon>TimeBlockChooser.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ClockWorkServer.Contracts\ClockWorkServer.Contracts.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0B6}</Project>
+      <Name>ClockWorkServer.Contracts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Compression\Common.Compression.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0C1}</Project>
+      <Name>Common.Compression</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Public\Common.Public.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0FA}</Project>
+      <Name>Common.Public</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Win32\Common.Win32.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B11E}</Project>
+      <Name>Common.Win32</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EncryptionClassLibrary\EncryptionClassLibrary.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B124}</Project>
+      <Name>EncryptionClassLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.2\System.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A4}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data.2\System.Data.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B199}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing.2\System.Drawing.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B19E}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms.2\System.Windows.Forms.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A2}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml.2\System.Xml.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A3}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnivOleDb\UnivOleDb.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B178}</Project>
+      <Name>UnivOleDb</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

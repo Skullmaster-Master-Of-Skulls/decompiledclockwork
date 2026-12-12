@@ -1,0 +1,20 @@
+﻿using System;
+using System.Runtime.InteropServices;
+using System.Web.Configuration;
+
+namespace System.Web
+{
+	// Token: 0x020000AF RID: 175
+	[ComVisible(false)]
+	internal sealed class NativeMethods
+	{
+		// Token: 0x0600088A RID: 2186 RVA: 0x0002647B File Offset: 0x0002547B
+		private NativeMethods()
+		{
+		}
+
+		// Token: 0x0600088B RID: 2187
+		[DllImport("Fusion.dll", CharSet = CharSet.Auto)]
+		internal static extern int CreateAssemblyCache(out IAssemblyCache ppAsmCache, uint dwReserved);
+	}
+}

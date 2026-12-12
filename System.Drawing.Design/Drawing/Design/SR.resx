@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ColorEditorAccName" xml:space="preserve">
+    <value>Color Picker</value>
+  </data>
+  <data name="ColorEditorPaletteTab" xml:space="preserve">
+    <value>Custom</value>
+  </data>
+  <data name="ColorEditorStandardTab" xml:space="preserve">
+    <value>Web</value>
+  </data>
+  <data name="ColorEditorSystemTab" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="ContentAlignmentEditorAccName" xml:space="preserve">
+    <value>Alignment Picker</value>
+  </data>
+  <data name="ContentAlignmentEditorBottomCenterAccName" xml:space="preserve">
+    <value>Bottom Center</value>
+  </data>
+  <data name="ContentAlignmentEditorBottomLeftAccName" xml:space="preserve">
+    <value>Bottom Left</value>
+  </data>
+  <data name="ContentAlignmentEditorBottomRightAccName" xml:space="preserve">
+    <value>Bottom Right</value>
+  </data>
+  <data name="ContentAlignmentEditorMiddleCenterAccName" xml:space="preserve">
+    <value>Middle Center</value>
+  </data>
+  <data name="ContentAlignmentEditorMiddleLeftAccName" xml:space="preserve">
+    <value>Middle Left</value>
+  </data>
+  <data name="ContentAlignmentEditorMiddleRightAccName" xml:space="preserve">
+    <value>Middle Right</value>
+  </data>
+  <data name="ContentAlignmentEditorTopCenterAccName" xml:space="preserve">
+    <value>Top Center</value>
+  </data>
+  <data name="ContentAlignmentEditorTopLeftAccName" xml:space="preserve">
+    <value>Top Left</value>
+  </data>
+  <data name="ContentAlignmentEditorTopRightAccName" xml:space="preserve">
+    <value>Top Right</value>
+  </data>
+  <data name="ToolboxServiceAssemblyNotFound" xml:space="preserve">
+    <value>The assembly '{0}' could not be loaded.</value>
+  </data>
+  <data name="ToolboxServiceBadToolboxItem" xml:space="preserve">
+    <value>The toolbox item could not be retrieved from the toolbox.  Try removing the item from the toolbox and adding it back.</value>
+  </data>
+  <data name="ToolboxServiceBadToolboxItemWithException" xml:space="preserve">
+    <value>The toolbox item could not be retrieved from the toolbox.  Make sure the assembly that contains the toolbox item is correctly installed.  The toolbox item raised the following error: {0}</value>
+  </data>
+  <data name="bitmapFileDescription" xml:space="preserve">
+    <value>Bitmap files</value>
+  </data>
+  <data name="iconFileDescription" xml:space="preserve">
+    <value>Icon files</value>
+  </data>
+  <data name="imageFileDescription" xml:space="preserve">
+    <value>All image files</value>
+  </data>
+  <data name="metafileFileDescription" xml:space="preserve">
+    <value>Metafiles</value>
+  </data>
+</root>

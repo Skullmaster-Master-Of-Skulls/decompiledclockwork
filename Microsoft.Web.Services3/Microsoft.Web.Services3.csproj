@@ -1,0 +1,615 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90440436-06EE-4ED4-9324-760046A2B151}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Microsoft.Web.Services3</RootNamespace>
+    <AssemblyName>Microsoft.Web.Services3</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Addressing\Action.cs" />
+    <Compile Include="Addressing\Address.cs" />
+    <Compile Include="Addressing\AddressingFault.cs" />
+    <Compile Include="Addressing\AddressingFormatException.cs" />
+    <Compile Include="Addressing\AddressingHeaders.cs" />
+    <Compile Include="Addressing\AddressList.cs" />
+    <Compile Include="Addressing\EndpointReference.cs" />
+    <Compile Include="Addressing\FaultTo.cs" />
+    <Compile Include="Addressing\From.cs" />
+    <Compile Include="Addressing\MessageID.cs" />
+    <Compile Include="Addressing\PortType.cs" />
+    <Compile Include="Addressing\ReferenceParameters.cs" />
+    <Compile Include="Addressing\ReferenceProperties.cs" />
+    <Compile Include="Addressing\RelatesTo.cs" />
+    <Compile Include="Addressing\ReplyTo.cs" />
+    <Compile Include="Addressing\ServiceName.cs" />
+    <Compile Include="Addressing\To.cs" />
+    <Compile Include="Addressing\WSAddressing.cs" />
+    <Compile Include="AssemblyRef.cs" />
+    <Compile Include="AsynchronousOperationException.cs" />
+    <Compile Include="AsyncResult.cs" />
+    <Compile Include="BadRequestException.cs" />
+    <Compile Include="Collections\DoubleLink.cs" />
+    <Compile Include="Collections\DoubleLinkList.cs" />
+    <Compile Include="Collections\DoubleLinkListEnumerator.cs" />
+    <Compile Include="CompletedAsyncResult.cs" />
+    <Compile Include="Configuration\ConfigElementInterceptor.cs" />
+    <Compile Include="Configuration\ConfigurationBase.cs" />
+    <Compile Include="Configuration\EnabledAttributeElement.cs" />
+    <Compile Include="Configuration\Install\ConfigInstaller.cs" />
+    <Compile Include="Configuration\Install\WebServicesInstaller.cs" />
+    <Compile Include="Configuration\Install\XmlEncoding.cs" />
+    <Compile Include="Configuration\NameAttributeElement.cs" />
+    <Compile Include="Configuration\PolicyConfiguration.cs" />
+    <Compile Include="Configuration\SystemTypeConverter.cs" />
+    <Compile Include="Configuration\SysWebServicesConfiguration.cs" />
+    <Compile Include="Configuration\TimeSpanConverter.cs" />
+    <Compile Include="Configuration\ValueAttributeElement.cs" />
+    <Compile Include="Configuration\WebServicesConfiguration.cs" />
+    <Compile Include="ContentType.cs" />
+    <Compile Include="CredentialContext.cs" />
+    <Compile Include="Description\SchemaCreator.cs" />
+    <Compile Include="Description\WsdlCreator.cs" />
+    <Compile Include="Description\WseExtensionImporter.cs" />
+    <Compile Include="Design\AccessCheckRule.cs" />
+    <Compile Include="Design\AnonymousForCertificateAssertion.cs" />
+    <Compile Include="Design\AppliesTo.cs" />
+    <Compile Include="Design\AuthorizationAssertion.cs" />
+    <Compile Include="Design\EndpointProtectionRequirements.cs" />
+    <Compile Include="Design\FilterCreationContext.cs" />
+    <Compile Include="Design\KerberosAssertion.cs" />
+    <Compile Include="Design\KerberosTokenProvider.cs" />
+    <Compile Include="Design\MessageProtectionOrder.cs" />
+    <Compile Include="Design\MessageProtectionOrderHelper.cs" />
+    <Compile Include="Design\MessageProtectionRequirements.cs" />
+    <Compile Include="Design\MutualCertificate10Assertion.cs" />
+    <Compile Include="Design\MutualCertificate11Assertion.cs" />
+    <Compile Include="Design\OperationProtectionRequirements.cs" />
+    <Compile Include="Design\Policies.cs" />
+    <Compile Include="Design\Policy.cs" />
+    <Compile Include="Design\PolicyAssertion.cs" />
+    <Compile Include="Design\RequireActionHeaderAssertion.cs" />
+    <Compile Include="Design\RequireSoapHeaderAssertion.cs" />
+    <Compile Include="Design\SecurityPolicyAssertion.cs" />
+    <Compile Include="Design\TokenProvider.cs" />
+    <Compile Include="Design\UsernameForCertificateAssertion.cs" />
+    <Compile Include="Design\UsernameOverTransportAssertion.cs" />
+    <Compile Include="Design\UsernameTokenProvider.cs" />
+    <Compile Include="Design\WSPolicy.cs" />
+    <Compile Include="Design\X509TokenProvider.cs" />
+    <Compile Include="Diagnostics\Configuration\DiagnosticsConfiguration.cs" />
+    <Compile Include="Diagnostics\Configuration\TraceConfiguration.cs" />
+    <Compile Include="Diagnostics\EventLog.cs" />
+    <Compile Include="Diagnostics\TraceInputFilter.cs" />
+    <Compile Include="Diagnostics\TraceOutputFilter.cs" />
+    <Compile Include="DnsCache.cs" />
+    <Compile Include="GxaUri.cs" />
+    <Compile Include="IPipelineProvider.cs" />
+    <Compile Include="MemberInfoHelper.cs" />
+    <Compile Include="MessagePartHeaders.cs" />
+    <Compile Include="Messaging\BufferedInputStream.cs" />
+    <Compile Include="Messaging\Configuration\AllowRedirectedResponseConfigElement.cs" />
+    <Compile Include="Messaging\Configuration\DefaultPortConfigElement.cs" />
+    <Compile Include="Messaging\Configuration\ExecutionTimeoutConfigElement.cs" />
+    <Compile Include="Messaging\Configuration\IdleTimeoutConfigElement.cs" />
+    <Compile Include="Messaging\Configuration\MaxMessageLengthConfigElement.cs" />
+    <Compile Include="Messaging\Configuration\MessagingConfiguration.cs" />
+    <Compile Include="Messaging\Configuration\MessagingTransportConfiguration.cs" />
+    <Compile Include="Messaging\Configuration\MessagingTransportsCollection.cs" />
+    <Compile Include="Messaging\Configuration\MtomConfigElement.cs" />
+    <Compile Include="Messaging\Configuration\MtomReceiveMode.cs" />
+    <Compile Include="Messaging\Configuration\MtomSendMode.cs" />
+    <Compile Include="Messaging\Configuration\TimeoutConfigElement.cs" />
+    <Compile Include="Messaging\Configuration\TransportConnectionLimit.cs" />
+    <Compile Include="Messaging\Configuration\TransportHosts.cs" />
+    <Compile Include="Messaging\Framing\FramingFormatException.cs" />
+    <Compile Include="Messaging\Framing\FramingReader.cs" />
+    <Compile Include="Messaging\Framing\FramingRecord.cs" />
+    <Compile Include="Messaging\Framing\FramingStream.cs" />
+    <Compile Include="Messaging\Framing\FramingTypeFormat.cs" />
+    <Compile Include="Messaging\Framing\FramingWriter.cs" />
+    <Compile Include="Messaging\ISoapChannel.cs" />
+    <Compile Include="Messaging\ISoapDuplexChannel.cs" />
+    <Compile Include="Messaging\ISoapFormatter.cs" />
+    <Compile Include="Messaging\ISoapInputChannel.cs" />
+    <Compile Include="Messaging\ISoapOutputChannel.cs" />
+    <Compile Include="Messaging\ISoapTransport.cs" />
+    <Compile Include="Messaging\MessageOptimizationState.cs" />
+    <Compile Include="Messaging\MtomNotMatchedException.cs" />
+    <Compile Include="Messaging\SoapActorAttribute.cs" />
+    <Compile Include="Messaging\SoapAspNetRequestChannel.cs" />
+    <Compile Include="Messaging\SoapAspNetTransport.cs" />
+    <Compile Include="Messaging\SoapChannel.cs" />
+    <Compile Include="Messaging\SoapChannelCapabilities.cs" />
+    <Compile Include="Messaging\SoapClient.cs" />
+    <Compile Include="Messaging\SoapFramingFormatter.cs" />
+    <Compile Include="Messaging\SoapHttpChannelOptions.cs" />
+    <Compile Include="Messaging\SoapHttpInputChannel.cs" />
+    <Compile Include="Messaging\SoapHttpOutputChannel.cs" />
+    <Compile Include="Messaging\SoapHttpRouter.cs" />
+    <Compile Include="Messaging\SoapHttpTransport.cs" />
+    <Compile Include="Messaging\SoapInputChannel.cs" />
+    <Compile Include="Messaging\SoapInputChannelCollection.cs" />
+    <Compile Include="Messaging\SoapMessageQueue.cs" />
+    <Compile Include="Messaging\SoapMethodAttribute.cs" />
+    <Compile Include="Messaging\SoapMethodInvoker.cs" />
+    <Compile Include="Messaging\SoapMtomFormatter.cs" />
+    <Compile Include="Messaging\SoapMtomFormatterWithFraming.cs" />
+    <Compile Include="Messaging\SoapOutputChannel.cs" />
+    <Compile Include="Messaging\SoapOutputChannelCollection.cs" />
+    <Compile Include="Messaging\SoapPlainFormatter.cs" />
+    <Compile Include="Messaging\SoapPort.cs" />
+    <Compile Include="Messaging\SoapReceiver.cs" />
+    <Compile Include="Messaging\SoapReceivers.cs" />
+    <Compile Include="Messaging\SoapReceiverType.cs" />
+    <Compile Include="Messaging\SoapSender.cs" />
+    <Compile Include="Messaging\SoapService.cs" />
+    <Compile Include="Messaging\SoapServiceAttribute.cs" />
+    <Compile Include="Messaging\SoapServiceMethodInvoker.cs" />
+    <Compile Include="Messaging\SoapServiceType.cs" />
+    <Compile Include="Messaging\SoapTcpActiveInputChannel.cs" />
+    <Compile Include="Messaging\SoapTcpAddressMask.cs" />
+    <Compile Include="Messaging\SoapTcpConnection.cs" />
+    <Compile Include="Messaging\SoapTcpInputChannel.cs" />
+    <Compile Include="Messaging\SoapTcpListener.cs" />
+    <Compile Include="Messaging\SoapTcpNetworkStream.cs" />
+    <Compile Include="Messaging\SoapTcpOutputChannel.cs" />
+    <Compile Include="Messaging\SoapTcpPassiveInputChannel.cs" />
+    <Compile Include="Messaging\SoapTcpSocketEvents.cs" />
+    <Compile Include="Messaging\SoapTcpTransport.cs" />
+    <Compile Include="Messaging\SoapTcpTransportOptions.cs" />
+    <Compile Include="Messaging\SoapTransport.cs" />
+    <Compile Include="Messaging\SocketEventSelectAsyncResult.cs" />
+    <Compile Include="Messaging\WebServiceMethodInvoker.cs" />
+    <Compile Include="Messaging\WebServiceReceiver.cs" />
+    <Compile Include="Messaging\WebServiceReceiverType.cs" />
+    <Compile Include="Mime\BMMatcher.cs" />
+    <Compile Include="Mime\BufferBuilder.cs" />
+    <Compile Include="Mime\BufferedReadStream.cs" />
+    <Compile Include="Mime\ClosableStream.cs" />
+    <Compile Include="Mime\ContentTransferEncoding.cs" />
+    <Compile Include="Mime\ContentTypeParser.cs" />
+    <Compile Include="Mime\DelegatedStream.cs" />
+    <Compile Include="Mime\DelimittedStreamReader.cs" />
+    <Compile Include="Mime\HeaderField.cs" />
+    <Compile Include="Mime\HeaderFieldCollection.cs" />
+    <Compile Include="Mime\HeaderFieldReader.cs" />
+    <Compile Include="Mime\IMimePartProvider.cs" />
+    <Compile Include="Mime\IStreamXmlReader.cs" />
+    <Compile Include="Mime\IStreamXmlWriter.cs" />
+    <Compile Include="Mime\MimeMessageReader.cs" />
+    <Compile Include="Mime\MimePart.cs" />
+    <Compile Include="Mime\MimeReader.cs" />
+    <Compile Include="Mime\MimeReaderMimePart.cs" />
+    <Compile Include="Mime\MimeReaderMimePartProvider.cs" />
+    <Compile Include="Mime\MimeWriter.cs" />
+    <Compile Include="Mime\MtomHelper.cs" />
+    <Compile Include="Mime\MtomWebResponse.cs" />
+    <Compile Include="Mime\MultipartMime.cs" />
+    <Compile Include="Mime\Pattern.cs" />
+    <Compile Include="Mime\XmlDOMTextWriter.cs" />
+    <Compile Include="Mime\Xop.cs" />
+    <Compile Include="Mime\XopContentsNode.cs" />
+    <Compile Include="Mime\XopDocument.cs" />
+    <Compile Include="Mime\XopDocumentBinaryReader.cs" />
+    <Compile Include="Mime\XopDocumentException.cs" />
+    <Compile Include="Mime\XopDocumentReader.cs" />
+    <Compile Include="Mime\XopDocumentWriter.cs" />
+    <Compile Include="Mime\XopMimeContentType.cs" />
+    <Compile Include="Mime\XopNodeData.cs" />
+    <Compile Include="Mime\XopNodeReaderNavigator.cs" />
+    <Compile Include="Mime\XopPackageWriter.cs" />
+    <Compile Include="NonHttpSoapWebRequest.cs" />
+    <Compile Include="NonHttpSoapWebResponse.cs" />
+    <Compile Include="NoOpStream.cs" />
+    <Compile Include="Pipeline.cs" />
+    <Compile Include="PipelineCreationContext.cs" />
+    <Compile Include="PolicyAttribute.cs" />
+    <Compile Include="Pool.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Referral\Configuration\ReferralCacheConfiguration.cs" />
+    <Compile Include="Referral\Configuration\ReferralConfiguration.cs" />
+    <Compile Include="Referral\Desc.cs" />
+    <Compile Include="Referral\For.cs" />
+    <Compile Include="Referral\If.cs" />
+    <Compile Include="Referral\Query.cs" />
+    <Compile Include="Referral\QueryResponse.cs" />
+    <Compile Include="Referral\Referral.cs" />
+    <Compile Include="Referral\ReferralCache.cs" />
+    <Compile Include="Referral\ReferralCollection.cs" />
+    <Compile Include="Referral\ReferralException.cs" />
+    <Compile Include="Referral\ReferralFormatException.cs" />
+    <Compile Include="Referral\ReferralInputFilter.cs" />
+    <Compile Include="Referral\ReferralOutputFilter.cs" />
+    <Compile Include="Referral\ReferralUtility.cs" />
+    <Compile Include="Referral\Registration.cs" />
+    <Compile Include="Referral\RegistrationResponse.cs" />
+    <Compile Include="Referral\Via.cs" />
+    <Compile Include="Referral\ViaCollection.cs" />
+    <Compile Include="RequestSoapContext.cs" />
+    <Compile Include="ResponseProcessingException.cs" />
+    <Compile Include="ResponseSoapContext.cs" />
+    <Compile Include="Security\BinarySecret.cs" />
+    <Compile Include="Security\CanonicalizationMethod.cs" />
+    <Compile Include="Security\CipherData.cs" />
+    <Compile Include="Security\Configuration\BinarySecurityTokenManagerCollection.cs" />
+    <Compile Include="Security\Configuration\BinarySecurityTokenManagerElement.cs" />
+    <Compile Include="Security\Configuration\BinaryTokenKeyAlgorithmElement.cs" />
+    <Compile Include="Security\Configuration\BinaryTokenSessionKeyElement.cs" />
+    <Compile Include="Security\Configuration\CacheLimitConfigElement.cs" />
+    <Compile Include="Security\Configuration\DefaultTtlConfigElement.cs" />
+    <Compile Include="Security\Configuration\EncryptionFormatterCollection.cs" />
+    <Compile Include="Security\Configuration\Formatter.cs" />
+    <Compile Include="Security\Configuration\FormatterCollection.cs" />
+    <Compile Include="Security\Configuration\GenerationLimitConfigElement.cs" />
+    <Compile Include="Security\Configuration\KeyAlgorithmCollection.cs" />
+    <Compile Include="Security\Configuration\KeyAlgorithmElement.cs" />
+    <Compile Include="Security\Configuration\KeyExchangeFormatterCollection.cs" />
+    <Compile Include="Security\Configuration\KeyIdentifierMappingCollection.cs" />
+    <Compile Include="Security\Configuration\KeyIdentifierMappingElement.cs" />
+    <Compile Include="Security\Configuration\KeyInfoConfiguration.cs" />
+    <Compile Include="Security\Configuration\LabelConfigElement.cs" />
+    <Compile Include="Security\Configuration\OffsetLimitConfigElement.cs" />
+    <Compile Include="Security\Configuration\RenewalWindowConfigElement.cs" />
+    <Compile Include="Security\Configuration\ReplayDetectionElement.cs" />
+    <Compile Include="Security\Configuration\RevocationModeValidation.cs" />
+    <Compile Include="Security\Configuration\SecurityConfiguration.cs" />
+    <Compile Include="Security\Configuration\SecurityCryptographyConfiguration.cs" />
+    <Compile Include="Security\Configuration\SecurityLimitsConfiguration.cs" />
+    <Compile Include="Security\Configuration\SecurityLimitsValidation.cs" />
+    <Compile Include="Security\Configuration\SecurityTokenKeyAlgorithmElement.cs" />
+    <Compile Include="Security\Configuration\SecurityTokenManagerCollection.cs" />
+    <Compile Include="Security\Configuration\SecurityTokenManagerElement.cs" />
+    <Compile Include="Security\Configuration\ServiceTokenCollection.cs" />
+    <Compile Include="Security\Configuration\ServiceTokenConfiguration.cs" />
+    <Compile Include="Security\Configuration\SignatureFormatterCollection.cs" />
+    <Compile Include="Security\Configuration\SkiModeValidation.cs" />
+    <Compile Include="Security\Configuration\StatefulSCTConfiguration.cs" />
+    <Compile Include="Security\Configuration\StoreLocationValidation.cs" />
+    <Compile Include="Security\Configuration\TimeToleranceConfigElement.cs" />
+    <Compile Include="Security\Configuration\TokenIssuerConfiguration.cs" />
+    <Compile Include="Security\Configuration\TtlInSecondsConfigElement.cs" />
+    <Compile Include="Security\Configuration\VerificationMode.cs" />
+    <Compile Include="Security\Configuration\VerificationModeValidation.cs" />
+    <Compile Include="Security\Configuration\X509Configuration.cs" />
+    <Compile Include="Security\CredentialSet.cs" />
+    <Compile Include="Security\Cryptography\AES.cs" />
+    <Compile Include="Security\Cryptography\AES128.cs" />
+    <Compile Include="Security\Cryptography\AES128EncryptionFormatter.cs" />
+    <Compile Include="Security\Cryptography\AES128KeyExchangeFormatter.cs" />
+    <Compile Include="Security\Cryptography\AES192.cs" />
+    <Compile Include="Security\Cryptography\AES192EncryptionFormatter.cs" />
+    <Compile Include="Security\Cryptography\AES192KeyExchangeFormatter.cs" />
+    <Compile Include="Security\Cryptography\AES256.cs" />
+    <Compile Include="Security\Cryptography\AES256EncryptionFormatter.cs" />
+    <Compile Include="Security\Cryptography\AES256KeyExchangeFormatter.cs" />
+    <Compile Include="Security\Cryptography\AESKeyExchangeFormatter.cs" />
+    <Compile Include="Security\Cryptography\AsymmetricEncryptionFormatter.cs" />
+    <Compile Include="Security\Cryptography\AsymmetricKeyAlgorithm.cs" />
+    <Compile Include="Security\Cryptography\AsymmetricKeyExchangeFormatter.cs" />
+    <Compile Include="Security\Cryptography\AsymmetricSignatureFormatter.cs" />
+    <Compile Include="Security\Cryptography\DataProtectionSecurityStateEncoder.cs" />
+    <Compile Include="Security\Cryptography\EncryptionFormatter.cs" />
+    <Compile Include="Security\Cryptography\HMACSHA1SignatureFormatter.cs" />
+    <Compile Include="Security\Cryptography\KeyAlgorithm.cs" />
+    <Compile Include="Security\Cryptography\KeyedHashSignatureFormatter.cs" />
+    <Compile Include="Security\Cryptography\KeyExchangeFormatter.cs" />
+    <Compile Include="Security\Cryptography\PSHA1.cs" />
+    <Compile Include="Security\Cryptography\RandomKeyGenerator.cs" />
+    <Compile Include="Security\Cryptography\RSA.cs" />
+    <Compile Include="Security\Cryptography\RSA15.cs" />
+    <Compile Include="Security\Cryptography\RSA15EncryptionFormatter.cs" />
+    <Compile Include="Security\Cryptography\RSA15KeyExchangeFormatter.cs" />
+    <Compile Include="Security\Cryptography\RSAOAEP.cs" />
+    <Compile Include="Security\Cryptography\RSAOAEPKeyExchangeFormatter.cs" />
+    <Compile Include="Security\Cryptography\RSASHA1SignatureFormatter.cs" />
+    <Compile Include="Security\Cryptography\SecurityStateEncoder.cs" />
+    <Compile Include="Security\Cryptography\SignatureFormatter.cs" />
+    <Compile Include="Security\Cryptography\SymmetricEncryptionFormatter.cs" />
+    <Compile Include="Security\Cryptography\SymmetricKeyAlgorithm.cs" />
+    <Compile Include="Security\Cryptography\SymmetricKeyExchangeFormatter.cs" />
+    <Compile Include="Security\Cryptography\TripleDES.cs" />
+    <Compile Include="Security\Cryptography\TripleDESEncryptionFormatter.cs" />
+    <Compile Include="Security\Cryptography\TripleDESKeyExchangeFormatter.cs" />
+    <Compile Include="Security\DefaultSecurityTokenServicePolicy.cs" />
+    <Compile Include="Security\DependancyTable.cs" />
+    <Compile Include="Security\DependancyTableItem.cs" />
+    <Compile Include="Security\Embedded.cs" />
+    <Compile Include="Security\EncryptedData.cs" />
+    <Compile Include="Security\EncryptedKey.cs" />
+    <Compile Include="Security\EncryptionMethod.cs" />
+    <Compile Include="Security\EncryptionReference.cs" />
+    <Compile Include="Security\EncryptionReferenceCollection.cs" />
+    <Compile Include="Security\Entropy.cs" />
+    <Compile Include="Security\GenericTokenServiceClient.cs" />
+    <Compile Include="Security\Identifier.cs" />
+    <Compile Include="Security\ISecureConversationEvents.cs" />
+    <Compile Include="Security\ISecurityElement.cs" />
+    <Compile Include="Security\KeyIdentifier.cs" />
+    <Compile Include="Security\KeyInfoHelper.cs" />
+    <Compile Include="Security\LifeTime.cs" />
+    <Compile Include="Security\LogonProvider.cs" />
+    <Compile Include="Security\LogonType.cs" />
+    <Compile Include="Security\MessageSignature.cs" />
+    <Compile Include="Security\MRUHashtable.cs" />
+    <Compile Include="Security\NativeMethods.cs" />
+    <Compile Include="Security\Nonce.cs" />
+    <Compile Include="Security\NonceTable.cs" />
+    <Compile Include="Security\Properties.cs" />
+    <Compile Include="Security\ReceiveSecurityFilter.cs" />
+    <Compile Include="Security\ReferenceList.cs" />
+    <Compile Include="Security\RequestedProofToken.cs" />
+    <Compile Include="Security\RequestedSecurityToken.cs" />
+    <Compile Include="Security\RequestSecurity.cs" />
+    <Compile Include="Security\RequestSecurityToken.cs" />
+    <Compile Include="Security\RequestSecurityTokenResponse.cs" />
+    <Compile Include="Security\SAML.cs" />
+    <Compile Include="Security\SecureConversationClientReceiveSecurityFilter.cs" />
+    <Compile Include="Security\SecureConversationClientSendSecurityFilter.cs" />
+    <Compile Include="Security\SecureConversationCorrelationState.cs" />
+    <Compile Include="Security\SecureConversationEventArgs.cs" />
+    <Compile Include="Security\SecureConversationFault.cs" />
+    <Compile Include="Security\SecureConversationServiceReceiveSecurityFilter.cs" />
+    <Compile Include="Security\SecureConversationServiceSendSecurityFilter.cs" />
+    <Compile Include="Security\Security.cs" />
+    <Compile Include="Security\SecurityCollection.cs" />
+    <Compile Include="Security\SecurityContextTokenService.cs" />
+    <Compile Include="Security\SecurityContextTokenServiceAsmxShim.cs" />
+    <Compile Include="Security\SecurityContextTokenServiceClient.cs" />
+    <Compile Include="Security\SecurityElementCollection.cs" />
+    <Compile Include="Security\SecurityFault.cs" />
+    <Compile Include="Security\SecurityFormatException.cs" />
+    <Compile Include="Security\SecurityInputFilter.cs" />
+    <Compile Include="Security\SecurityOutputFilter.cs" />
+    <Compile Include="Security\SecurityTokenMessage.cs" />
+    <Compile Include="Security\SecurityTokenReference.cs" />
+    <Compile Include="Security\SecurityTokenService.cs" />
+    <Compile Include="Security\SecurityTokenServiceClient.cs" />
+    <Compile Include="Security\SendSecurityFilter.cs" />
+    <Compile Include="Security\SerializableTokenWrapper.cs" />
+    <Compile Include="Security\SignatureConfirmation.cs" />
+    <Compile Include="Security\SignatureConfirmationCollection.cs" />
+    <Compile Include="Security\SignatureOptions.cs" />
+    <Compile Include="Security\SignatureReference.cs" />
+    <Compile Include="Security\SignedInfo.cs" />
+    <Compile Include="Security\SignedXmlSignature.cs" />
+    <Compile Include="Security\STSUtility.cs" />
+    <Compile Include="Security\Tokens\BinarySecurityToken.cs" />
+    <Compile Include="Security\Tokens\ByteArrayWrapper.cs" />
+    <Compile Include="Security\Tokens\DerivedKeyToken.cs" />
+    <Compile Include="Security\Tokens\DerivedKeyTokenManager.cs" />
+    <Compile Include="Security\Tokens\EncryptedKeyToken.cs" />
+    <Compile Include="Security\Tokens\EncryptedKeyTokenManager.cs" />
+    <Compile Include="Security\Tokens\IDerivableToken.cs" />
+    <Compile Include="Security\Tokens\IIssuedToken.cs" />
+    <Compile Include="Security\Tokens\ImpersonationLevel.cs" />
+    <Compile Include="Security\Tokens\ImpersonationLevelHelper.cs" />
+    <Compile Include="Security\Tokens\IMutableSecurityToken.cs" />
+    <Compile Include="Security\Tokens\ISecurityTokenCache.cs" />
+    <Compile Include="Security\Tokens\ISecurityTokenManager.cs" />
+    <Compile Include="Security\Tokens\IssuedToken.cs" />
+    <Compile Include="Security\Tokens\IssuedTokenCache.cs" />
+    <Compile Include="Security\Tokens\IssuedTokenCacheReference.cs" />
+    <Compile Include="Security\Tokens\IssuedTokenManager.cs" />
+    <Compile Include="Security\Tokens\KerberosToken.cs" />
+    <Compile Include="Security\Tokens\KerberosTokenManager.cs" />
+    <Compile Include="Security\Tokens\Kerberos\AscReq.cs" />
+    <Compile Include="Security\Tokens\Kerberos\AscRet.cs" />
+    <Compile Include="Security\Tokens\Kerberos\CredentialUse.cs" />
+    <Compile Include="Security\Tokens\Kerberos\Endianness.cs" />
+    <Compile Include="Security\Tokens\Kerberos\FormatMessageFlags.cs" />
+    <Compile Include="Security\Tokens\Kerberos\IscReq.cs" />
+    <Compile Include="Security\Tokens\Kerberos\IscRet.cs" />
+    <Compile Include="Security\Tokens\Kerberos\KerberosBuffer.cs" />
+    <Compile Include="Security\Tokens\Kerberos\KerberosClientContext.cs" />
+    <Compile Include="Security\Tokens\Kerberos\KerberosContext.cs" />
+    <Compile Include="Security\Tokens\Kerberos\KerberosCredential.cs" />
+    <Compile Include="Security\Tokens\Kerberos\KerberosInputBuffer.cs" />
+    <Compile Include="Security\Tokens\Kerberos\KerberosOutputBuffer.cs" />
+    <Compile Include="Security\Tokens\Kerberos\KerberosServerContext.cs" />
+    <Compile Include="Security\Tokens\Kerberos\LUID.cs" />
+    <Compile Include="Security\Tokens\Kerberos\LUID_AND_ATTRIBUTES.cs" />
+    <Compile Include="Security\Tokens\Kerberos\NativeMethods.cs" />
+    <Compile Include="Security\Tokens\Kerberos\SecBuffer.cs" />
+    <Compile Include="Security\Tokens\Kerberos\SecBufferDesc.cs" />
+    <Compile Include="Security\Tokens\Kerberos\SecBufferType.cs" />
+    <Compile Include="Security\Tokens\Kerberos\SecHandle.cs" />
+    <Compile Include="Security\Tokens\Kerberos\SecPkgAttr.cs" />
+    <Compile Include="Security\Tokens\Kerberos\SecPkgContext_NativeNames.cs" />
+    <Compile Include="Security\Tokens\Kerberos\SecPkgContext_SessionKey.cs" />
+    <Compile Include="Security\Tokens\Kerberos\SecurityStatus.cs" />
+    <Compile Include="Security\Tokens\Kerberos\SECURITY_INTEGER.cs" />
+    <Compile Include="Security\Tokens\Kerberos\TOKEN_PRIVILEGES.cs" />
+    <Compile Include="Security\Tokens\Kerberos\Utility.cs" />
+    <Compile Include="Security\Tokens\KeyIdentifierCachedSecurityTokenManager.cs" />
+    <Compile Include="Security\Tokens\MRUSecurityTokenCache.cs" />
+    <Compile Include="Security\Tokens\PasswordOption.cs" />
+    <Compile Include="Security\Tokens\PasswordTypes.cs" />
+    <Compile Include="Security\Tokens\SecurityContextToken.cs" />
+    <Compile Include="Security\Tokens\SecurityContextTokenManager.cs" />
+    <Compile Include="Security\Tokens\SecurityToken.cs" />
+    <Compile Include="Security\Tokens\SecurityTokenCollection.cs" />
+    <Compile Include="Security\Tokens\SecurityTokenManager.cs" />
+    <Compile Include="Security\Tokens\UsernameToken.cs" />
+    <Compile Include="Security\Tokens\UsernameTokenManager.cs" />
+    <Compile Include="Security\Tokens\X509CertificateCache.cs" />
+    <Compile Include="Security\Tokens\X509SecurityToken.cs" />
+    <Compile Include="Security\Tokens\X509SecurityTokenManager.cs" />
+    <Compile Include="Security\TransformChain.cs" />
+    <Compile Include="Security\TrustFault.cs" />
+    <Compile Include="Security\TrustFormatException.cs" />
+    <Compile Include="Security\UnattachedTokens.cs" />
+    <Compile Include="Security\Utility\Created.cs" />
+    <Compile Include="Security\Utility\Expires.cs" />
+    <Compile Include="Security\Utility\Timestamp.cs" />
+    <Compile Include="Security\Utility\TimestampFault.cs" />
+    <Compile Include="Security\Utility\TimestampFormatException.cs" />
+    <Compile Include="Security\Utility\WSUtility.cs" />
+    <Compile Include="Security\Wse2PipelinePolicy.cs" />
+    <Compile Include="Security\WSSecureConversation.cs" />
+    <Compile Include="Security\WSSecurity.cs" />
+    <Compile Include="Security\WSSecurity11.cs" />
+    <Compile Include="Security\WSTrust.cs" />
+    <Compile Include="Security\X509\X509CertificateSkiMode.cs" />
+    <Compile Include="Security\X509\X509Util.cs" />
+    <Compile Include="Security\XmlEncryption.cs" />
+    <Compile Include="Security\XmlSignature.cs" />
+    <Compile Include="Security\Xml\C14nUtil.cs" />
+    <Compile Include="Security\Xml\CanonicalAttributeManager.cs" />
+    <Compile Include="Security\Xml\CanonicalEncoder.cs" />
+    <Compile Include="Security\Xml\CanonicalHashEncoder.cs" />
+    <Compile Include="Security\Xml\CanonicalizationDriver.cs" />
+    <Compile Include="Security\Xml\CanonicalStreamEncoder.cs" />
+    <Compile Include="Security\Xml\CanonicalXmlNodeList.cs" />
+    <Compile Include="Security\Xml\CryptoHelper.cs" />
+    <Compile Include="Security\Xml\DocumentCanonicalizationDispatcher.cs" />
+    <Compile Include="Security\Xml\ElementCanonicalizationDispatcher.cs" />
+    <Compile Include="Security\Xml\ExclusiveCanonicalNamespaceManager.cs" />
+    <Compile Include="Security\Xml\IAncestralNamespaceContextProvider.cs" />
+    <Compile Include="Security\Xml\NodeSet.cs" />
+    <Compile Include="Security\Xml\ReaderCanonicalizationDispatcher.cs" />
+    <Compile Include="Security\Xml\SecurityTokenReferenceTransform.cs" />
+    <Compile Include="Security\Xml\XmlDocumentPosition.cs" />
+    <Compile Include="Security\Xml\XmlDsigEnvelopedSignatureTransform.cs" />
+    <Compile Include="Security\Xml\XmlDsigExcC14NTransform.cs" />
+    <Compile Include="Security\Xml\XmlDsigExcC14NWithCommentsTransform.cs" />
+    <Compile Include="Security\Xml\XmlDsigXPathTransform.cs" />
+    <Compile Include="Security\XrML.cs" />
+    <Compile Include="Soap.cs" />
+    <Compile Include="Soap11.cs" />
+    <Compile Include="Soap11AttributeNames.cs" />
+    <Compile Include="Soap11ElementNames.cs" />
+    <Compile Include="Soap12.cs" />
+    <Compile Include="Soap12AttributeNames.cs" />
+    <Compile Include="Soap12ElementNames.cs" />
+    <Compile Include="SoapAttributeNames.cs" />
+    <Compile Include="SoapContext.cs" />
+    <Compile Include="SoapElementNames.cs" />
+    <Compile Include="SoapEnvelope.cs" />
+    <Compile Include="SoapFilter.cs" />
+    <Compile Include="SoapFilterResult.cs" />
+    <Compile Include="SoapFormatException.cs" />
+    <Compile Include="SoapHelper.cs" />
+    <Compile Include="SoapInputFilter.cs" />
+    <Compile Include="SoapOutputFilter.cs" />
+    <Compile Include="SR.cs" />
+    <Compile Include="SRCategoryAttribute.cs" />
+    <Compile Include="SRDescriptionAttribute.cs" />
+    <Compile Include="StateManager.cs" />
+    <Compile Include="StreamHelper.cs" />
+    <Compile Include="StringHelper.cs" />
+    <Compile Include="ThisAssembly.cs" />
+    <Compile Include="ThreadTimeoutEntry.cs" />
+    <Compile Include="ThreadTimeoutManager.cs" />
+    <Compile Include="TimeoutEntry.cs" />
+    <Compile Include="TimeoutManager.cs" />
+    <Compile Include="TypedAsyncResult.cs" />
+    <Compile Include="TypedCompletedAsyncResult.cs" />
+    <Compile Include="TypeHelper.cs" />
+    <Compile Include="UriList.cs" />
+    <Compile Include="Utilities\AspNetHelper.cs" />
+    <Compile Include="Utilities\IOHelper.cs" />
+    <Compile Include="Utilities\SoapEncodingHelper.cs" />
+    <Compile Include="Utility.cs" />
+    <Compile Include="WaitHandleAsyncResult.cs" />
+    <Compile Include="WebServicesClientAsyncResult.cs" />
+    <Compile Include="WebServicesClientProtocol.cs" />
+    <Compile Include="WseProtocol.cs" />
+    <Compile Include="WseProtocolExtension.cs" />
+    <Compile Include="WseProtocolFactory.cs" />
+    <Compile Include="WseSoapHeaderException.cs" />
+    <Compile Include="Xml\AttributeList.cs" />
+    <Compile Include="Xml\ElementList.cs" />
+    <Compile Include="Xml\IXmlElement.cs" />
+    <Compile Include="Xml\OpenAttributeDateTimeElement.cs" />
+    <Compile Include="Xml\OpenAttributeElement.cs" />
+    <Compile Include="Xml\OpenAttributeQNameElement.cs" />
+    <Compile Include="Xml\OpenAttributeUriElement.cs" />
+    <Compile Include="Xml\OpenAttributeUriString.cs" />
+    <Compile Include="Xml\OpenElement.cs" />
+    <Compile Include="Xml\OpenElementElement.cs" />
+    <Compile Include="Xml\QualifiedName.cs" />
+    <Compile Include="Xml\QualifiedNameElement.cs" />
+    <Compile Include="Xml\SoapEnvelopeReaderWrapper.cs" />
+    <Compile Include="Xml\SoapEnvelopeWriter.cs" />
+    <Compile Include="Xml\WSESoapHeader.cs" />
+    <Compile Include="Xml\XmlElementCollection.cs" />
+    <Compile Include="Xml\XmlSerializerCache.cs" />
+    <Compile Include="Xml\XmlSkipDTDReader.cs" />
+    <Compile Include="Xml\XmlWrappingWriter.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Microsoft\Web\Services.resx" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.2\System.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A4}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Configuration.Install\System.Configuration.Install.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B19B}</Project>
+      <Name>System.Configuration.Install</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Configuration\System.Configuration.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B19C}</Project>
+      <Name>System.Configuration</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Design\System.Design.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B19D}</Project>
+      <Name>System.Design</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Security.2\System.Security.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B19F}</Project>
+      <Name>System.Security</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web.Services.2\System.Web.Services.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A1}</Project>
+      <Name>System.Web.Services</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web\System.Web.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B19A}</Project>
+      <Name>System.Web</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml.2\System.Xml.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A3}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

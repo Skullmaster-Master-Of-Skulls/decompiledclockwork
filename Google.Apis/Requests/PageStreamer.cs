@@ -1,0 +1,148 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Threading;
+using System.Threading.Tasks;
+
+namespace Google.Apis.Requests
+{
+	/// <summary>
+	/// A page streamer is a helper to provide both synchronous and asynchronous page streaming
+	/// of a listable or queryable resource.
+	/// </summary>
+	/// <remarks>
+	/// <para>
+	/// The expected usage pattern is to create a single paginator for a resource collection,
+	/// and then use the instance methods to obtain paginated results.
+	/// </para>
+	/// </remarks>
+	/// <example>
+	/// To construct a page streamer to return snippets from the YouTube v3 Data API, you might use code
+	/// such as the following. The pattern for other APIs would be very similar, with the <c>request.PageToken</c>,
+	/// <c>response.NextPageToken</c> and <c>response.Items</c> properties potentially having different names. Constructing
+	/// the page streamer doesn't require any service references or authentication, so it's completely safe to perform this
+	/// in a type initializer.
+	/// <code><![CDATA[
+	/// using Google.Apis.YouTube.v3;
+	/// using Google.Apis.YouTube.v3.Data;
+	/// ...
+	/// private static readonly snippetPageStreamer = new PageStreamer<SearchResult, SearchResource.ListRequest, SearchListResponse, string>(
+	///     (request, token) => request.PageToken = token,
+	///     response => response.NextPageToken,
+	///     response => response.Items);
+	/// ]]></code>
+	/// </example>
+	/// <typeparam name="TResource">The type of resource being paginated</typeparam>
+	/// <typeparam name="TRequest">The type of request used to fetch pages</typeparam>
+	/// <typeparam name="TResponse">The type of response obtained when fetching pages</typeparam>
+	/// <typeparam name="TToken">The type of the "next page token", which must be a reference type;
+	/// a null reference for a token indicates the end of a stream of pages.</typeparam>
+	// Token: 0x02000018 RID: 24
+	public sealed class PageStreamer<TResource, TRequest, TResponse, TToken> where TRequest : IClientServiceRequest<TResponse> where TToken : class
+	{
+		/// <summary>
+		/// Creates a paginator for later use.
+		/// </summary>
+		/// <param name="requestModifier">Action to modify a request to include the specified page token.
+		/// Must not be null.</param>
+		/// <param name="tokenExtractor">Function to extract the next page token from a response.
+		/// Must not be null.</param>
+		/// <param name="resourceExtractor">Function to extract a sequence of resources from a response.
+		/// Must not be null, although it can return null if it is passed a response which contains no
+		/// resources.</param>
+		// Token: 0x060000DB RID: 219 RVA: 0x00003D78 File Offset: 0x00001F78
+		public PageStreamer(Action<TRequest, TToken> requestModifier, Func<TResponse, TToken> tokenExtractor, Func<TResponse, IEnumerable<TResource>> resourceExtractor)
+		{
+			if (requestModifier == null)
+			{
+				throw new ArgumentNullException("requestProvider");
+			}
+			if (tokenExtractor == null)
+			{
+				throw new ArgumentNullException("tokenExtractor");
+			}
+			if (resourceExtractor == null)
+			{
+				throw new ArgumentNullException("resourceExtractor");
+			}
+			this.requestModifier = requestModifier;
+			this.tokenExtractor = tokenExtractor;
+			this.resourceExtractor = resourceExtractor;
+		}
+
+		/// <summary>
+		/// Lazily fetches resources a page at a time.
+		/// </summary>
+		/// <param name="request">The initial request to send. If this contains a page token,
+		/// that token is maintained. This will be modified with new page tokens over time, and should not
+		/// be changed by the caller. (The caller should clone the request if they want an independent object
+		/// to use in other calls or to modify.) Must not be null.</param>
+		/// <returns>A sequence of resources, which are fetched a page at a time. Must not be null.</returns>
+		// Token: 0x060000DC RID: 220 RVA: 0x00003DCA File Offset: 0x00001FCA
+		public IEnumerable<TResource> Fetch(TRequest request)
+		{
+			if (request == null)
+			{
+				throw new ArgumentNullException("request");
+			}
+			TToken token;
+			do
+			{
+				TResponse tresponse = request.Execute();
+				token = this.tokenExtractor(tresponse);
+				this.requestModifier(request, token);
+				foreach (TResource tresource in (this.resourceExtractor(tresponse) ?? PageStreamer<TResource, TRequest, TResponse, TToken>.emptyResources))
+				{
+					yield return tresource;
+				}
+				IEnumerator<TResource> enumerator = null;
+			}
+			while (token != null);
+			yield break;
+			yield break;
+		}
+
+		/// <summary>
+		/// Asynchronously (but eagerly) fetches a complete set of resources, potentially making multiple requests.
+		/// </summary>
+		/// <param name="request">The initial request to send. If this contains a page token,
+		/// that token is maintained. This will be modified with new page tokens over time, and should not
+		/// be changed by the caller. (The caller should clone the request if they want an independent object
+		/// to use in other calls or to modify.) Must not be null.</param>
+		/// <returns>A sequence of resources, which are fetched asynchronously and a page at a time.</returns>
+		/// <param name="cancellationToken"></param>
+		/// <returns>A task whose result (when complete) is the complete set of results fetched starting with the given
+		/// request, and continuing to make further requests until a response has no "next page" token.</returns>
+		// Token: 0x060000DD RID: 221 RVA: 0x00003DE4 File Offset: 0x00001FE4
+		public async Task<IList<TResource>> FetchAllAsync(TRequest request, CancellationToken cancellationToken)
+		{
+			if (request == null)
+			{
+				throw new ArgumentNullException("request");
+			}
+			List<TResource> results = new List<TResource>();
+			TToken ttoken;
+			do
+			{
+				cancellationToken.ThrowIfCancellationRequested();
+				TResponse tresponse = await request.ExecuteAsync(cancellationToken).ConfigureAwait(false);
+				ttoken = this.tokenExtractor(tresponse);
+				this.requestModifier(request, ttoken);
+				results.AddRange(this.resourceExtractor(tresponse) ?? PageStreamer<TResource, TRequest, TResponse, TToken>.emptyResources);
+			}
+			while (ttoken != null);
+			return results;
+		}
+
+		// Token: 0x04000050 RID: 80
+		private static readonly TResource[] emptyResources = new TResource[0];
+
+		// Token: 0x04000051 RID: 81
+		private readonly Action<TRequest, TToken> requestModifier;
+
+		// Token: 0x04000052 RID: 82
+		private readonly Func<TResponse, TToken> tokenExtractor;
+
+		// Token: 0x04000053 RID: 83
+		private readonly Func<TResponse, IEnumerable<TResource>> resourceExtractor;
+	}
+}

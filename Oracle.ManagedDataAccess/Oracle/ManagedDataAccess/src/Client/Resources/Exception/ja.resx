@@ -1,0 +1,748 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-2903" xml:space="preserve">
+    <value>オブジェクト属性およびコレクション要素に対する{0}から{1}への変換はサポートされていません</value>
+  </data>
+  <data name="-2902" xml:space="preserve">
+    <value>カスタム・タイプ{0}は要件{1}を実装していません</value>
+  </data>
+  <data name="-2901" xml:space="preserve">
+    <value>{0}のカスタム・タイプ・マッピングが指定されていないか、無効です</value>
+  </data>
+  <data name="-2905" xml:space="preserve">
+    <value>オブジェクト属性はカスタム・タイプ・メンバーにマッピングされません</value>
+  </data>
+  <data name="-2904" xml:space="preserve">
+    <value>オブジェクト属性およびコレクション要素に対する{0}から{1}へのマッピングはサポートされていません</value>
+  </data>
+  <data name="-2950" xml:space="preserve">
+    <value>'{0}'セクションは、ファイルを構成するたびに1回だけ表示できます</value>
+  </data>
+  <data name="-2802" xml:space="preserve">
+    <value>Oracleデータベース・サーバーで毎秒確立されるセッション数</value>
+  </data>
+  <data name="-2803" xml:space="preserve">
+    <value>Oracleデータベース・サーバーで毎秒切断されるセッション数</value>
+  </data>
+  <data name="-2801" xml:space="preserve">
+    <value>Oracle Data Provider for .NETの各種パフォーマンス・カウンタを表示します</value>
+  </data>
+  <data name="-2806" xml:space="preserve">
+    <value>アクティブな接続プールの合計数</value>
+  </data>
+  <data name="-2807" xml:space="preserve">
+    <value>使用中の接続の合計数</value>
+  </data>
+  <data name="-2804" xml:space="preserve">
+    <value>接続プールから毎秒確立されるアクティブな接続数</value>
+  </data>
+  <data name="-2805" xml:space="preserve">
+    <value>接続プールから毎秒返されるアクティブな接続数</value>
+  </data>
+  <data name="-2808" xml:space="preserve">
+    <value>すべての接続プールで使用可能な接続の合計数</value>
+  </data>
+  <data name="-2809" xml:space="preserve">
+    <value>まもなく破棄される非アクティブな接続プール数</value>
+  </data>
+  <data name="-2813" xml:space="preserve">
+    <value>まもなくプールで利用可能になる接続数。ユーザーはこれらの接続を終了しましたが、使用可能な接続としてプールに戻される前の、トランザクション完了などの特定のアクション待ちになっています</value>
+  </data>
+  <data name="-2812" xml:space="preserve">
+    <value>暗黙的にガベージ・コレクションに入った接続数</value>
+  </data>
+  <data name="-2811" xml:space="preserve">
+    <value>プールされているアクティブな接続数</value>
+  </data>
+  <data name="-2810" xml:space="preserve">
+    <value>プールされていないアクティブな接続数</value>
+  </data>
+  <data name="-2300" xml:space="preserve">
+    <value>Unicodeのバイト配列の処理では、特定のパラメータが偶数値である必要があります</value>
+  </data>
+  <data name="-2201" xml:space="preserve">
+    <value>ファイルはすでに開いています</value>
+  </data>
+  <data name="-2202" xml:space="preserve">
+    <value>クローズ済オブジェクトの処理が無効です</value>
+  </data>
+  <data name="-2750" xml:space="preserve">
+    <value>一括コピー操作が進行中です</value>
+  </data>
+  <data name="-2751" xml:space="preserve">
+    <value>マッピング・コレクションの全マッピングは名前または序数別である必要があります</value>
+  </data>
+  <data name="-2752" xml:space="preserve">
+    <value>この操作はOracleRowsCopiedイベントではサポートされていません</value>
+  </data>
+  <data name="-2753" xml:space="preserve">
+    <value>一括コピー操作が中断されました</value>
+  </data>
+  <data name="-2754" xml:space="preserve">
+    <value>行'{0}'、列'{1}'のエラー</value>
+  </data>
+  <data name="-2755" xml:space="preserve">
+    <value>一括コピー操作がタイムアウトしました</value>
+  </data>
+  <data name="-2705" xml:space="preserve">
+    <value>この操作は、内部コンテキスト接続で作成したオブジェクトではサポートされていません</value>
+  </data>
+  <data name="-2704" xml:space="preserve">
+    <value>コンテキスト接続はすでにオープンしています</value>
+  </data>
+  <data name="-2706" xml:space="preserve">
+    <value>ユーザー定義型はコンテキスト接続ではサポートされていません</value>
+  </data>
+  <data name="-2701" xml:space="preserve">
+    <value>この操作はOracle-CLR以外のスレッドではサポートされません</value>
+  </data>
+  <data name="-2703" xml:space="preserve">
+    <value>この操作はコンテキスト接続ではサポートされていません</value>
+  </data>
+  <data name="-2702" xml:space="preserve">
+    <value>この操作は、Oracle .NETストアド・プロシージャではサポートされません</value>
+  </data>
+  <data name="-2651" xml:space="preserve">
+    <value>OracleNotificationRequestオブジェクトはすでにコマンドに存在します</value>
+  </data>
+  <data name="-2653" xml:space="preserve">
+    <value>通知の登録が未登録状態です</value>
+  </data>
+  <data name="-2652" xml:space="preserve">
+    <value>通知リスナーはすでに起動しています</value>
+  </data>
+  <data name="-2655" xml:space="preserve">
+    <value>通知リクエストに関連付けられたOracleDependencyインスタンスは存在しません</value>
+  </data>
+  <data name="-2654" xml:space="preserve">
+    <value>データベース変更通知機能は、このバージョンのデータベースではサポートされません</value>
+  </data>
+  <data name="-2656" xml:space="preserve">
+    <value>通知ポートを使用できません</value>
+  </data>
+  <data name="-2601" xml:space="preserve">
+    <value>プロバイダ・タイプを.NETタイプで表せませんでした</value>
+  </data>
+  <data name="-2602" xml:space="preserve">
+    <value>{0}バイト(文字)を超えるオフセットはサポートされていません</value>
+  </data>
+  <data name="-2502" xml:space="preserve">
+    <value>NULLデータの処理が無効です</value>
+  </data>
+  <data name="-2501" xml:space="preserve">
+    <value>比較する2つの型に異なる照合があります</value>
+  </data>
+  <data name="-1300" xml:space="preserve">
+    <value>OracleParameterオブジェクトはコレクションにすでにあります</value>
+  </data>
+  <data name="-1010" xml:space="preserve">
+    <value>この操作では、オブジェクトが同じ接続を使用することが必要です</value>
+  </data>
+  <data name="-1011" xml:space="preserve">
+    <value>「昇格可能なトランザクション」属性が「ローカル」に設定されている場合、トランザクション・コンテキストで使用可能な接続は1つだけです</value>
+  </data>
+  <data name="-1012" xml:space="preserve">
+    <value>プールされた接続リクエストがタイムアウトしました</value>
+  </data>
+  <data name="-1013" xml:space="preserve">
+    <value>OCI自動チューニングには、ODP.NETの一部の機能との互換性がありません。</value>
+  </data>
+  <data name="-1014" xml:space="preserve">
+    <value>接続に関連付けられたトランザクションは完了しましたが、まだ破棄されていません。トランザクションを破棄するには、この接続に対してSQL文を実行します</value>
+  </data>
+  <data name="-1015" xml:space="preserve">
+    <value>この機能は、Oracle Databaseバージョン{0}では使用できません。</value>
+  </data>
+  <data name="-1016" xml:space="preserve">
+    <value>サービス再配置接続タイムアウト</value>
+  </data>
+  <data name="-1032" xml:space="preserve">
+    <value>スキーマ'{0}'は、'{1}'を超える制限をサポートしていません</value>
+  </data>
+  <data name="-1033" xml:space="preserve">
+    <value>データベースからの'{0}'メタデータのフェッチに失敗しました</value>
+  </data>
+  <data name="-1030" xml:space="preserve">
+    <value>リクエストされたコレクション'{0}'は定義されていません</value>
+  </data>
+  <data name="-1031" xml:space="preserve">
+    <value>このバージョンのデータベースは、'{0}'スキーマをサポートしていません</value>
+  </data>
+  <data name="-1036" xml:space="preserve">
+    <value>カスタマイズされたXMLファイル'{0}'が見つかりませんでした</value>
+  </data>
+  <data name="-1034" xml:space="preserve">
+    <value>コレクション'{0}'にPopulationStringが指定されていません</value>
+  </data>
+  <data name="-1035" xml:space="preserve">
+    <value>コレクション'{0}'のXMLメタデータ・ストリームを取得できません</value>
+  </data>
+  <data name="-1009" xml:space="preserve">
+    <value>'{0}'は無効な'{1}'の値に設定できません</value>
+  </data>
+  <data name="-1008" xml:space="preserve">
+    <value>'{0}'は無効な接続文字列属性です</value>
+  </data>
+  <data name="-1001" xml:space="preserve">
+    <value>この操作用に接続がオープンしている必要があります</value>
+  </data>
+  <data name="-1000" xml:space="preserve">
+    <value>接続リクエストがタイムアウトしました</value>
+  </data>
+  <data name="-1003" xml:space="preserve">
+    <value>接続がオープンしていると、ConnectionStringプロパティは設定できません</value>
+  </data>
+  <data name="-1002" xml:space="preserve">
+    <value>IsolationLevelはReadCommittedかSerializableである必要があります</value>
+  </data>
+  <data name="-1005" xml:space="preserve">
+    <value>接続はすでにオープンしています</value>
+  </data>
+  <data name="-1004" xml:space="preserve">
+    <value>このオブジェクトは再オープンした接続を使用できません</value>
+  </data>
+  <data name="-1007" xml:space="preserve">
+    <value>接続文字列の書式が適切ではありません</value>
+  </data>
+  <data name="-1006" xml:space="preserve">
+    <value>接続はすでにローカルまたは分散トランザクションの一部です</value>
+  </data>
+  <data name="-1054" xml:space="preserve">
+    <value>Oracle Services for Microsoft Transaction Server (管理対象)には、.NET Framework 4.5.2以上が必要です</value>
+  </data>
+  <data name="-1050" xml:space="preserve">
+    <value>分散トランザクションに登録できません</value>
+  </data>
+  <data name="-1051" xml:space="preserve">
+    <value>OraMTSをロードできません</value>
+  </data>
+  <data name="-1052" xml:space="preserve">
+    <value>昇格可能なトランザクションにはOracle Database 11.1.0.7.0以上が必要です。</value>
+  </data>
+  <data name="-1053" xml:space="preserve">
+    <value>考えられる原因として、リカバリ・サービス・ホスト名のサイズが関係している場合があります</value>
+  </data>
+  <data name="-1556" xml:space="preserve">
+    <value>この操作の選択リストには、PRIMARY KEY、ROWIDまたはUNIQUE NOT NULL列が必要です</value>
+  </data>
+  <data name="-1504" xml:space="preserve">
+    <value>無効なデータ長がリクエストされました</value>
+  </data>
+  <data name="-1505" xml:space="preserve">
+    <value>データが存在しない場合、読取りの試行は無効です</value>
+  </data>
+  <data name="-1501" xml:space="preserve">
+    <value>列にNULLデータが含まれています</value>
+  </data>
+  <data name="-1502" xml:space="preserve">
+    <value>結果セットに指定の列が見つかりません</value>
+  </data>
+  <data name="-1503" xml:space="preserve">
+    <value>無効な列索引が指定されました</value>
+  </data>
+  <data name="-1202" xml:space="preserve">
+    <value>{0}が無効です</value>
+  </data>
+  <data name="-1201" xml:space="preserve">
+    <value>パラメータ・バインディングが無効です</value>
+  </data>
+  <data name="-1704" xml:space="preserve">
+    <value>{0}の位置にあるパラメータでPL/SQLデータ型はサポートされません</value>
+  </data>
+  <data name="-1702" xml:space="preserve">
+    <value>動的SQL生成に失敗しました。キー情報が見つかりませんでした</value>
+  </data>
+  <data name="-1703" xml:space="preserve">
+    <value>{0}は{1}をサポートしていません</value>
+  </data>
+  <data name="-1701" xml:space="preserve">
+    <value>動的SQL生成に失敗しました。ベース表が見つからなかったか、複数のベース表が検出されました</value>
+  </data>
+  <data name="-1450" xml:space="preserve">
+    <value>列のデータ型がサポートされていません</value>
+  </data>
+  <data name="-1602" xml:space="preserve">
+    <value>OracleDataAdapterの各コマンドで、OracleCommand.BindByNameプロパティ値は同じである必要があります</value>
+  </data>
+  <data name="-1601" xml:space="preserve">
+    <value>安全な型マッピングにサポートされていない型が指定されています</value>
+  </data>
+  <data name="-1600" xml:space="preserve">
+    <value>現在の結果セットはforward-onlyです</value>
+  </data>
+  <data name="-4000" xml:space="preserve">
+    <value>TimesTenデータベースのバージョンが最小の必須バージョン{0}未満です</value>
+  </data>
+  <data name="-3100" xml:space="preserve">
+    <value>OracleキャラクタをUnicodeにマップできません</value>
+  </data>
+  <data name="-3101" xml:space="preserve">
+    <value>UnicodeをOracleキャラクタにマップできません</value>
+  </data>
+  <data name="-3000" xml:space="preserve">
+    <value>データ・プロバイダ内部エラー</value>
+  </data>
+  <data name="-3508" xml:space="preserve">
+    <value>ONS: {0} : {1}が存在しません。</value>
+  </data>
+  <data name="-3506" xml:space="preserve">
+    <value>ONS: ノード・リストが構成されませんでした</value>
+  </data>
+  <data name="-3507" xml:space="preserve">
+    <value>ONS: ポート・エントリが構成ファイルに見つかりませんでした</value>
+  </data>
+  <data name="-3504" xml:space="preserve">
+    <value>ONS: {0}ミリ秒後にサブスクリプション・リクエストがタイムアウトになりました。考えられる原因: OPMNが動作していないか、重複しているポート値を使用して代替のORACLE_HOMEでOPMNが動作しているか、OPMNの構成が間違っている可能性があります。</value>
+  </data>
+  <data name="-3505" xml:space="preserve">
+    <value>ONS: サプスクリプションが不明な理由で失敗しました</value>
+  </data>
+  <data name="-3502" xml:space="preserve">
+    <value>ONS: {0}: 指定したONS構成のノードの形式が不正です('host:port'の形式であること): {1}</value>
+  </data>
+  <data name="-3503" xml:space="preserve">
+    <value>ONS: {0}: 構成からサーバー・ノードを取得中にエラーが発生しました:{1}</value>
+  </data>
+  <data name="-3500" xml:space="preserve">
+    <value>ONS: {0}:host:portリストの致命的な解析エラー: {1}</value>
+  </data>
+  <data name="-3501" xml:space="preserve">
+    <value>ONS: {0}: 有効なhost:port値がありません:  {1}</value>
+  </data>
+  <data name="-6800" xml:space="preserve">
+    <value>ネットワーク・ネーミング: 検出または構成されたLDAPサーバーはありません</value>
+  </data>
+  <data name="-6503" xml:space="preserve">
+    <value>ネットワーク・ライブラリ: OraBuf送信には少なくとも1つのデータ・セグメントが含まれる必要があります</value>
+  </data>
+  <data name="-6502" xml:space="preserve">
+    <value>ネットワーク・ライブラリ: OraBufサイズがオーバーフローしました</value>
+  </data>
+  <data name="-6501" xml:space="preserve">
+    <value>ネットワーク・ライブラリ: OraBufセグメントは単調に増加する必要があります</value>
+  </data>
+  <data name="-6500" xml:space="preserve">
+    <value>ネットワーク・ライブラリ: TNS接続文字列がありません</value>
+  </data>
+  <data name="-6403" xml:space="preserve">
+    <value>ネットワーク・トランスポート: TCPトランスポート・アドレスの接続に失敗しました</value>
+  </data>
+  <data name="-6400" xml:space="preserve">
+    <value>ネットワーク・トランスポート: ウォレット・ロケーションの解析中にSSLエラーが発生しました</value>
+  </data>
+  <data name="-6309" xml:space="preserve">
+    <value>固有サービス: ドライバ名が無効です</value>
+  </data>
+  <data name="-6308" xml:space="preserve">
+    <value>固有サービス: サービス・クラスの初期化に失敗しました</value>
+  </data>
+  <data name="-6307" xml:space="preserve">
+    <value>固有サービス: 無効なNA認証ステータスを受信しました</value>
+  </data>
+  <data name="-6306" xml:space="preserve">
+    <value>固有サービス: 無効なNAスーパーバイザ・ステータスを受信しました</value>
+  </data>
+  <data name="-6314" xml:space="preserve">
+    <value>固有サービス: 予期しないNAパケット・タイプです</value>
+  </data>
+  <data name="-6310" xml:space="preserve">
+    <value>固有サービス: 配列ヘッダー・エラー(マジックまたはタイプ・エラーのいずれか)</value>
+  </data>
+  <data name="-6312" xml:space="preserve">
+    <value>固有サービス: NAパケット･タイプ長が無効です</value>
+  </data>
+  <data name="-6313" xml:space="preserve">
+    <value>固有サービス: NAパケット･タイプが無効です</value>
+  </data>
+  <data name="-6329" xml:space="preserve">
+    <value>固有サービス: NTS認証でSSPIパケットが無効です</value>
+  </data>
+  <data name="-6328" xml:space="preserve">
+    <value>固有サービス: NTS認証のSSPIプロトコル・エラー</value>
+  </data>
+  <data name="-6321" xml:space="preserve">
+    <value>固有サービス: サーバーからのNAサービスが不完全です</value>
+  </data>
+  <data name="-6320" xml:space="preserve">
+    <value>固有サービス: 無効なNAサービスをサーバーから受信しました</value>
+  </data>
+  <data name="-6330" xml:space="preserve">
+    <value>NA  Kerberos5: ステージで認証ハンドシェイクに失敗しました: %s</value>
+  </data>
+  <data name="-6331" xml:space="preserve">
+    <value>NTS  Kerberos5: ステージで認証ハンドシェイクに失敗しました: %s</value>
+  </data>
+  <data name="-6002" xml:space="preserve">
+    <value>Oracle Communication: リスニング・エンドポイントを確立せずに応答を試行しました</value>
+  </data>
+  <data name="-6000" xml:space="preserve">
+    <value>Oracle Communication: ブレーク/リセット・モードではないときにリセットが試行されました</value>
+  </data>
+  <data name="-6001" xml:space="preserve">
+    <value>Oracle Communication: サーバーへの接続、または接続文字列の解析に失敗しました</value>
+  </data>
+  <data name="-5001" xml:space="preserve">
+    <value>表/ビューに主キーが定義されていません。エンティティは読取り専用です</value>
+  </data>
+  <data name="-5000" xml:space="preserve">
+    <value>Niladic関数にはパラメータを使用できません</value>
+  </data>
+  <data name="-5002" xml:space="preserve">
+    <value>この関数はLINQ to Entitiesからのみ呼出し可能です</value>
+  </data>
+  <data name="-7502" xml:space="preserve">
+    <value>接続がオープンしていると、{0}プロパティは設定できません</value>
+  </data>
+  <data name="-7503" xml:space="preserve">
+    <value>接続がクローズしていると、{0}プロパティは設定できません</value>
+  </data>
+  <data name="-7500" xml:space="preserve">
+    <value>{1}機能を使用するには、Oracle Database {0}以上が必要です</value>
+  </data>
+  <data name="-7501" xml:space="preserve">
+    <value>{1}プロパティが設定されている場合、{0}プロパティを設定する必要があります</value>
+  </data>
+  <data name="-7504" xml:space="preserve">
+    <value>{0}プロパティにアクセスできるのは、2.0以上のcpversionを使用した場合のみです</value>
+  </data>
+  <data name="-7505" xml:space="preserve">
+    <value>リクエストされた接続を確立できませんでした</value>
+  </data>
+  <data name="-7601" xml:space="preserve">
+    <value>{0}プロパティがサポートされているのは{1}に対してのみです</value>
+  </data>
+  <data name="-7600" xml:space="preserve">
+    <value>セッション・タグの長さ[{0}]が最大許容長を超えています</value>
+  </data>
+  <data name="-7100" xml:space="preserve">
+    <value>Oracle Databaseバージョン{1}で{0}記憶域のXmlTypeはサポートされません。</value>
+  </data>
+  <data name="-7101" xml:space="preserve">
+    <value>XMLTypeクライアント側デコード内部エラー: [{0}]、[{1}]</value>
+  </data>
+  <data name="-7001" xml:space="preserve">
+    <value>接続文字列に{0}がありません</value>
+  </data>
+  <data name="-7000" xml:space="preserve">
+    <value>{0}はnullにできません</value>
+  </data>
+  <data name="16550" xml:space="preserve">
+    <value>結果が切り捨てられました</value>
+  </data>
+  <data name="12614" xml:space="preserve">
+    <value>ネットワーク・セッション: トランスポートがサーバーに接続されていません</value>
+  </data>
+  <data name="12618" xml:space="preserve">
+    <value>ネットワーク・セッション: NSバージョンが無効です</value>
+  </data>
+  <data name="12649" xml:space="preserve">
+    <value>固有サービス: 不明な暗号化またはデータ整合性アルゴリズムです</value>
+  </data>
+  <data name="12637" xml:space="preserve">
+    <value>固有サービス: パケットの受信に失敗しました</value>
+  </data>
+  <data name="12521" xml:space="preserve">
+    <value>TNS: リスナーは接続記述子でリクエストされたインスタンスを現在認識していません</value>
+  </data>
+  <data name="12520" xml:space="preserve">
+    <value>TNS: リスナーは、リクエストしたサーバー・タイプに使用可能なハンドラを検出できませんでした。</value>
+  </data>
+  <data name="12523" xml:space="preserve">
+    <value>TNS: リスナーは、クライアント接続に適したインスタンスを検出できませんでした</value>
+  </data>
+  <data name="12522" xml:space="preserve">
+    <value>TNS: リスナーは、指定されたINSTANCE_ROLEに使用可能なインスタンスを検出できませんでした</value>
+  </data>
+  <data name="12525" xml:space="preserve">
+    <value>TNS: リスナーは、クライアントのリクエストを許容時間内に受信しませんでした</value>
+  </data>
+  <data name="12524" xml:space="preserve">
+    <value>TNS: リスナーは接続記述子に指定されたHANDLER_NAMEを解決できませんでした</value>
+  </data>
+  <data name="12527" xml:space="preserve">
+    <value>TNS:リスナー: インスタンスはすべて限定モードになっているか、新規接続をブロックしています</value>
+  </data>
+  <data name="12526" xml:space="preserve">
+    <value>TNS:リスナー: 該当するインスタンスはすべて限定モードになっています</value>
+  </data>
+  <data name="12529" xml:space="preserve">
+    <value>TNS: 接続リクエストは現行のフィルタ処理ルールに基づいて拒否されました</value>
+  </data>
+  <data name="12528" xml:space="preserve">
+    <value>TNS:リスナー: 該当するインスタンスはすべて、新規接続をブロックしています</value>
+  </data>
+  <data name="12532" xml:space="preserve">
+    <value>ネットワーク・セッション: 引数が無効です</value>
+  </data>
+  <data name="12533" xml:space="preserve">
+    <value>ネットワーク・セッション: 接続トランスポート・アドレスに構文エラーが発生しました</value>
+  </data>
+  <data name="12537" xml:space="preserve">
+    <value>ネットワーク・セッション: ファイルの終わりです</value>
+  </data>
+  <data name="12538" xml:space="preserve">
+    <value>ネットワーク・セッション: (トランスポート) "プロトコル"仕様が無効です。</value>
+  </data>
+  <data name="12539" xml:space="preserve">
+    <value>ネットワーク・セッション: NSパケット・サイズ (マーカー・パケットの場合あり)が無効です</value>
+  </data>
+  <data name="12502" xml:space="preserve">
+    <value>TNS: リスナーがクライアントからCONNECT_DATAを受信していません。</value>
+  </data>
+  <data name="12500" xml:space="preserve">
+    <value>TNS: リスナーが専用サーバー・プロセスの起動に失敗しました。</value>
+  </data>
+  <data name="12505" xml:space="preserve">
+    <value>TNS: リスナーは接続記述子で指定されたSIDを現在認識していません</value>
+  </data>
+  <data name="12504" xml:space="preserve">
+    <value>TNS: リスナーはCONNECT_DATAのSERVICE_NAMEを取得できませんでした。</value>
+  </data>
+  <data name="12509" xml:space="preserve">
+    <value>TNS: リスナーはサービス・ハンドラへのクライアントのリダイレクトに失敗しました。</value>
+  </data>
+  <data name="12508" xml:space="preserve">
+    <value>TNS: リスナーは付与されたCOMMANDを解決できませんでした。</value>
+  </data>
+  <data name="12513" xml:space="preserve">
+    <value>TNS: サービス・ハンドラは見つかりましたが、別のプロトコル用に登録されています。</value>
+  </data>
+  <data name="12510" xml:space="preserve">
+    <value>TNS: データベースにリクエストを処理するリソースが一時的に不足しています</value>
+  </data>
+  <data name="12511" xml:space="preserve">
+    <value>TNS: サービス・ハンドラが見つかりましたが、接続を受け入れられません。</value>
+  </data>
+  <data name="12516" xml:space="preserve">
+    <value>TNS: リスナーは、一致するプロトコル・スタックが使用可能なハンドラを検出できませんでした。</value>
+  </data>
+  <data name="12514" xml:space="preserve">
+    <value>TNS: リスナーは接続記述子でリクエストされたサービスを現在認識していません</value>
+  </data>
+  <data name="12515" xml:space="preserve">
+    <value>TNS: リスナーはこのプレゼンテーションに対するハンドラを検索できませんでした。</value>
+  </data>
+  <data name="12518" xml:space="preserve">
+    <value>TNS: リスナーはクライアント接続をハンドオフできませんでした</value>
+  </data>
+  <data name="12519" xml:space="preserve">
+    <value>TNS: 適切なサービス・ハンドラが見つかりません。</value>
+  </data>
+  <data name="12566" xml:space="preserve">
+    <value>ネットワーク・セッション: 不明または不正なNSパケットを受信しました</value>
+  </data>
+  <data name="12570" xml:space="preserve">
+    <value>ネットワーク・セッション: 予期しないパケット読取りエラーが発生しました</value>
+  </data>
+  <data name="12545" xml:space="preserve">
+    <value>ネットワーク・トランスポート: 接続ホスト名を解決できません</value>
+  </data>
+  <data name="12541" xml:space="preserve">
+    <value>TNS: リスナーがありません</value>
+  </data>
+  <data name="12550" xml:space="preserve">
+    <value>ネットワーク・セッション: 接続アドレスの解析中に構文エラーが発生しました</value>
+  </data>
+  <data name="12592" xml:space="preserve">
+    <value>ネットワーク・セッション: NSパケット形式が無効です (マーカー・パケットの場合あり)。 </value>
+  </data>
+  <data name="12154" xml:space="preserve">
+    <value>TNS: 指定された接続識別子を解決できませんでした</value>
+  </data>
+  <data name="13412" xml:space="preserve">
+    <value>位取りパラメータが無効です</value>
+  </data>
+  <data name="13154" xml:space="preserve">
+    <value>無効な精度指定です</value>
+  </data>
+  <data name="24344" xml:space="preserve">
+    <value>正常に終了しましたが、コンパイル・エラーがあります。</value>
+  </data>
+  <data name="24347" xml:space="preserve">
+    <value>警告: グループ関数にNULL列があります</value>
+  </data>
+  <data name="24348" xml:space="preserve">
+    <value>UPDATEまたはDELETE文にWHERE句がありません</value>
+  </data>
+  <data name="24365" xml:space="preserve">
+    <value>文字変換中にエラーが発生しました。</value>
+  </data>
+  <data name="24369" xml:space="preserve">
+    <value>1つ以上のバインド・ハンドルに、必要なコールバックが登録されていません</value>
+  </data>
+  <data name="24439" xml:space="preserve">
+    <value>正常に終了しましたが、PLSQLコンパイル・エラーがあります</value>
+  </data>
+  <data name="22053" xml:space="preserve">
+    <value>オーバーフロー・エラー</value>
+  </data>
+  <data name="28041" xml:space="preserve">
+    <value>認証プロトコルの内部エラーです</value>
+  </data>
+  <data name="28150" xml:space="preserve">
+    <value>プロキシはクライアントとしての接続を許可されていません</value>
+  </data>
+  <data name="29973" xml:space="preserve">
+    <value>変更通知登録中の問合せまたは操作はサポートされていません</value>
+  </data>
+  <data name="29003" xml:space="preserve">
+    <value>SSLトランスポートでは一致しないサーバーの証明書を検出しました。</value>
+  </data>
+  <data name="38802" xml:space="preserve">
+    <value>エディションが存在しません</value>
+  </data>
+  <data name="-11" xml:space="preserve">
+    <value>プロバイダは、このバージョンのOracleクライアントと互換性がありません</value>
+  </data>
+  <data name="-10" xml:space="preserve">
+    <value>メモリーを割当てられませんでした</value>
+  </data>
+  <data name="-12" xml:space="preserve">
+    <value>OracleエラーORA-{0}が発生しました</value>
+  </data>
+  <data name="542" xml:space="preserve">
+    <value>SSLハンドシェイク中に失敗しました</value>
+  </data>
+  <data name="115" xml:space="preserve">
+    <value>接続が拒否されました。ディスパッチャ接続表が一杯です</value>
+  </data>
+  <data name="351" xml:space="preserve">
+    <value>ネットワーク・ライブラリ: 名前/値の文字列の終わりが早すぎます</value>
+  </data>
+  <data name="303" xml:space="preserve">
+    <value>ネットワーク・ライブラリ: 名前/値の構文エラー</value>
+  </data>
+  <data name="1017" xml:space="preserve">
+    <value>ユーザー名/パスワードが無効です。ログオンは拒否されました</value>
+  </data>
+  <data name="1013" xml:space="preserve">
+    <value>ユーザーが現在の操作の取消しをリクエストしました</value>
+  </data>
+  <data name="1005" xml:space="preserve">
+    <value>パスワードにNULLが入力されました。ログオンは拒否されました。</value>
+  </data>
+  <data name="1841" xml:space="preserve">
+    <value>(周)年は-4713と+9999の間の0以外の数字を指定する必要があります</value>
+  </data>
+  <data name="1878" xml:space="preserve">
+    <value>指定したフィールドが日付時間または間隔で見つかりません</value>
+  </data>
+  <data name="3134" xml:space="preserve">
+    <value>このバージョンのサーバーへの接続は、サポートされていません</value>
+  </data>
+  <data name="3135" xml:space="preserve">
+    <value>接続が失われました</value>
+  </data>
+  <data name="3136" xml:space="preserve">
+    <value>インバウンド接続がタイムアウトになりました</value>
+  </data>
+  <data name="3137" xml:space="preserve">
+    <value>TTCプロトコル内部エラー: [%s] [%s] [%s] [%s] [%s] [%s] [%s] [%s]</value>
+  </data>
+  <data name="3130" xml:space="preserve">
+    <value>次にフェッチするピース用のバッファが必要です</value>
+  </data>
+  <data name="3131" xml:space="preserve">
+    <value>次のピースに無効なバッファが提供されました</value>
+  </data>
+  <data name="3133" xml:space="preserve">
+    <value>ピギーバック関数エラー</value>
+  </data>
+  <data name="3116" xml:space="preserve">
+    <value>変換ルーチンに渡されたバッファ長が無効です</value>
+  </data>
+  <data name="3114" xml:space="preserve">
+    <value>Oracleに接続されていません</value>
+  </data>
+  <data name="3113" xml:space="preserve">
+    <value>通信チャネルでend-of-fileが検出されました</value>
+  </data>
+  <data name="3111" xml:space="preserve">
+    <value>通信チャネルでブレークを受信しました。</value>
+  </data>
+  <data name="3125" xml:space="preserve">
+    <value>クライアント・サーバー・プロトコル違反が発生しました</value>
+  </data>
+  <data name="3124" xml:space="preserve">
+    <value>2タスク内部エラーが発生しました</value>
+  </data>
+  <data name="3127" xml:space="preserve">
+    <value>アクティブ操作が完了するまで、新しい操作を行えません</value>
+  </data>
+  <data name="3120" xml:space="preserve">
+    <value>2タスク変換ルーチン: 整数値がオーバーフローしました</value>
+  </data>
+  <data name="3129" xml:space="preserve">
+    <value>次に挿入するピースが必要です</value>
+  </data>
+  <data name="3107" xml:space="preserve">
+    <value>Oranetバッファがアンダーフローしました</value>
+  </data>
+  <data name="3106" xml:space="preserve">
+    <value>致命的な2タスク通信プロトコル・エラーが発生しました</value>
+  </data>
+  <data name="3105" xml:space="preserve">
+    <value>プロトコルの内部エラーです</value>
+  </data>
+  <data name="3109" xml:space="preserve">
+    <value>Oranetバッファがオーバーフローしました</value>
+  </data>
+</root>

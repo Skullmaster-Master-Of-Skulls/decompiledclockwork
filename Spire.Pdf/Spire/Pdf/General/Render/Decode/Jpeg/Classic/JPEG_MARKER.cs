@@ -1,0 +1,115 @@
+﻿using System;
+
+namespace Spire.Pdf.General.Render.Decode.Jpeg.Classic
+{
+	// Token: 0x02000E29 RID: 3625
+	internal enum JPEG_MARKER
+	{
+		// Token: 0x040055A8 RID: 21928
+		SOF0 = 192,
+		// Token: 0x040055A9 RID: 21929
+		SOF1,
+		// Token: 0x040055AA RID: 21930
+		SOF2,
+		// Token: 0x040055AB RID: 21931
+		SOF3,
+		// Token: 0x040055AC RID: 21932
+		SOF5 = 197,
+		// Token: 0x040055AD RID: 21933
+		SOF6,
+		// Token: 0x040055AE RID: 21934
+		SOF7,
+		// Token: 0x040055AF RID: 21935
+		JPG,
+		// Token: 0x040055B0 RID: 21936
+		SOF9,
+		// Token: 0x040055B1 RID: 21937
+		SOF10,
+		// Token: 0x040055B2 RID: 21938
+		SOF11,
+		// Token: 0x040055B3 RID: 21939
+		SOF13 = 205,
+		// Token: 0x040055B4 RID: 21940
+		SOF14,
+		// Token: 0x040055B5 RID: 21941
+		SOF15,
+		// Token: 0x040055B6 RID: 21942
+		DHT = 196,
+		// Token: 0x040055B7 RID: 21943
+		DAC = 204,
+		// Token: 0x040055B8 RID: 21944
+		RST0 = 208,
+		// Token: 0x040055B9 RID: 21945
+		RST1,
+		// Token: 0x040055BA RID: 21946
+		RST2,
+		// Token: 0x040055BB RID: 21947
+		RST3,
+		// Token: 0x040055BC RID: 21948
+		RST4,
+		// Token: 0x040055BD RID: 21949
+		RST5,
+		// Token: 0x040055BE RID: 21950
+		RST6,
+		// Token: 0x040055BF RID: 21951
+		RST7,
+		// Token: 0x040055C0 RID: 21952
+		SOI,
+		// Token: 0x040055C1 RID: 21953
+		EOI,
+		// Token: 0x040055C2 RID: 21954
+		SOS,
+		// Token: 0x040055C3 RID: 21955
+		DQT,
+		// Token: 0x040055C4 RID: 21956
+		DNL,
+		// Token: 0x040055C5 RID: 21957
+		DRI,
+		// Token: 0x040055C6 RID: 21958
+		DHP,
+		// Token: 0x040055C7 RID: 21959
+		EXP,
+		// Token: 0x040055C8 RID: 21960
+		APP0,
+		// Token: 0x040055C9 RID: 21961
+		APP1,
+		// Token: 0x040055CA RID: 21962
+		APP2,
+		// Token: 0x040055CB RID: 21963
+		APP3,
+		// Token: 0x040055CC RID: 21964
+		APP4,
+		// Token: 0x040055CD RID: 21965
+		APP5,
+		// Token: 0x040055CE RID: 21966
+		APP6,
+		// Token: 0x040055CF RID: 21967
+		APP7,
+		// Token: 0x040055D0 RID: 21968
+		APP8,
+		// Token: 0x040055D1 RID: 21969
+		APP9,
+		// Token: 0x040055D2 RID: 21970
+		APP10,
+		// Token: 0x040055D3 RID: 21971
+		APP11,
+		// Token: 0x040055D4 RID: 21972
+		APP12,
+		// Token: 0x040055D5 RID: 21973
+		APP13,
+		// Token: 0x040055D6 RID: 21974
+		APP14,
+		// Token: 0x040055D7 RID: 21975
+		APP15,
+		// Token: 0x040055D8 RID: 21976
+		JPG0,
+		// Token: 0x040055D9 RID: 21977
+		JPG13 = 253,
+		// Token: 0x040055DA RID: 21978
+		COM,
+		// Token: 0x040055DB RID: 21979
+		TEM = 1,
+		// Token: 0x040055DC RID: 21980
+		ERROR = 256
+	}
+}

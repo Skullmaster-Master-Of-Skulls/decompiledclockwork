@@ -1,0 +1,31 @@
+﻿using System;
+
+namespace Spire.Pdf.Native
+{
+	// Token: 0x02000149 RID: 329
+	internal enum BS_BRUSH_STYLE
+	{
+		// Token: 0x040009C0 RID: 2496
+		BS_SOLID,
+		// Token: 0x040009C1 RID: 2497
+		BS_NULL,
+		// Token: 0x040009C2 RID: 2498
+		BS_HOLLOW = 1,
+		// Token: 0x040009C3 RID: 2499
+		BS_HATCHED,
+		// Token: 0x040009C4 RID: 2500
+		BS_PATTERN,
+		// Token: 0x040009C5 RID: 2501
+		BS_INDEXED,
+		// Token: 0x040009C6 RID: 2502
+		BS_DIBPATTERN,
+		// Token: 0x040009C7 RID: 2503
+		BS_DIBPATTERNPT,
+		// Token: 0x040009C8 RID: 2504
+		BS_PATTERN8X8,
+		// Token: 0x040009C9 RID: 2505
+		BS_DIBPATTERN8X8,
+		// Token: 0x040009CA RID: 2506
+		BS_MONOPATTERN
+	}
+}

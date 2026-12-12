@@ -1,0 +1,277 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90440436-06EE-4ED4-9324-760046A2B132}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ImportExportClassLibrary</RootNamespace>
+    <AssemblyName>ImportExportClassLibrary</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Common.UI.WinForms.Settings" />
+    <Reference Include="Common.UI.WinForms.TestBooking" />
+    <Reference Include="DevComponents.DotNetBar2" />
+    <Reference Include="Interop.Excel" />
+    <Reference Include="Interop.Word" />
+    <Reference Include="Itenso.Rtf.Converter.Html" />
+    <Reference Include="Itenso.Rtf.Interpreter" />
+    <Reference Include="Itenso.Rtf.Parser" />
+    <Reference Include="MailMerging" />
+    <Reference Include="Microsoft.Data.Odbc" />
+    <Reference Include="PrintingClassLibrary" />
+    <Reference Include="SettingsPermissions" />
+    <Reference Include="TPEmailer" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BinaryFile.cs" />
+    <Compile Include="Code.cs" />
+    <Compile Include="Compression.cs" />
+    <Compile Include="Controls\FilePreview.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Controls\FilePreview.Designer.cs">
+      <DependentUpon>FilePreview.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Core.cs" />
+    <Compile Include="CsvParser.cs" />
+    <Compile Include="DataTableView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataTableView.Designer.cs">
+      <DependentUpon>DataTableView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataTableViewProperties.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataTableViewProperties.Designer.cs">
+      <DependentUpon>DataTableViewProperties.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Email.cs" />
+    <Compile Include="EmailMethod.cs" />
+    <Compile Include="EmailSentEventHandler.cs" />
+    <Compile Include="FilterColumns.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FilterColumns.Designer.cs">
+      <DependentUpon>FilterColumns.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FtpClient.cs" />
+    <Compile Include="GetCodesHandler.cs" />
+    <Compile Include="HowProblemWasFixed.cs" />
+    <Compile Include="ImportData.cs" />
+    <Compile Include="ImportItem.cs" />
+    <Compile Include="ImportItemStatus.cs" />
+    <Compile Include="ImportManager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ImportManager.Designer.cs">
+      <DependentUpon>ImportManager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ImportODBC.cs" />
+    <Compile Include="ImportODBCLuCourses.cs" />
+    <Compile Include="ImportProblem.cs" />
+    <Compile Include="Mailing.cs" />
+    <Compile Include="MailMerge.cs" />
+    <Compile Include="MSOffice\ExcelUtility.cs" />
+    <Compile Include="MSOffice\MailMergeWord.cs" />
+    <Compile Include="PdfTemplatesClass.cs" />
+    <Compile Include="PersonTemplate.cs" />
+    <Compile Include="Plugin.cs" />
+    <Compile Include="PluginType.cs" />
+    <Compile Include="ProblemSolution.cs" />
+    <Compile Include="ProblemType.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <DependentUpon>Resources.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="RegistryFunctions.cs" />
+    <Compile Include="RtfToHtml.cs" />
+    <Compile Include="SolutionChooser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SolutionChooser.Designer.cs">
+      <DependentUpon>SolutionChooser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TemplateCode.cs" />
+    <Compile Include="TemplateCodeCollection.cs" />
+    <Compile Include="TemplateCodeGroup.cs" />
+    <Compile Include="TemplateCodeGroupCollection.cs" />
+    <Compile Include="TemplateInDatabase.cs" />
+    <Compile Include="TemplateInDatabaseCollection.cs" />
+    <Compile Include="TemplateInDatabaseEmailSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TemplateInDatabaseEmailSettings.Designer.cs">
+      <DependentUpon>TemplateInDatabaseEmailSettings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TemplateInDatabaseListDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TemplateInDatabaseListDialog.Designer.cs">
+      <DependentUpon>TemplateInDatabaseListDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TemplateLoop.cs" />
+    <Compile Include="TemplatesClass.cs" />
+    <Compile Include="TemplatesClassPrinterSettings.cs" />
+    <Compile Include="Templates\NameObjectPair.cs" />
+    <Compile Include="Templates\NameObjectPairCollection.cs" />
+    <Compile Include="Templates\Template.cs" />
+    <Compile Include="Zip.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Controls\FilePreview.resx">
+      <DependentUpon>FilePreview.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataTableView.resx">
+      <DependentUpon>DataTableView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataTableViewProperties.resx">
+      <DependentUpon>DataTableViewProperties.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FilterColumns.resx">
+      <DependentUpon>FilterColumns.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ImportManager.resx">
+      <DependentUpon>ImportManager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="license\elic.xml" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SolutionChooser.resx">
+      <DependentUpon>SolutionChooser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TemplateInDatabaseEmailSettings.resx">
+      <DependentUpon>TemplateInDatabaseEmailSettings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TemplateInDatabaseListDialog.resx">
+      <DependentUpon>TemplateInDatabaseListDialog.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AutoComboBox\AutoComboBox.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0A8}</Project>
+      <Name>AutoComboBox</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ClockWorkAPI\ClockWorkAPI.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0AC}</Project>
+      <Name>ClockWorkAPI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ClockWorkServer.Contracts\ClockWorkServer.Contracts.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0B6}</Project>
+      <Name>ClockWorkServer.Contracts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Core\Common.Core.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0CB}</Project>
+      <Name>Common.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.ICore\Common.ICore.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0F1}</Project>
+      <Name>Common.ICore</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Public\Common.Public.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0FA}</Project>
+      <Name>Common.Public</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Public\Common.Public.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0FA}</Project>
+      <Name>Common.Public</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.TextFormat\Common.TextFormat.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B103}</Project>
+      <Name>Common.TextFormat</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EmailClassLibrary\EmailClassLibrary.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B123}</Project>
+      <Name>EmailClassLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EncryptionClassLibrary\EncryptionClassLibrary.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B124}</Project>
+      <Name>EncryptionClassLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EncryptionClassLibrary\EncryptionClassLibrary.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B124}</Project>
+      <Name>EncryptionClassLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ICSharpCode.SharpZipLib\ICSharpCode.SharpZipLib.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B131}</Project>
+      <Name>ICSharpCode.SharpZipLib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\itextsharp\itextsharp.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B134}</Project>
+      <Name>itextsharp</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Spire.Doc\Spire.Doc.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B161}</Project>
+      <Name>Spire.Doc</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Spire.License\Spire.License.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B162}</Project>
+      <Name>Spire.License</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Spire.XLS\Spire.XLS.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B164}</Project>
+      <Name>Spire.XLS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.2\System.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A4}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data.2\System.Data.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B199}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing.2\System.Drawing.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B19E}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms.2\System.Windows.Forms.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A2}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnivOleDb\UnivOleDb.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B178}</Project>
+      <Name>UnivOleDb</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

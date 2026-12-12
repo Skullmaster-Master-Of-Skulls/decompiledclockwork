@@ -1,0 +1,12 @@
+﻿using System;
+
+namespace Microsoft.Data.Edm
+{
+	/// <summary>
+	/// Represents an EDM type defined in an EDM schema.
+	/// </summary>
+	// Token: 0x0200002F RID: 47
+	public interface IEdmSchemaType : IEdmSchemaElement, IEdmNamedElement, IEdmVocabularyAnnotatable, IEdmType, IEdmElement
+	{
+	}
+}

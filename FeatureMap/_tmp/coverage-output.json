@@ -1,0 +1,4248 @@
+{
+  "summary": {
+    "enums": {
+      "total": 481,
+      "hit": 274,
+      "miss": 207
+    },
+    "wcf_ops": {
+      "total": 1292,
+      "hit": 698,
+      "miss": 594
+    },
+    "entity_domains": {
+      "total": 93,
+      "hit": 93,
+      "miss": 0
+    },
+    "dto_domains": {
+      "total": 83,
+      "hit": 83,
+      "miss": 0
+    },
+    "pages": {
+      "total": 313,
+      "hit": 137,
+      "miss": 176
+    },
+    "controller_actions": {
+      "total": 50,
+      "hit": 23,
+      "miss": 27
+    }
+  },
+  "misses": {
+    "enums": [
+      "AccommodationControlType",
+      "ActionCode",
+      "ActionGroupCode",
+      "AppDeleteButton",
+      "AppDeleteButtonLayout",
+      "AppDeleteFunctionality",
+      "AppointmentCommand",
+      "AuthRequestFormat",
+      "AzureSharedAccessBlobPermissions",
+      "BatchEmailSendMode",
+      "CWDbType",
+      "CheckBoxAutoResizeMode",
+      "CipherFormat",
+      "ClockWorkAppointmentMemoFileAttachmentMode",
+      "ClockWorkFeature",
+      "ClockWorkLoginTypes",
+      "ColumnTypeDefEnum",
+      "CommonShortcut",
+      "CurrencyCodeKind",
+      "CurrencyRoundingKind",
+      "DataState",
+      "DataSyncActionType",
+      "DataSyncCourseAction",
+      "DataSyncCourseCompletionStatus",
+      "DataTables",
+      "DatabaseProvider",
+      "DateDefaultValue",
+      "DateType",
+      "DefaultLifetime",
+      "DialogIcon",
+      "Direction",
+      "DisplayFormat",
+      "DisplayMode",
+      "DisplayType",
+      "DotNetVersion",
+      "DotNetVersions",
+      "DrawingOptions",
+      "DropListBehaviour",
+      "DynamicControlParameterDataType",
+      "DynamicControlSetting",
+      "DynamicDataFormatType",
+      "DynamicDataStatus",
+      "EDayOfWeek",
+      "ESpecialColumnType",
+      "EWebSettingType",
+      "EmailHistoryMode",
+      "EmailMethod",
+      "EmfToWmfBitsFlags",
+      "EncryptionType",
+      "ExportType",
+      "ExtenderType",
+      "FileActionAfterExport",
+      "GenerateOption",
+      "HowProblemWasFixed",
+      "HowTo",
+      "ImportItemStatus",
+      "InfoStoreType",
+      "InternalRow",
+      "InternetInformationServicesVersion",
+      "InternetInformationServicesVersionDTO",
+      "InvigilatorConfirmation",
+      "JoinType",
+      "LabelAlign",
+      "LogGroup",
+      "LogPriority",
+      "LogTitle",
+      "LogType",
+      "LogoutRequestFormat",
+      "LookupStudentMethod",
+      "MailPriorityType",
+      "MaskCodeType",
+      "MatchType",
+      "MeasurementUnit",
+      "MonthOfYear",
+      "MoveDirection",
+      "MoveFileFlags",
+      "MsmqServiceStatus",
+      "MultiItemDefaultSelection",
+      "MyBorderStyle",
+      "NodeTreeInsertOperation",
+      "ObjectStatus",
+      "OptionPages",
+      "PanelBorderStyle",
+      "PayMethod",
+      "PhotoBoxSizeMode",
+      "PluginType",
+      "Precedence",
+      "ProblemSolution",
+      "ProblemType",
+      "ProductLicenseStatus",
+      "ProtectionScope",
+      "RadSchedulerAdvancedFormAdvancedFormMode",
+      "RadioGroupPrimaryType",
+      "ReflectedMessages",
+      "ReportNodeType",
+      "ReportType",
+      "RtfColor",
+      "SND",
+      "SamlResponseStatusCode",
+      "SearchDirection",
+      "ShowMode",
+      "SoapHeaderDirection",
+      "SortType",
+      "SpecialPerAppointmentControlType",
+      "SpeechVoiceSpeakFlags",
+      "StaffDropListDefaultValue",
+      "StudentSummarySectionType",
+      "TableFilterComparerType",
+      "TaskType",
+      "TemplateDialogType",
+      "TermChooserAvailableSessionMode",
+      "TestBookingWizardStep",
+      "TextBoxEnterModifyBehaviour",
+      "TextParameterType",
+      "UnderlineColor",
+      "UnderlineStyle",
+      "UseDefaults",
+      "ValidatorType",
+      "XmlCommentFormat",
+      "ctformatStates",
+      "dbName",
+      "eADFSVersion",
+      "eAccommodationGroupDTO",
+      "eAccommodationTypeDTO",
+      "eAccommodationsExpiryDateStatus",
+      "eAddressSize",
+      "eAdfsAuthenticationResultStatus",
+      "eAppNotificationMessageCode",
+      "eAuthenticationContextItemParameter",
+      "eAuthenticationMode",
+      "eBookTutoringAppointmentWizardPage",
+      "eCaptchaQuestion",
+      "eCharacterCasing",
+      "eClockWorkWebAccessibleView",
+      "eClockWorkWebMenu",
+      "eClockWorkWebMenuActions",
+      "eClockWorkWebPageModule",
+      "eConfirmDenyStatus",
+      "eConfirmDenyStatusDTO",
+      "eCoreGroupDTO",
+      "eCreateAppointmentFailedReason",
+      "eCustomCompileMessageType",
+      "eCustomControlCharacterCasing",
+      "eCustomControlSize",
+      "eCustomControlValidationType",
+      "eDisplayFormatType",
+      "eDynamicDataChangeActionDTO",
+      "eDynamicDataControlCodeWrapper",
+      "eDynamicDataItemValueType",
+      "eDynamicDataSpecialType",
+      "eDynamicFieldAvailableConversion",
+      "eDynamicFieldConversionFieldInfo",
+      "eDynamicFileTypeCode",
+      "eEnforceTypeDTO",
+      "eExportFileType",
+      "eFileFormatDTO",
+      "eFileIconType",
+      "eFileUploadStatus",
+      "eFormAControlExistsOnStatus",
+      "eGender",
+      "eGetNotetakerInfoAndCoursesSource",
+      "eHashingType",
+      "eInvalidRequestReason",
+      "eLabelOrientation",
+      "eLdapAuthenticationMethod",
+      "eLegacyDynamicDataRowState",
+      "eLegacyDynamicDataType",
+      "eMinMaxAllowedDatesToBookStatus",
+      "eMinMaxDateRangeInvalidReason",
+      "eMinMaxDateRangeRuleType",
+      "eMultipleFieldDisplayMethod",
+      "eMyStudentFilterMethod",
+      "eNotAllowedCode",
+      "ePageOrientationDTO",
+      "ePasswordMinimumLengthCheckType",
+      "ePermissionForCourseDTO",
+      "eReasonNotAllowedToChooseCourse",
+      "eRegWow64Options",
+      "eRegistrationStatusDTO",
+      "eRegistryRights",
+      "eRequiredSessionFormNotAvailableReason",
+      "eRunStatusStepDTO",
+      "eSelfRegJobAction",
+      "eSemester",
+      "eServiceProviderDataItemType",
+      "eSessionTokenStatusDTO",
+      "eSqlError",
+      "eStartupCursorLocation",
+      "eStudentCourseAccommodationModificationTypeDTO",
+      "eStudentCourseAccommodationRequestStatusDTO",
+      "eTPMailResultStatusDTO",
+      "eTPMessageDeliveryMethodDTO",
+      "eTPMessagePriorityDTO",
+      "eTaskPartDTO",
+      "eTaskPriorityDTO",
+      "eTechnoProProductNames",
+      "eUpdateFileTypes",
+      "eUpdateFolderAccess",
+      "eUpdateStatusDTO",
+      "eUpdaterServiceCommand",
+      "eUserGroupObjectType",
+      "eUserPermissionIsAllowedResult",
+      "eValueFormatTypeDTO",
+      "eWebUserGroupMembershipView",
+      "eWhoResponsibleDTO",
+      "eWinFormsHighContrastMode",
+      "uMyREType"
+    ],
+    "wcf_ops": [
+      {
+        "interface": "IAdminGroup",
+        "method": "AdminCreateGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAdminGroup.cs"
+      },
+      {
+        "interface": "IAdminGroup",
+        "method": "AdminUpdateGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAdminGroup.cs"
+      },
+      {
+        "interface": "IAdminGroup",
+        "method": "AdminDeleteGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAdminGroup.cs"
+      },
+      {
+        "interface": "IAdminGroup",
+        "method": "UpdateGroupOrders",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAdminGroup.cs"
+      },
+      {
+        "interface": "IAdminGroup",
+        "method": "LoadGroupMemberCount",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAdminGroup.cs"
+      },
+      {
+        "interface": "IAdminPeople",
+        "method": "LoadPersonWithGroups",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAdminPeople.cs"
+      },
+      {
+        "interface": "IAdminPeople",
+        "method": "LoadGroupsById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAdminPeople.cs"
+      },
+      {
+        "interface": "IAlternateContact",
+        "method": "LoadAlternateContactById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAlternateContact.cs"
+      },
+      {
+        "interface": "IAlternateContact",
+        "method": "DeleteAlternateContact",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAlternateContact.cs"
+      },
+      {
+        "interface": "IAlternateContact",
+        "method": "LoadAlternateContactByUsername",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAlternateContact.cs"
+      },
+      {
+        "interface": "IAlternateContact",
+        "method": "LoadAlternateContactByEmployeeId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAlternateContact.cs"
+      },
+      {
+        "interface": "IAppointment",
+        "method": "LoadAppointmentById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointment.cs"
+      },
+      {
+        "interface": "IAppointment",
+        "method": "LoadAppointmentExtendedInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointment.cs"
+      },
+      {
+        "interface": "IAppointment",
+        "method": "LoadAppointmentsAndAvailabilityAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointment.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "UpdateAttendeeNoShow",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "LoadAttendeesByAppointmentId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "LoadAttendeeById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "LoadAttendeeByAttendeeId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "DeleteAttendee",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "DeleteAttendeeByAttendeeId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "InsertOrUpdateAppointmentAttendee",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "InsertOrUpdateAppointmentAttendees",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "RemoveAttendeesNotInList",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "UpdateNoShowValue",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "UpdateNoShowValueByAttendeeId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "UpdateMiscCodeValue",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "UpdateMiscCodeValueByAttendeeId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "IsAttendeeDoubleBooked",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "GetDoubleBookedAttendees",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "TryToRemoveAttendees",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentAttendee",
+        "method": "LoadAttendeesByAppointmentIds",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentAttendee.cs"
+      },
+      {
+        "interface": "IAppointmentCancelInfo",
+        "method": "LoadCancelInfoByAppointmentId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentCancelInfo.cs"
+      },
+      {
+        "interface": "IAppointmentCancelInfo",
+        "method": "DeleteCancelInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentCancelInfo.cs"
+      },
+      {
+        "interface": "IAppointmentCancelInfo",
+        "method": "InsertOrUpdateAppointmentCancelInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentCancelInfo.cs"
+      },
+      {
+        "interface": "IAppointmentCancelReason",
+        "method": "LoadCancelReasons",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentCancelReason.cs"
+      },
+      {
+        "interface": "IAppointmentCancelReason",
+        "method": "LoadAllCancelReasons",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentCancelReason.cs"
+      },
+      {
+        "interface": "IAppointmentCancelReason",
+        "method": "LoadCancelReasonById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentCancelReason.cs"
+      },
+      {
+        "interface": "IAppointmentCancelReason",
+        "method": "DeleteCancelReason",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentCancelReason.cs"
+      },
+      {
+        "interface": "IAppointmentCancelReason",
+        "method": "UpdateCancelReason",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentCancelReason.cs"
+      },
+      {
+        "interface": "IAppointmentCancelReason",
+        "method": "CreateCancelReason",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentCancelReason.cs"
+      },
+      {
+        "interface": "IAppointmentHoliday",
+        "method": "CreateHoliday",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentHoliday.cs"
+      },
+      {
+        "interface": "IAppointmentHoliday",
+        "method": "DeleteHoliday",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentHoliday.cs"
+      },
+      {
+        "interface": "IAppointmentHoliday",
+        "method": "UpdateHoliday",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentHoliday.cs"
+      },
+      {
+        "interface": "IAppointmentIcon",
+        "method": "LoadAppointmentIconsByAppointment",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentIcon.cs"
+      },
+      {
+        "interface": "IAppointmentIcon",
+        "method": "LoadAppointmentIcon",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentIcon.cs"
+      },
+      {
+        "interface": "IAppointmentIcon",
+        "method": "LoadAppointmentIconByIconNum",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentIcon.cs"
+      },
+      {
+        "interface": "IAppointmentIcon",
+        "method": "LoadAppointmentIconByIconInfoId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentIcon.cs"
+      },
+      {
+        "interface": "IAppointmentIcon",
+        "method": "DeleteAppointmentIconsNotInList",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentIcon.cs"
+      },
+      {
+        "interface": "IAppointmentIcon",
+        "method": "InsertOrUpdateAppointmentIcon",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentIcon.cs"
+      },
+      {
+        "interface": "IAppointmentIcon",
+        "method": "DeleteAppointmentIcon",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentIcon.cs"
+      },
+      {
+        "interface": "IAppointmentIcon",
+        "method": "LoadAllIconInfos",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentIcon.cs"
+      },
+      {
+        "interface": "IAppointmentNotes",
+        "method": "LoadAllAppointmentIdsWithNotes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentNotes.cs"
+      },
+      {
+        "interface": "IAppointmentNotes",
+        "method": "GetAppointmentNotesSummaryHtml",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentNotes.cs"
+      },
+      {
+        "interface": "IAppointmentNotes",
+        "method": "SaveAppointmentNotesToFirstRtfInFirstFormAttachedToAppointmentType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentNotes.cs"
+      },
+      {
+        "interface": "IAppointmentNotes",
+        "method": "LoadAppointmentNotesRtfFromFirstRtfInFirstFormAttachedToAppointmentType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentNotes.cs"
+      },
+      {
+        "interface": "IAppointmentNotes",
+        "method": "LoadNotesAppointmentsForStudentNoAttendees",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentNotes.cs"
+      },
+      {
+        "interface": "IAppointmentNotes",
+        "method": "LoadNotesAppointmentByAppointmentId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentNotes.cs"
+      },
+      {
+        "interface": "IAppointmentNotes",
+        "method": "LoadNotesAppointmentExtendedInfos",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentNotes.cs"
+      },
+      {
+        "interface": "IAppointmentShowTimeAsType",
+        "method": "LoadAllShowTimeAsTypes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentShowTimeAsType.cs"
+      },
+      {
+        "interface": "IAppointmentShowTimeAsType",
+        "method": "LoadShowTimeAsTypeByAppCode",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentShowTimeAsType.cs"
+      },
+      {
+        "interface": "IAppointmentShowTimeAsType",
+        "method": "LoadShowTimeAsTypeById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentShowTimeAsType.cs"
+      },
+      {
+        "interface": "IAppointmentShowTimeAsType",
+        "method": "DeleteShowTimeAsTypeByAppCode",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentShowTimeAsType.cs"
+      },
+      {
+        "interface": "IAppointmentShowTimeAsType",
+        "method": "DeleteShowTimeAsTypeById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentShowTimeAsType.cs"
+      },
+      {
+        "interface": "IAppointmentShowTimeAsType",
+        "method": "UpdateShowTimeAsType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentShowTimeAsType.cs"
+      },
+      {
+        "interface": "IAppointmentShowTimeAsType",
+        "method": "CreateShowTimeAsType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentShowTimeAsType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "GetAppointmentTypeAssociatedPerAppScreenNums",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "LoadAppTypeById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "UpdateAppType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "CreateAppType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "DeleteAppType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "LoadAppTypeGroupById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "LoadAllAppTypeGroups",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "LoadAppTypeGroupWithAppTypesById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "DeleteAppTypeGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "CreateAppTypeGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "UpdateAppTypeGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "LoadAllowedAppTypes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "LoadAllowedTestExamRelatedAppTypes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "LoadAllowedWorkshopRelatedAppTypes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "LoadAppTypeWithExtendedInfoIdById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "UpdateAppTypeWithExtendedInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAppointmentType",
+        "method": "CreateAppTypeWithExtendedInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAppointmentType.cs"
+      },
+      {
+        "interface": "IAttachmentDropBox",
+        "method": "CountAttachments",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAttachmentDropBox.cs"
+      },
+      {
+        "interface": "IAttachmentDropBox",
+        "method": "GetAttachment",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAttachmentDropBox.cs"
+      },
+      {
+        "interface": "IAttachmentDropBox",
+        "method": "GetAttachmentsInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAttachmentDropBox.cs"
+      },
+      {
+        "interface": "IAutoTestBooking",
+        "method": "ClearAutoTestBookingCache",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAutoTestBooking.cs"
+      },
+      {
+        "interface": "IAutoTestBooking",
+        "method": "LoadSpecialAccommodations",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAutoTestBooking.cs"
+      },
+      {
+        "interface": "IAutoTestBooking",
+        "method": "LoadTestRules",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAutoTestBooking.cs"
+      },
+      {
+        "interface": "IAutoTestBooking",
+        "method": "ApplySpecialAccommodations",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAutoTestBooking.cs"
+      },
+      {
+        "interface": "IAvailabilitySchedule",
+        "method": "LoadAvailabilityItemsByContextAndDates",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IAvailabilitySchedule.cs"
+      },
+      {
+        "interface": "IBookSearch",
+        "method": "SearchForVolumesAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IBookSearch.cs"
+      },
+      {
+        "interface": "IBookSearch",
+        "method": "GetVolumeByISBNAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IBookSearch.cs"
+      },
+      {
+        "interface": "IBookSearch",
+        "method": "GetVolumeByIdAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IBookSearch.cs"
+      },
+      {
+        "interface": "ICASAuthentication",
+        "method": "AuthenticateCASWithOverrideOptions",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICASAuthentication.cs"
+      },
+      {
+        "interface": "ICampus",
+        "method": "GetCampusList",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICampus.cs"
+      },
+      {
+        "interface": "ICampus",
+        "method": "CreateCampus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICampus.cs"
+      },
+      {
+        "interface": "ICampus",
+        "method": "UpdateCampus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICampus.cs"
+      },
+      {
+        "interface": "ICampus",
+        "method": "DeleteCampus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICampus.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "LoadClassTestBaseById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "UpdateClassTestDefinitionBase",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "CreateClassTestDefinitionBase",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "SaveClassTestDefinition",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "UpdateTestDelivered",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "LoadClassTestById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "LoadClassTestForEditById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "UpdateClassTestDefinition",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "LoadClassTestForExamRequestById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "LoadClassTestsForExamRequestByDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "LoadClassTestsForDisplay",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClassTestDefinition",
+        "method": "RemoveInstructorHasSubmittedInformationAboutThisTestMarker",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClassTestDefinition.cs"
+      },
+      {
+        "interface": "IClientStartup",
+        "method": "IsUpdateRequired",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClientStartup.cs"
+      },
+      {
+        "interface": "IClientStartup",
+        "method": "GetClockWorkServerCertificate",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClientStartup.cs"
+      },
+      {
+        "interface": "IClientUpdate",
+        "method": "GetClientUpdate",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClientUpdate.cs"
+      },
+      {
+        "interface": "IClockWorkAuthentication",
+        "method": "FindStudentByUserName",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClockWorkAuthentication.cs"
+      },
+      {
+        "interface": "IClockWorkSasTokenProvider",
+        "method": "GetContainerSasUri",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClockWorkSasTokenProvider.cs"
+      },
+      {
+        "interface": "IClockWorkSasTokenProvider",
+        "method": "GetUpdatingSystemClientPrivateContainerSasUri",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClockWorkSasTokenProvider.cs"
+      },
+      {
+        "interface": "IClockWorkServerConnection",
+        "method": "CheckConnection",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClockWorkServerConnection.cs"
+      },
+      {
+        "interface": "IClockWorkServerDiscovery",
+        "method": "GetClockWorkServerInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClockWorkServerDiscovery.cs"
+      },
+      {
+        "interface": "IClockWorkServerDiscovery",
+        "method": "GetClockWorkServerInfoAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IClockWorkServerDiscovery.cs"
+      },
+      {
+        "interface": "ICourseRegistration",
+        "method": "SetProfLastViewedLetterByStudentAndCourse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICourseRegistration.cs"
+      },
+      {
+        "interface": "ICourseRegistration",
+        "method": "SetStudentLastViewedLetterByStudentAndCourse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICourseRegistration.cs"
+      },
+      {
+        "interface": "ICourseRegistration",
+        "method": "SetDateLetterIssuedByCourses",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICourseRegistration.cs"
+      },
+      {
+        "interface": "ICourseRegistration",
+        "method": "SetDateLetterReturnedByCourses",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICourseRegistration.cs"
+      },
+      {
+        "interface": "ICourseRegistration",
+        "method": "SetProfLastViewedLetterByCourses",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICourseRegistration.cs"
+      },
+      {
+        "interface": "ICourseRegistration",
+        "method": "SetStudentLastViewedLetterByCourses",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICourseRegistration.cs"
+      },
+      {
+        "interface": "ICustomData",
+        "method": "LoadCustomDataAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomData.cs"
+      },
+      {
+        "interface": "ICustomForm",
+        "method": "LoadFormByIdAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomForm.cs"
+      },
+      {
+        "interface": "ICustomForm",
+        "method": "LoadAllCustomFormsAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomForm.cs"
+      },
+      {
+        "interface": "ICustomFormListItem",
+        "method": "LoadListItemsByGroupIdAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomFormListItem.cs"
+      },
+      {
+        "interface": "ICustomFormListItem",
+        "method": "LoadListItemsByGroupId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomFormListItem.cs"
+      },
+      {
+        "interface": "ICustomFormListItem",
+        "method": "LoadListItemByListItemIdAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomFormListItem.cs"
+      },
+      {
+        "interface": "ICustomFormListItem",
+        "method": "LoadListItemByListItemId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomFormListItem.cs"
+      },
+      {
+        "interface": "ICustomFormListItem",
+        "method": "CreateCustomListGroupAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomFormListItem.cs"
+      },
+      {
+        "interface": "ICustomFormListItem",
+        "method": "CreateCustomListItemAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomFormListItem.cs"
+      },
+      {
+        "interface": "ICustomFormListItem",
+        "method": "UpdateCustomListItemAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomFormListItem.cs"
+      },
+      {
+        "interface": "ICustomFormListItem",
+        "method": "UpdateCustomListItemGroupAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomFormListItem.cs"
+      },
+      {
+        "interface": "ICustomFormListItem",
+        "method": "EnableOrDisableCustomListItemAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomFormListItem.cs"
+      },
+      {
+        "interface": "ICustomFormListItem",
+        "method": "EnableOrDisableCustomListItemGroupAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ICustomFormListItem.cs"
+      },
+      {
+        "interface": "IDataSync",
+        "method": "GetNotetakerPreviewExternalCoursesByUserName",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDataSync.cs"
+      },
+      {
+        "interface": "IDataSync",
+        "method": "GetNotetakerPreviewDataByStudentNumber",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDataSync.cs"
+      },
+      {
+        "interface": "IDataSync",
+        "method": "GetStudentPreviewDataByStudentNumberOrUsername",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDataSync.cs"
+      },
+      {
+        "interface": "IDataSync",
+        "method": "LoadCustomTableNames",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDataSync.cs"
+      },
+      {
+        "interface": "IDataSync",
+        "method": "LoadCustomExternalColumnNames",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDataSync.cs"
+      },
+      {
+        "interface": "IDataSyncCourse",
+        "method": "ParseExternalCourseRowParts",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDataSyncCourse.cs"
+      },
+      {
+        "interface": "IDataSyncCourse",
+        "method": "DataSyncLookupCoursesByTable",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDataSyncCourse.cs"
+      },
+      {
+        "interface": "IDynamicData",
+        "method": "LoadEmail",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicData.cs"
+      },
+      {
+        "interface": "IDynamicData",
+        "method": "StoreFileInDocuments",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicData.cs"
+      },
+      {
+        "interface": "IDynamicData",
+        "method": "LoadFileFromDocuments",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicData.cs"
+      },
+      {
+        "interface": "IDynamicData",
+        "method": "UploadDocumentToDatabase",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicData.cs"
+      },
+      {
+        "interface": "IDynamicData",
+        "method": "DoesAtLeastOneSavedDataItemExist",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicData.cs"
+      },
+      {
+        "interface": "IDynamicData",
+        "method": "DoesAtLeastOneSavedDataItemExistByControlIds",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicData.cs"
+      },
+      {
+        "interface": "IDynamicData",
+        "method": "AddRowToDynamicTableControl",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicData.cs"
+      },
+      {
+        "interface": "IDynamicData",
+        "method": "UpdateIconForPerAppointmentDataChange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicData.cs"
+      },
+      {
+        "interface": "IDynamicData",
+        "method": "LoadFileFromImageInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicData.cs"
+      },
+      {
+        "interface": "IDynamicData",
+        "method": "LoadAssignedAdvisors",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicData.cs"
+      },
+      {
+        "interface": "IDynamicDataForReports",
+        "method": "LoadStudentReportInfoAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicDataForReports.cs"
+      },
+      {
+        "interface": "IDynamicField",
+        "method": "LoadFieldsByControlIds",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicField.cs"
+      },
+      {
+        "interface": "IDynamicField",
+        "method": "LoadFieldsByFormId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicField.cs"
+      },
+      {
+        "interface": "IDynamicField",
+        "method": "LoadFormsWithControls2",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicField.cs"
+      },
+      {
+        "interface": "IDynamicField",
+        "method": "GetEmailField",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicField.cs"
+      },
+      {
+        "interface": "IDynamicField",
+        "method": "IsListItemSavedSomewhere",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicField.cs"
+      },
+      {
+        "interface": "IDynamicField",
+        "method": "LoadAllLookupLists",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicField.cs"
+      },
+      {
+        "interface": "IDynamicField",
+        "method": "GetFieldPossibleValues",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicField.cs"
+      },
+      {
+        "interface": "IDynamicField",
+        "method": "CreateFields",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicField.cs"
+      },
+      {
+        "interface": "IDynamicField",
+        "method": "LoadControlIdsOnForms",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicField.cs"
+      },
+      {
+        "interface": "IDynamicForm",
+        "method": "LoadActiveFormsByFormType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicForm.cs"
+      },
+      {
+        "interface": "IDynamicForm",
+        "method": "LoadDynamicFormsByIds",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicForm.cs"
+      },
+      {
+        "interface": "IDynamicForm",
+        "method": "LoadFormsWithExtendedInfoByScreenNums",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicForm.cs"
+      },
+      {
+        "interface": "IDynamicForm",
+        "method": "FindScreensAControlExistsOn",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IDynamicForm.cs"
+      },
+      {
+        "interface": "IExamFile",
+        "method": "LoadExamFileById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IExamFile.cs"
+      },
+      {
+        "interface": "IExamFile",
+        "method": "CreateExamFile",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IExamFile.cs"
+      },
+      {
+        "interface": "IExamFile",
+        "method": "DeleteExamFile",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IExamFile.cs"
+      },
+      {
+        "interface": "IExamFile",
+        "method": "LoadExamFileByIdCheckProfAltContactPermissions",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IExamFile.cs"
+      },
+      {
+        "interface": "IExamRequest",
+        "method": "LoadRequestsByDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IExamRequest.cs"
+      },
+      {
+        "interface": "IExamRequest",
+        "method": "DeleteExamRequest",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IExamRequest.cs"
+      },
+      {
+        "interface": "IExamRequest",
+        "method": "LoadRequestsByCourse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IExamRequest.cs"
+      },
+      {
+        "interface": "IFileSign",
+        "method": "DecryptAndVerifyUsingFileSystem",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFileSign.cs"
+      },
+      {
+        "interface": "IFinalExamsView",
+        "method": "LoadFinalExamsLight",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFinalExamsView.cs"
+      },
+      {
+        "interface": "IFinalExamsView",
+        "method": "LoadUnbookedFinalExams",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFinalExamsView.cs"
+      },
+      {
+        "interface": "IFormApproval",
+        "method": "LoadPendingFormApprovalItemsForCurrentUser",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFormApproval.cs"
+      },
+      {
+        "interface": "IFormApproval",
+        "method": "LoadFormApprovalStatus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFormApproval.cs"
+      },
+      {
+        "interface": "IFormApproval",
+        "method": "LoadPendingFormApprovalItemForCurrentUserByFormApprovalId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFormApproval.cs"
+      },
+      {
+        "interface": "IFormApproval",
+        "method": "AreAnyFormApprovalScreensEnabledForLoggedInUser",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFormApproval.cs"
+      },
+      {
+        "interface": "IFormApproval",
+        "method": "GetActiveFormApprovalScreenNumsWithAdminStatusForCurrentUser",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFormApproval.cs"
+      },
+      {
+        "interface": "IFormApprovalSupervisor",
+        "method": "LoadFormApprovalForSupervisor",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFormApprovalSupervisor.cs"
+      },
+      {
+        "interface": "IFormApprovalSupervisor",
+        "method": "AddFormApprovalCommentForSupervisor",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFormApprovalSupervisor.cs"
+      },
+      {
+        "interface": "IFormApprovalSupervisor",
+        "method": "LoadSupervisorSignature",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFormApprovalSupervisor.cs"
+      },
+      {
+        "interface": "IFormApprovalTrainee",
+        "method": "LoadFormApprovalForTrainee",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFormApprovalTrainee.cs"
+      },
+      {
+        "interface": "IFormApprovalTrainee",
+        "method": "AddFormApprovalCommentForTrainee",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFormApprovalTrainee.cs"
+      },
+      {
+        "interface": "IFormApprovalTrainee",
+        "method": "LoadTraineeSignature",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IFormApprovalTrainee.cs"
+      },
+      {
+        "interface": "IGroup",
+        "method": "LoadGroupByTitle",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IGroup.cs"
+      },
+      {
+        "interface": "IGroup",
+        "method": "CreateGroupByTitle",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IGroup.cs"
+      },
+      {
+        "interface": "IGroup",
+        "method": "LoadGroupById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IGroup.cs"
+      },
+      {
+        "interface": "IGroup",
+        "method": "LoadAllowedGroups",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IGroup.cs"
+      },
+      {
+        "interface": "IGroup",
+        "method": "LoadAllGroupContainers",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IGroup.cs"
+      },
+      {
+        "interface": "IGroup",
+        "method": "LoadAllGroupForEdits",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IGroup.cs"
+      },
+      {
+        "interface": "IInMemoryFilesStorage",
+        "method": "DownloadFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInMemoryFilesStorage.cs"
+      },
+      {
+        "interface": "IInMemoryFilesStorage",
+        "method": "UploadFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInMemoryFilesStorage.cs"
+      },
+      {
+        "interface": "IInMemoryFilesStorage",
+        "method": "DownloadTempFile",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInMemoryFilesStorage.cs"
+      },
+      {
+        "interface": "IInMemoryFilesStorage",
+        "method": "DownloadTempFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInMemoryFilesStorage.cs"
+      },
+      {
+        "interface": "IInMemoryFilesStorage",
+        "method": "UploadTempFile",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInMemoryFilesStorage.cs"
+      },
+      {
+        "interface": "IInMemoryFilesStorage",
+        "method": "UploadTempFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInMemoryFilesStorage.cs"
+      },
+      {
+        "interface": "IInMemoryFilesStorage",
+        "method": "DeleteFile",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInMemoryFilesStorage.cs"
+      },
+      {
+        "interface": "IInMemoryFilesStorage",
+        "method": "DeleteFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInMemoryFilesStorage.cs"
+      },
+      {
+        "interface": "IInMemoryFilesStorage",
+        "method": "DeleteTempFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInMemoryFilesStorage.cs"
+      },
+      {
+        "interface": "IIntakeAccount",
+        "method": "LoadLookupStatuses",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IIntakeAccount.cs"
+      },
+      {
+        "interface": "IInventoryAdminCatalog",
+        "method": "GetFullCatalogList",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAdminCatalog.cs"
+      },
+      {
+        "interface": "IInventoryAdminCatalog",
+        "method": "CreateCatalog",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAdminCatalog.cs"
+      },
+      {
+        "interface": "IInventoryAdminCatalog",
+        "method": "UpdateCatalog",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAdminCatalog.cs"
+      },
+      {
+        "interface": "IInventoryAdminCatalog",
+        "method": "DeleteEmptyCatalog",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAdminCatalog.cs"
+      },
+      {
+        "interface": "IInventoryAttachment",
+        "method": "GetAttachmentById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAttachment.cs"
+      },
+      {
+        "interface": "IInventoryAttachment",
+        "method": "GetProductAttachments",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAttachment.cs"
+      },
+      {
+        "interface": "IInventoryAttachment",
+        "method": "AddAttachmentToProduct",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAttachment.cs"
+      },
+      {
+        "interface": "IInventoryAttachment",
+        "method": "AddAttachmentsToProduct",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAttachment.cs"
+      },
+      {
+        "interface": "IInventoryAttachment",
+        "method": "RemoveAttachmentFromProduct",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAttachment.cs"
+      },
+      {
+        "interface": "IInventoryAttachment",
+        "method": "RemoveAttachmentsFromProduct",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAttachment.cs"
+      },
+      {
+        "interface": "IInventoryAttachment",
+        "method": "RemoveAllAttachmentsFromProduct",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAttachment.cs"
+      },
+      {
+        "interface": "IInventoryAttachment",
+        "method": "GetProductPicture",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAttachment.cs"
+      },
+      {
+        "interface": "IInventoryAttachment",
+        "method": "SetProductPicture",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryAttachment.cs"
+      },
+      {
+        "interface": "IInventoryCatalog",
+        "method": "GetCatalogById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryCatalog.cs"
+      },
+      {
+        "interface": "IInventoryCatalog",
+        "method": "GetCatalogByName",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryCatalog.cs"
+      },
+      {
+        "interface": "IInventoryCatalog",
+        "method": "GetCatalogs",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryCatalog.cs"
+      },
+      {
+        "interface": "IInventoryCatalog",
+        "method": "GetTemplateCatalogByName",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryCatalog.cs"
+      },
+      {
+        "interface": "IInventoryCategory",
+        "method": "AssignCategoryDynamicForm",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryCategory.cs"
+      },
+      {
+        "interface": "IInventoryCategory",
+        "method": "DeleteEmptyCategory",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryCategory.cs"
+      },
+      {
+        "interface": "IInventoryCategory",
+        "method": "GetCategoryByName",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryCategory.cs"
+      },
+      {
+        "interface": "IInventoryCategory",
+        "method": "GetCategoriesByCatalog",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryCategory.cs"
+      },
+      {
+        "interface": "IInventoryGroup",
+        "method": "CreateProductGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryGroup.cs"
+      },
+      {
+        "interface": "IInventoryGroup",
+        "method": "UpdateProductGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryGroup.cs"
+      },
+      {
+        "interface": "IInventoryGroup",
+        "method": "DeleteEmptyProductGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryGroup.cs"
+      },
+      {
+        "interface": "IInventoryGroup",
+        "method": "GetGroupById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryGroup.cs"
+      },
+      {
+        "interface": "IInventoryGroup",
+        "method": "GetGroups",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryGroup.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "GetActiveLoanById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "GetActiveLoanByProduct",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "GetActiveLoansByPersonLoanedTo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "GetActiveLoansByPersonLoanedToInDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "UpdateLoan",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "UpdateLoanGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "ReturnLoans",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "GetReturnedLoans",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "GetReturnedLoanById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "GetReturnedLoansByProduct",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "GetReturnedLoansByProductInDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "GetReturnedLoansByPersonLoanedTo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "GetReturnedLoansByPersonLoanedToInDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoan",
+        "method": "GetLoansByLoanGroupId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoan.cs"
+      },
+      {
+        "interface": "IInventoryLoanStatus",
+        "method": "CreateLoanStatus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoanStatus.cs"
+      },
+      {
+        "interface": "IInventoryLoanStatus",
+        "method": "UpdateLoanStatus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoanStatus.cs"
+      },
+      {
+        "interface": "IInventoryLoanStatus",
+        "method": "GetLoanStatusById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoanStatus.cs"
+      },
+      {
+        "interface": "IInventoryLoanStatus",
+        "method": "GetLoanStatusList",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLoanStatus.cs"
+      },
+      {
+        "interface": "IInventoryLocation",
+        "method": "CreateLocation",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLocation.cs"
+      },
+      {
+        "interface": "IInventoryLocation",
+        "method": "GetLocationById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLocation.cs"
+      },
+      {
+        "interface": "IInventoryLocation",
+        "method": "GetAllLocations",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLocation.cs"
+      },
+      {
+        "interface": "IInventoryLocation",
+        "method": "GetLocations",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLocation.cs"
+      },
+      {
+        "interface": "IInventoryLocation",
+        "method": "LocationInUse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLocation.cs"
+      },
+      {
+        "interface": "IInventoryLocation",
+        "method": "DeleteLocation",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLocation.cs"
+      },
+      {
+        "interface": "IInventoryLocation",
+        "method": "UpdateLocation",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryLocation.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductsMatching",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductBySerialNumber",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductByBarCode",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductsByCatalog",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductsByRootCategory",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductsByCategory",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductsByGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductsByLoan",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "DeleteProducts",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "ChangeProductsCategory",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "AssignProductToGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "AssignProductsToGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductHistoryById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductHistoryByBarcode",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "GetProductsInReservationGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProduct",
+        "method": "ProductBarcodeAlreadyExists",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProduct.cs"
+      },
+      {
+        "interface": "IInventoryProductSnapshotAsyncActions",
+        "method": "SaveAsPointOfContact",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProductSnapshotAsyncActions.cs"
+      },
+      {
+        "interface": "IInventoryProductSnapshotAsyncActions",
+        "method": "SaveListAsPointOfContact",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProductSnapshotAsyncActions.cs"
+      },
+      {
+        "interface": "IInventoryProductStatus",
+        "method": "CreateProductStatus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProductStatus.cs"
+      },
+      {
+        "interface": "IInventoryProductStatus",
+        "method": "UpdateProductStatus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProductStatus.cs"
+      },
+      {
+        "interface": "IInventoryProductStatus",
+        "method": "GetProductStatusById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProductStatus.cs"
+      },
+      {
+        "interface": "IInventoryProductStatus",
+        "method": "GetProductStatusList",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryProductStatus.cs"
+      },
+      {
+        "interface": "IInventoryReservation",
+        "method": "GetReservationById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryReservation.cs"
+      },
+      {
+        "interface": "IInventoryReservation",
+        "method": "GetReservationsByProduct",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryReservation.cs"
+      },
+      {
+        "interface": "IInventoryReservation",
+        "method": "GetReservationsByProductInDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryReservation.cs"
+      },
+      {
+        "interface": "IInventoryReservation",
+        "method": "GetReservationsByWhoMadeIt",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryReservation.cs"
+      },
+      {
+        "interface": "IInventoryReservation",
+        "method": "GetReservations",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryReservation.cs"
+      },
+      {
+        "interface": "IInventoryReservation",
+        "method": "GetReservationsByWhoMadeItInDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryReservation.cs"
+      },
+      {
+        "interface": "IInventoryReservation",
+        "method": "GetNextReservationAfterDateByProduct",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryReservation.cs"
+      },
+      {
+        "interface": "IInventoryReservation",
+        "method": "CancelReservationGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryReservation.cs"
+      },
+      {
+        "interface": "IInventoryReservation",
+        "method": "UpdateReservation",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryReservation.cs"
+      },
+      {
+        "interface": "IInventoryReservation",
+        "method": "UpdateReservationGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryReservation.cs"
+      },
+      {
+        "interface": "IInventoryReservation",
+        "method": "GetReservationsByReservationGroupId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IInventoryReservation.cs"
+      },
+      {
+        "interface": "ILargeFileStreaming",
+        "method": "DownloadLargeFile",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILargeFileStreaming.cs"
+      },
+      {
+        "interface": "ILargeFileStreaming",
+        "method": "DownloadLargeFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILargeFileStreaming.cs"
+      },
+      {
+        "interface": "ILargeFileStreaming",
+        "method": "UploadLargeFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILargeFileStreaming.cs"
+      },
+      {
+        "interface": "ILargeFileStreaming",
+        "method": "DownloadLargeTempFile",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILargeFileStreaming.cs"
+      },
+      {
+        "interface": "ILargeFileStreaming",
+        "method": "DownloadLargeTempFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILargeFileStreaming.cs"
+      },
+      {
+        "interface": "ILargeFileStreaming",
+        "method": "UploadLargeTempFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILargeFileStreaming.cs"
+      },
+      {
+        "interface": "ILegacyAccommodation",
+        "method": "LogLoaIssuedDate",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILegacyAccommodation.cs"
+      },
+      {
+        "interface": "ILegacyDynamicDataSaveLoad",
+        "method": "SaveDataPS",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILegacyDynamicDataSaveLoad.cs"
+      },
+      {
+        "interface": "ILegacyEncryption",
+        "method": "EncryptOrDecryptNameDataTableBatch",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILegacyEncryption.cs"
+      },
+      {
+        "interface": "ILegacyEncryption",
+        "method": "EncodeUrlVariable",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILegacyEncryption.cs"
+      },
+      {
+        "interface": "ILegacyServiceProvider",
+        "method": "LoadRequestDetailNotesAndSpecialInstructions",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILegacyServiceProvider.cs"
+      },
+      {
+        "interface": "ILegacyServiceProvider",
+        "method": "UpdateRequestDetailNotesAndSpecialInstructions",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILegacyServiceProvider.cs"
+      },
+      {
+        "interface": "ILegacyServiceProvider",
+        "method": "UpdateServiceProviderRequest",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILegacyServiceProvider.cs"
+      },
+      {
+        "interface": "ILegacyServiceProvider",
+        "method": "UpdateServiceProviderRequestNotes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILegacyServiceProvider.cs"
+      },
+      {
+        "interface": "ILegacyServiceProvider",
+        "method": "UpdateServiceProvider",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILegacyServiceProvider.cs"
+      },
+      {
+        "interface": "ILegacyServiceProvider",
+        "method": "LoadProviderIdByStudentNumber",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILegacyServiceProvider.cs"
+      },
+      {
+        "interface": "ILicensing",
+        "method": "GetProductStatus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILicensing.cs"
+      },
+      {
+        "interface": "IListAppointment",
+        "method": "MarkListAppointmentAsTentative",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IListAppointment.cs"
+      },
+      {
+        "interface": "IListAppointment",
+        "method": "UnMarkListAppointmentAsTentative",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IListAppointment.cs"
+      },
+      {
+        "interface": "IListAppointment",
+        "method": "LoadAppointmentById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IListAppointment.cs"
+      },
+      {
+        "interface": "ILookupCourse",
+        "method": "LoadDurationTermSubjectsBySession",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupCourse.cs"
+      },
+      {
+        "interface": "ILookupCourse",
+        "method": "LoadStudentsCoursesBySession",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupCourse.cs"
+      },
+      {
+        "interface": "ILookupCourse",
+        "method": "LoadStudentsCoursesByDates",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupCourse.cs"
+      },
+      {
+        "interface": "ILookupInstructor",
+        "method": "SaveInstructorsForCourse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupInstructor.cs"
+      },
+      {
+        "interface": "ILookupInstructorManagement",
+        "method": "LoadLookupInstructorsForManagement",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupInstructorManagement.cs"
+      },
+      {
+        "interface": "ILookupInstructorManagement",
+        "method": "DeleteInstructor",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupInstructorManagement.cs"
+      },
+      {
+        "interface": "ILookupInstructorManagement",
+        "method": "MergeInstructors",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupInstructorManagement.cs"
+      },
+      {
+        "interface": "ILookupSubject",
+        "method": "LoadLookupSubjectsBySession",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupSubject.cs"
+      },
+      {
+        "interface": "ILookupSubject",
+        "method": "LoadLookupSubjectById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupSubject.cs"
+      },
+      {
+        "interface": "ILookupSubject",
+        "method": "SaveSubject",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupSubject.cs"
+      },
+      {
+        "interface": "ILookupSubject",
+        "method": "LoadLookupSubjectBySubjectCode",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupSubject.cs"
+      },
+      {
+        "interface": "ILookupSubject",
+        "method": "LoadLookupSubjectBySubjectDescription",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupSubject.cs"
+      },
+      {
+        "interface": "ILookupSubject",
+        "method": "LoadLookupSubject",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupSubject.cs"
+      },
+      {
+        "interface": "ILookupSubject",
+        "method": "LoadAllLookupSubjects",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ILookupSubject.cs"
+      },
+      {
+        "interface": "IMailMerging",
+        "method": "GetMailMergeCodeDefinitionsForDisplay",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMailMerging.cs"
+      },
+      {
+        "interface": "IMailMergingDoc",
+        "method": "MailMergeFromDocument",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMailMergingDoc.cs"
+      },
+      {
+        "interface": "IMailMergingDoc",
+        "method": "MailMergeAccommodationSingleLetter",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMailMergingDoc.cs"
+      },
+      {
+        "interface": "IMailMergingEmail",
+        "method": "MailMergeFromTemplateInWebSettings",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMailMergingEmail.cs"
+      },
+      {
+        "interface": "IMailMergingEmail",
+        "method": "MailMergeAccommodationLetterCoursesEmail",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMailMergingEmail.cs"
+      },
+      {
+        "interface": "IMailMergingEmail",
+        "method": "MailMergeAccommodationSingleLetterEmail",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMailMergingEmail.cs"
+      },
+      {
+        "interface": "IMailMergingEmail",
+        "method": "MailMergeMultipleEmailsFromTemplateId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMailMergingEmail.cs"
+      },
+      {
+        "interface": "IMailMergingEmail",
+        "method": "MailMergeMultipleEmailsFromTemplateInWebSettings",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMailMergingEmail.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "GetMediaContentMatchingAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "LoadMediaContentById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "LoadMediaContentByIdentifier",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "LoadMediaContentByPublisher",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "LoadMediaContentByCategory",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "DeleteMediaContent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "GetAllMediaContent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "GetMediaContentPerFormatInfoById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "LoadMediaContentPerFormatInfoByMediaContent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "GetMediaContentPerFormatStatusList",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "GetMediaContentCourses",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "GetMediaContentThumbnailBytesAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "GetMediaContentThumbnailBytes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "SetMediaContentThumbnail",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "GetMediaContentCoverImageBytes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContent",
+        "method": "SetMediaContentCover",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContent.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "CreateMediaContentFileInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "CreateMediaContentFileInfoAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "LoadMediaContentFileByContent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "LoadMediaContentFileByStudentId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "LoadAvailableMediaContentFileByStudentIdAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "UpdateMediaContentFileWithoutData",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "DeleteMediaContentFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "GetMediaContentFileMatching",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "LoadMediaContentFileByMediaContentPerFormatId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "LoadMediaContentFileByMediaContentPerFormatIdAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "LoadMediaContentFileByMediaContentAndFormat",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaContentFile",
+        "method": "LoadAvailableMediaContentFileByStudentAndMediaContentAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaContentFile.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "AddMediaJobNote",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "UpdateMediaJobNote",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetRunningNotesByMediaJob",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetActiveMediaJobById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetActiveMediaJobByMediaContentAndFormat",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCountActiveMediaJobByMediaContentPerFormatId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCountActiveMediaJobByMediaContentAndFormat",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetActiveMediaJobsByAssignedStaff",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetActiveMediaJobsByExpiredInLessThan",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetActiveExpiredMediaJobs",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetActiveJobs",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetActiveJobsByStudent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCompletedMediaJobById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCancelledMediaJobById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCompletedMediaJobByMediaContentAndFormat",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCompletedMediaJobsByAssignedStaff",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCompletedJobsByDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCancelledJobsByDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCompletedJobs",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCancelledJobs",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCompletedJobsByStudent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCompletedJobsByStudentAndDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCancelledJobsByStudentAndDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCompletedJobsByStaffAndDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJob",
+        "method": "GetCancelledJobsByStaffAndDateRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJob.cs"
+      },
+      {
+        "interface": "IMediaJobStatus",
+        "method": "CreateMediaJobStatus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobStatus.cs"
+      },
+      {
+        "interface": "IMediaJobStatus",
+        "method": "GetMediaJobStatusByName",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobStatus.cs"
+      },
+      {
+        "interface": "IMediaJobStatus",
+        "method": "GetMediaJobStatusByGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobStatus.cs"
+      },
+      {
+        "interface": "IMediaJobStatus",
+        "method": "GetAllMediaJobStatus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobStatus.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "GetMediaVolunteerById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "GetMediaVolunteerByPersonId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "GetMediaVolunteerByVolunteerAndJob",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "GetMediaVolunteersAssignedToMediaJob",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "GetMediaJobVolunteerInfoByVolunteer",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "ChangeMediaJobVolunteerNotes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "ChangeMediaJobVolunteerListActiveStatus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "GetMediaJobVolunteerWorkingHoursByVolunteerAndJob",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "GetAllMediaJobVolunteerWorkingHoursByVolunteerId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "AddMediaJobVolunteerWorkingHours",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "UpdateMediaJobVolunteerWorkingHours",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaJobVolunteer",
+        "method": "DeleteMediaJobVolunteerWorkingHours",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaJobVolunteer.cs"
+      },
+      {
+        "interface": "IMediaPublisher",
+        "method": "CreatePublisher",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaPublisher.cs"
+      },
+      {
+        "interface": "IMediaPublisher",
+        "method": "UpdatePublisher",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaPublisher.cs"
+      },
+      {
+        "interface": "IMediaPublisher",
+        "method": "DeletePublisher",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaPublisher.cs"
+      },
+      {
+        "interface": "IMediaPublisher",
+        "method": "LoadPublisherById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaPublisher.cs"
+      },
+      {
+        "interface": "IMediaPublisher",
+        "method": "LoadPublisherByName",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaPublisher.cs"
+      },
+      {
+        "interface": "IMediaPublisher",
+        "method": "LoadAllPublishers",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaPublisher.cs"
+      },
+      {
+        "interface": "IMediaVendor",
+        "method": "CreateMediaVendor",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaVendor.cs"
+      },
+      {
+        "interface": "IMediaVendor",
+        "method": "UpdateMediaVendor",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaVendor.cs"
+      },
+      {
+        "interface": "IMediaVendor",
+        "method": "DeleteMediaVendor",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaVendor.cs"
+      },
+      {
+        "interface": "IMediaVendor",
+        "method": "LoadMediaVendorById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaVendor.cs"
+      },
+      {
+        "interface": "IMediaVendor",
+        "method": "LoadMediaVendorByName",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaVendor.cs"
+      },
+      {
+        "interface": "IMediaVendor",
+        "method": "LoadAllMediaVendors",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMediaVendor.cs"
+      },
+      {
+        "interface": "IMembership",
+        "method": "LogonSSO",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMembership.cs"
+      },
+      {
+        "interface": "IMembership",
+        "method": "LogonAsUser",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMembership.cs"
+      },
+      {
+        "interface": "IMembership",
+        "method": "UserMustChangePassword",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMembership.cs"
+      },
+      {
+        "interface": "IMessagingDropBox",
+        "method": "CountIM",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMessagingDropBox.cs"
+      },
+      {
+        "interface": "IMessagingDropBox",
+        "method": "GetAllIM",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMessagingDropBox.cs"
+      },
+      {
+        "interface": "IMessagingDropBox",
+        "method": "GetIM",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMessagingDropBox.cs"
+      },
+      {
+        "interface": "IMessagingDropBox",
+        "method": "DeleteIM",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMessagingDropBox.cs"
+      },
+      {
+        "interface": "IMiscTableSettings",
+        "method": "LoadLdapConnectionInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IMiscTableSettings.cs"
+      },
+      {
+        "interface": "INotetakerNotes",
+        "method": "LoadLectureNoteDescriptions",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetakerNotes.cs"
+      },
+      {
+        "interface": "INotetakerNotes",
+        "method": "RemoveAllNotesDeletionMarks",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetakerNotes.cs"
+      },
+      {
+        "interface": "INotetakerNotes",
+        "method": "RemoveNotesDeletionMarks",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetakerNotes.cs"
+      },
+      {
+        "interface": "INotetakerNotes",
+        "method": "AddNotesDeletionMarks",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetakerNotes.cs"
+      },
+      {
+        "interface": "INotetakerNotes",
+        "method": "DownloadLectureNote",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetakerNotes.cs"
+      },
+      {
+        "interface": "INotetakerNotes",
+        "method": "GetTotalFileSizeByMonth",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetakerNotes.cs"
+      },
+      {
+        "interface": "INotetaking",
+        "method": "LoadNotetakerBaseByUsername",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetaking.cs"
+      },
+      {
+        "interface": "INotetaking",
+        "method": "LoadLectureNoteDescriptionsByStudentAndCourse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetaking.cs"
+      },
+      {
+        "interface": "INotetaking",
+        "method": "LoadNotetakerBaseById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetaking.cs"
+      },
+      {
+        "interface": "INotetaking",
+        "method": "LoadNotetakerBaseByNotetakeeAndCourse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetaking.cs"
+      },
+      {
+        "interface": "INotetaking",
+        "method": "LoadLectureNoteDescriptionsByNotetakerAndCourse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetaking.cs"
+      },
+      {
+        "interface": "INotetaking",
+        "method": "LoadLectureNoteById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetaking.cs"
+      },
+      {
+        "interface": "INotetaking",
+        "method": "LoadStudentDownloadedLectureNoteHistoryLastDateDownloadedForEachLectureNote",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetaking.cs"
+      },
+      {
+        "interface": "INotetaking",
+        "method": "DeleteLectureNote",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetaking.cs"
+      },
+      {
+        "interface": "INotetaking",
+        "method": "LoadUniqueAvailableCourseStartDatesByNotetaker",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetaking.cs"
+      },
+      {
+        "interface": "INotetaking",
+        "method": "LoadNotetakerAvailableCourses",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetaking.cs"
+      },
+      {
+        "interface": "INotetaking",
+        "method": "LoadUniqueStudentsReceivingNotes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\INotetaking.cs"
+      },
+      {
+        "interface": "IOldUserSetting",
+        "method": "UpdateUserSettings",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IOldUserSetting.cs"
+      },
+      {
+        "interface": "IOldUserSetting",
+        "method": "ClearCacheForUser",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IOldUserSetting.cs"
+      },
+      {
+        "interface": "IOldUserSetting",
+        "method": "GetSettingValueString",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IOldUserSetting.cs"
+      },
+      {
+        "interface": "IOnlineForm",
+        "method": "GetOnlineForm",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IOnlineForm.cs"
+      },
+      {
+        "interface": "IOnlineForm",
+        "method": "DeleteOnlineForm",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IOnlineForm.cs"
+      },
+      {
+        "interface": "IOnlineForm",
+        "method": "EnableOnlineForm",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IOnlineForm.cs"
+      },
+      {
+        "interface": "IOnlineFormQueue",
+        "method": "LoadLookupOnlineFormStatuses",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IOnlineFormQueue.cs"
+      },
+      {
+        "interface": "IOnlineFormQueue",
+        "method": "DeleteOnlineFormQueueItem",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IOnlineFormQueue.cs"
+      },
+      {
+        "interface": "IOnlineFormQueue",
+        "method": "LoadOnlineFormQueueItemFormDataItems",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IOnlineFormQueue.cs"
+      },
+      {
+        "interface": "IOnlineFormQueue",
+        "method": "LoadAllStudentOnlineForms",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IOnlineFormQueue.cs"
+      },
+      {
+        "interface": "IOnlineFormQueue",
+        "method": "LoadOnlineFormQueueFormsWithOpenItemsCount",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IOnlineFormQueue.cs"
+      },
+      {
+        "interface": "IPeople",
+        "method": "AddPersonToCoreGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IPeople.cs"
+      },
+      {
+        "interface": "IPeople",
+        "method": "GetStudentName",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IPeople.cs"
+      },
+      {
+        "interface": "IPeople",
+        "method": "LoadMultipleGroupMembers",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IPeople.cs"
+      },
+      {
+        "interface": "IPeople",
+        "method": "LoadAllRoomGroups",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IPeople.cs"
+      },
+      {
+        "interface": "IPeople",
+        "method": "LoadPersonWithExtendedInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IPeople.cs"
+      },
+      {
+        "interface": "IPeople",
+        "method": "LoadPersonsByIds",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IPeople.cs"
+      },
+      {
+        "interface": "IPerformanceTest",
+        "method": "SearchForPersonPerformanceTest",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IPerformanceTest.cs"
+      },
+      {
+        "interface": "IPermissions",
+        "method": "LoadUserPermissionIsAllowedSet",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IPermissions.cs"
+      },
+      {
+        "interface": "IQuerying",
+        "method": "ExecuteQuery",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IQuerying.cs"
+      },
+      {
+        "interface": "IReferenceTableSetting",
+        "method": "GetValuesFromColumn",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IReferenceTableSetting.cs"
+      },
+      {
+        "interface": "IReferenceTableSetting",
+        "method": "GetValuesFromColumns",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IReferenceTableSetting.cs"
+      },
+      {
+        "interface": "IReport",
+        "method": "LoadReports",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IReport.cs"
+      },
+      {
+        "interface": "IReport",
+        "method": "LoadReportForestBySource",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IReport.cs"
+      },
+      {
+        "interface": "IReport",
+        "method": "LoadReportsInAGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IReport.cs"
+      },
+      {
+        "interface": "IReport",
+        "method": "LoadReportsInAGroupByGroupId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IReport.cs"
+      },
+      {
+        "interface": "IReport",
+        "method": "CompileCSharpScript2",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IReport.cs"
+      },
+      {
+        "interface": "IReport",
+        "method": "TryToCompileCSharp",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IReport.cs"
+      },
+      {
+        "interface": "IReport",
+        "method": "ExportReportToXmlForUserFromReports",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IReport.cs"
+      },
+      {
+        "interface": "IReport",
+        "method": "MoveReportGroup",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IReport.cs"
+      },
+      {
+        "interface": "IRequiredSessionForm",
+        "method": "LoadInfoPmIdForSession",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IRequiredSessionForm.cs"
+      },
+      {
+        "interface": "IServiceProvider",
+        "method": "LoadProviderByStudent_no",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProvider.cs"
+      },
+      {
+        "interface": "IServiceProvider",
+        "method": "LoadProviderByUserName",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProvider.cs"
+      },
+      {
+        "interface": "IServiceProvider",
+        "method": "LoadProviderByExternalId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProvider.cs"
+      },
+      {
+        "interface": "IServiceProvider",
+        "method": "AddProviderCourseRegistration",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProvider.cs"
+      },
+      {
+        "interface": "IServiceProvider",
+        "method": "UpdateProviderCourseRegistration",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProvider.cs"
+      },
+      {
+        "interface": "IServiceProvider",
+        "method": "DeleteProviderCourseRegistration",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProvider.cs"
+      },
+      {
+        "interface": "IServiceProviderApplication",
+        "method": "LoadApplicationById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderApplication.cs"
+      },
+      {
+        "interface": "IServiceProviderApplication",
+        "method": "LoadApplicationByProviderAndType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderApplication.cs"
+      },
+      {
+        "interface": "IServiceProviderApplication",
+        "method": "CreateApplication",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderApplication.cs"
+      },
+      {
+        "interface": "IServiceProviderApplication",
+        "method": "UpdateApplication",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderApplication.cs"
+      },
+      {
+        "interface": "IServiceProviderApplication",
+        "method": "DeleteApplication",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderApplication.cs"
+      },
+      {
+        "interface": "IServiceProviderApplication",
+        "method": "UpdateApplicationAvailabilityType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderApplication.cs"
+      },
+      {
+        "interface": "IServiceProviderApplication",
+        "method": "LoadApplicationsBySPProviderType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderApplication.cs"
+      },
+      {
+        "interface": "IServiceProviderApplication",
+        "method": "LoadApplicationsBySPProvider",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderApplication.cs"
+      },
+      {
+        "interface": "IServiceProviderCourseRegistration",
+        "method": "LoadCourseRegistrationsByProvider",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderCourseRegistration.cs"
+      },
+      {
+        "interface": "IServiceProviderCourseRegistration",
+        "method": "LoadCourseRegistrationById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderCourseRegistration.cs"
+      },
+      {
+        "interface": "IServiceProviderCourseRegistration",
+        "method": "UpdateCourseRegistrationStatus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderCourseRegistration.cs"
+      },
+      {
+        "interface": "IServiceProviderCourseRegistration",
+        "method": "CreateCourseRegistration",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderCourseRegistration.cs"
+      },
+      {
+        "interface": "IServiceProviderType",
+        "method": "LoadProviderTypeById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderType.cs"
+      },
+      {
+        "interface": "IServiceProviderType",
+        "method": "LoadProviderTypeByBehaviourCode",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderType.cs"
+      },
+      {
+        "interface": "IServiceProviderType",
+        "method": "LoadAllProviderTypes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderType.cs"
+      },
+      {
+        "interface": "IServiceProviderType",
+        "method": "CreateProviderType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderType.cs"
+      },
+      {
+        "interface": "IServiceProviderType",
+        "method": "UpdateProviderType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderType.cs"
+      },
+      {
+        "interface": "IServiceProviderType",
+        "method": "DeleteProviderType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceProviderType.cs"
+      },
+      {
+        "interface": "IServiceRequest",
+        "method": "LoadRequestByStudentAndProviderType",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceRequest.cs"
+      },
+      {
+        "interface": "IServiceRequest",
+        "method": "CreateRequest",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceRequest.cs"
+      },
+      {
+        "interface": "IServiceRequest",
+        "method": "CreateRequestCourse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceRequest.cs"
+      },
+      {
+        "interface": "IServiceRequest",
+        "method": "DeleteRequestCourse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceRequest.cs"
+      },
+      {
+        "interface": "IServiceRequest",
+        "method": "UpdateRequestCourse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceRequest.cs"
+      },
+      {
+        "interface": "IServiceRequest",
+        "method": "CreateRequestEvent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceRequest.cs"
+      },
+      {
+        "interface": "IServiceRequest",
+        "method": "DeleteRequestEvent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceRequest.cs"
+      },
+      {
+        "interface": "IServiceRequest",
+        "method": "UpdateRequestEvent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceRequest.cs"
+      },
+      {
+        "interface": "IServiceRequest",
+        "method": "AssignOrUnassignRequestCourse",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceRequest.cs"
+      },
+      {
+        "interface": "IServiceRequest",
+        "method": "AssignOrUnassignRequestEvent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IServiceRequest.cs"
+      },
+      {
+        "interface": "ISession",
+        "method": "GetSessionByDate",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISession.cs"
+      },
+      {
+        "interface": "ISitting",
+        "method": "UpdateSitting",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISitting.cs"
+      },
+      {
+        "interface": "ISitting",
+        "method": "CreateSitting",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISitting.cs"
+      },
+      {
+        "interface": "ISitting",
+        "method": "LoadSittingTests",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISitting.cs"
+      },
+      {
+        "interface": "ISitting",
+        "method": "GetSittingEffectiveTimeRange",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISitting.cs"
+      },
+      {
+        "interface": "IStaffCommonInfo",
+        "method": "LoadStaffStoredSignature",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStaffCommonInfo.cs"
+      },
+      {
+        "interface": "IStaffCommonInfo",
+        "method": "SaveStaffStoredSignature",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStaffCommonInfo.cs"
+      },
+      {
+        "interface": "IStaffCommonInfo",
+        "method": "LoadStaffStoredSignatureData",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStaffCommonInfo.cs"
+      },
+      {
+        "interface": "IStaffCommonInfo",
+        "method": "LoadAssignedAdvisorSignatureData",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStaffCommonInfo.cs"
+      },
+      {
+        "interface": "IStaffCommonInfo",
+        "method": "SaveAssignedAdvisorStoredSignatureWithImageBytes",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStaffCommonInfo.cs"
+      },
+      {
+        "interface": "IStaffCommonInfo",
+        "method": "SaveAssignedAdvisorStoredSignature",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStaffCommonInfo.cs"
+      },
+      {
+        "interface": "IStaffCommonInfo",
+        "method": "LoadStaffWithCommonInfoById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStaffCommonInfo.cs"
+      },
+      {
+        "interface": "IStartup",
+        "method": "LoadCacheClusterFull",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStartup.cs"
+      },
+      {
+        "interface": "IStudentClassTestInfo",
+        "method": "LoadClassTestByAppointmentId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentClassTestInfo.cs"
+      },
+      {
+        "interface": "IStudentCommonInfo",
+        "method": "LoadStudentsWithCommonInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentCommonInfo.cs"
+      },
+      {
+        "interface": "IStudentConfidentialityAgreement",
+        "method": "LastSignedStudentConfidentialityAgreement",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentConfidentialityAgreement.cs"
+      },
+      {
+        "interface": "IStudentFile",
+        "method": "LoadFileFromDynamicFileDescription",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentFile.cs"
+      },
+      {
+        "interface": "IStudentFilesQueue",
+        "method": "LoadStudentFilesQueueFileItemsByStudent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentFilesQueue.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "UpdateStudentMediaRequest",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadStudentMediaRequestById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadStudentMediaRequestByStatus",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadAllApprovedMediaRequest",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadAllToBeApprovedMediaRequest",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadAllToBeApprovedMediaRequestByStudent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadAllInProgressStudentMediaRequest",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadAllInProgressStudentMediaRequestByStudent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadAllCompletedStudentMediaRequest",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadAllCompletedStudentMediaRequestByDate",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadAllCompletedStudentMediaRequestByStudent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadAllCompletedStudentMediaRequestByStudentAndDate",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadAllStudentMediaRequestByStudentAndDatesAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "UpdateStudentContentMediaRequestInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "AddStudentContentMediaRequestInfo",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "DeleteStudentContentMediaRequestInfoById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "DownloadProofOfPurchase",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "DownloadProofOfPurchaseAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "UploadProofOfPurchaseAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadAllMediaRequestInfoByJobId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "IsMediaContentAlreadyRequested",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentMediaRequest",
+        "method": "LoadMediaContentRequestedInfoById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentMediaRequest.cs"
+      },
+      {
+        "interface": "IStudentTutee",
+        "method": "IsConfidentialityAgreementSigningRequiredForStudent",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IStudentTutee.cs"
+      },
+      {
+        "interface": "ISurvey",
+        "method": "GetAllSurveys",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurvey.cs"
+      },
+      {
+        "interface": "ISurvey",
+        "method": "GetActiveSurveys",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurvey.cs"
+      },
+      {
+        "interface": "ISurvey",
+        "method": "GetSurvey",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurvey.cs"
+      },
+      {
+        "interface": "ISurvey",
+        "method": "UpdateSurvey",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurvey.cs"
+      },
+      {
+        "interface": "ISurvey",
+        "method": "DeleteSurvey",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurvey.cs"
+      },
+      {
+        "interface": "ISurvey",
+        "method": "DisableSurvey",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurvey.cs"
+      },
+      {
+        "interface": "ISurvey",
+        "method": "EnableSurvey",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurvey.cs"
+      },
+      {
+        "interface": "ISurveyQueue",
+        "method": "LoadLookupSurveyStatusesAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurveyQueue.cs"
+      },
+      {
+        "interface": "ISurveyQueue",
+        "method": "LoadSurveyQueueItemsAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurveyQueue.cs"
+      },
+      {
+        "interface": "ISurveyQueue",
+        "method": "DeleteSurveyQueueItemAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurveyQueue.cs"
+      },
+      {
+        "interface": "ISurveyQueue",
+        "method": "LoadSurveyQueueItemFormDataItemsAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurveyQueue.cs"
+      },
+      {
+        "interface": "ISurveyQueue",
+        "method": "LoadSurveyQueueItemAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurveyQueue.cs"
+      },
+      {
+        "interface": "ISurveyQueue",
+        "method": "LoadAllowedSurveysAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurveyQueue.cs"
+      },
+      {
+        "interface": "ISurveyQueue",
+        "method": "UpdateSurveyQueueItemStaffNoteAndStatusAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurveyQueue.cs"
+      },
+      {
+        "interface": "ISurveyQueue",
+        "method": "UpdateSurveyQueueItemStaffNoteAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurveyQueue.cs"
+      },
+      {
+        "interface": "ISurveyQueue",
+        "method": "UpdateSurveyQueueItemStatusAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ISurveyQueue.cs"
+      },
+      {
+        "interface": "ITask",
+        "method": "LoadTaskById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITask.cs"
+      },
+      {
+        "interface": "ITempFile",
+        "method": "AddNewTempFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITempFile.cs"
+      },
+      {
+        "interface": "ITempFile",
+        "method": "DownloadTempFile",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITempFile.cs"
+      },
+      {
+        "interface": "ITempFile",
+        "method": "DownloadTempFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITempFile.cs"
+      },
+      {
+        "interface": "ITempFile",
+        "method": "DeleteTempFileAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITempFile.cs"
+      },
+      {
+        "interface": "ITemplate",
+        "method": "ReplaceTemplateEmailBehindDocument",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITemplate.cs"
+      },
+      {
+        "interface": "ITemplate",
+        "method": "LoadTemplates",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITemplate.cs"
+      },
+      {
+        "interface": "ITemplate",
+        "method": "LoadAllTemplates",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITemplate.cs"
+      },
+      {
+        "interface": "ITemplate",
+        "method": "LoadAllTemplatesAsForest",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITemplate.cs"
+      },
+      {
+        "interface": "ITemplate",
+        "method": "LoadTemplateGroupById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITemplate.cs"
+      },
+      {
+        "interface": "ITestBooking",
+        "method": "LoadTestByAppointmentId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestBooking.cs"
+      },
+      {
+        "interface": "ITestBooking",
+        "method": "LoadTestBookingMailMergeInfoByDate",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestBooking.cs"
+      },
+      {
+        "interface": "ITestBooking",
+        "method": "LoadTestsByAppointmentIds",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestBooking.cs"
+      },
+      {
+        "interface": "ITestBooking",
+        "method": "LoadBasicTestsByAppointmentIds",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestBooking.cs"
+      },
+      {
+        "interface": "ITestBooking",
+        "method": "LoadAllExamStatuses",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestBooking.cs"
+      },
+      {
+        "interface": "ITestBooking",
+        "method": "LoadAccommodationsByTest",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestBooking.cs"
+      },
+      {
+        "interface": "ITestBooking",
+        "method": "LoadTestAndAllowedAccommodations",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestBooking.cs"
+      },
+      {
+        "interface": "ITestBooking",
+        "method": "LoadTestForEditByAppointmentId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestBooking.cs"
+      },
+      {
+        "interface": "ITestBooking",
+        "method": "LoadStudentsWritingExam",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestBooking.cs"
+      },
+      {
+        "interface": "ITestExamBookingView",
+        "method": "LoadTestsFullByExamId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestExamBookingView.cs"
+      },
+      {
+        "interface": "ITestExamBookingView",
+        "method": "LoadTestsSmallByExamId",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestExamBookingView.cs"
+      },
+      {
+        "interface": "ITestExamBookingView",
+        "method": "LoadTestsFullByAppointmentIds",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestExamBookingView.cs"
+      },
+      {
+        "interface": "ITestExamBookingView",
+        "method": "LoadTestsSmallByAppointmentIds",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestExamBookingView.cs"
+      },
+      {
+        "interface": "ITestProctor",
+        "method": "DeleteProctor",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestProctor.cs"
+      },
+      {
+        "interface": "ITestProctor",
+        "method": "UpdateProctor",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestProctor.cs"
+      },
+      {
+        "interface": "ITestProctor",
+        "method": "LoadProctorById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITestProctor.cs"
+      },
+      {
+        "interface": "ITutor",
+        "method": "LoadTutorWithActiveStatusById",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\ITutor.cs"
+      },
+      {
+        "interface": "IUpdaterRequired",
+        "method": "IsUpdateRequired",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IUpdaterRequired.cs"
+      },
+      {
+        "interface": "IUserAccount",
+        "method": "LoadPrimaryPassword",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IUserAccount.cs"
+      },
+      {
+        "interface": "IVetsBenefitApplication",
+        "method": "LoadBenefitApplicationByIdAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IVetsBenefitApplication.cs"
+      },
+      {
+        "interface": "IVetsBenefitApplication",
+        "method": "CreateVetsBenefitApplicationCurrentSemesterAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IVetsBenefitApplication.cs"
+      },
+      {
+        "interface": "IVetsBenefitApplication",
+        "method": "CreateVetsBenefitApplicationNextSemesterAsync",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IVetsBenefitApplication.cs"
+      },
+      {
+        "interface": "IWebSettings",
+        "method": "GetSettingFromString",
+        "file": "ClockWorkServer.Contracts\\ClockWorkServer\\Contracts\\IWebSettings.cs"
+      }
+    ],
+    "entity_domains": [],
+    "dto_domains": [],
+    "pages": [
+      {
+        "stem": "SessionKeepAlive",
+        "class": "SessionKeepAlive",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\SessionKeepAlive.cs"
+      },
+      {
+        "stem": "UserMasterNoMenuR",
+        "class": "UserMasterNoMenuR",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\UserMasterNoMenuR.cs"
+      },
+      {
+        "stem": "user_err",
+        "class": "user_err",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\user_err.cs"
+      },
+      {
+        "stem": "user_Logout",
+        "class": "user_Logout",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\user_Logout.cs"
+      },
+      {
+        "stem": "user_UserMaster",
+        "class": "user_UserMaster",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\user_UserMaster.cs"
+      },
+      {
+        "stem": "user_UserMasterNoMenu",
+        "class": "user_UserMasterNoMenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\user_UserMasterNoMenu.cs"
+      },
+      {
+        "stem": "user_appt_help",
+        "class": "user_appt_help",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\appt\\user_appt_help.cs"
+      },
+      {
+        "stem": "user_appt_login",
+        "class": "user_appt_login",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\appt\\user_appt_login.cs"
+      },
+      {
+        "stem": "user_appt_submitcomment",
+        "class": "user_appt_submitcomment",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\appt\\user_appt_submitcomment.cs"
+      },
+      {
+        "stem": "user_TutorSchedule_ConfirmBooking",
+        "class": "user_TutorSchedule_ConfirmBooking",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\appt\\user_TutorSchedule_ConfirmBooking.cs"
+      },
+      {
+        "stem": "user_TutorSchedule_Default",
+        "class": "user_TutorSchedule_Default",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\appt\\user_TutorSchedule_Default.cs"
+      },
+      {
+        "stem": "user_TutorSchedule_Message",
+        "class": "user_TutorSchedule_Message",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\appt\\user_TutorSchedule_Message.cs"
+      },
+      {
+        "stem": "user_TutorSchedule_TutorMaster",
+        "class": "user_TutorSchedule_TutorMaster",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\appt\\user_TutorSchedule_TutorMaster.cs"
+      },
+      {
+        "stem": "user_Forms_Default",
+        "class": "user_Forms_Default",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Forms\\user_Forms_Default.cs"
+      },
+      {
+        "stem": "user_Forms_FormB",
+        "class": "user_Forms_FormB",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Forms\\user_Forms_FormB.cs"
+      },
+      {
+        "stem": "user_Forms_FormC",
+        "class": "user_Forms_FormC",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Forms\\user_Forms_FormC.cs"
+      },
+      {
+        "stem": "user_Forms_Forms",
+        "class": "user_Forms_Forms",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Forms\\user_Forms_Forms.cs"
+      },
+      {
+        "stem": "user_Forms_Forms_noMenu",
+        "class": "user_Forms_Forms_noMenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Forms\\user_Forms_Forms_noMenu.cs"
+      },
+      {
+        "stem": "user_Forms_Login",
+        "class": "user_Forms_Login",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Forms\\user_Forms_Login.cs"
+      },
+      {
+        "stem": "user_Forms_NotAllowed",
+        "class": "user_Forms_NotAllowed",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Forms\\user_Forms_NotAllowed.cs"
+      },
+      {
+        "stem": "user_instructor_ExamUploadComplete2",
+        "class": "user_instructor_ExamUploadComplete2",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\instructor\\user_instructor_ExamUploadComplete2.cs"
+      },
+      {
+        "stem": "user_instructor_InstructorMaster_noMenu",
+        "class": "user_instructor_InstructorMaster_noMenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\instructor\\user_instructor_InstructorMaster_noMenu.cs"
+      },
+      {
+        "stem": "user_Intake_IntakeMaster",
+        "class": "user_Intake_IntakeMaster",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Intake\\user_Intake_IntakeMaster.cs"
+      },
+      {
+        "stem": "user_Intake_IntakeMaster_noMenu",
+        "class": "user_Intake_IntakeMaster_noMenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Intake\\user_Intake_IntakeMaster_noMenu.cs"
+      },
+      {
+        "stem": "user_Intake_Login",
+        "class": "user_Intake_Login",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Intake\\user_Intake_Login.cs"
+      },
+      {
+        "stem": "user_Intake_msg",
+        "class": "user_Intake_msg",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Intake\\user_Intake_msg.cs"
+      },
+      {
+        "stem": "user_Intake_NotAllowed",
+        "class": "user_Intake_NotAllowed",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Intake\\user_Intake_NotAllowed.cs"
+      },
+      {
+        "stem": "user_Intake_thankyou",
+        "class": "user_Intake_thankyou",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\Intake\\user_Intake_thankyou.cs"
+      },
+      {
+        "stem": "logoutb",
+        "class": "logoutb",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\misc\\logoutb.cs"
+      },
+      {
+        "stem": "MiscMaster_nomenuR",
+        "class": "MiscMaster_nomenuR",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\misc\\MiscMaster_nomenuR.cs"
+      },
+      {
+        "stem": "user_Logout2",
+        "class": "user_Logout2",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\misc\\user_Logout2.cs"
+      },
+      {
+        "stem": "user_misc_CreateCWAccount",
+        "class": "user_misc_CreateCWAccount",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\misc\\user_misc_CreateCWAccount.cs"
+      },
+      {
+        "stem": "user_misc_Default",
+        "class": "user_misc_Default",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\misc\\user_misc_Default.cs"
+      },
+      {
+        "stem": "user_misc_error",
+        "class": "user_misc_error",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\misc\\user_misc_error.cs"
+      },
+      {
+        "stem": "user_misc_home",
+        "class": "user_misc_home",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\misc\\user_misc_home.cs"
+      },
+      {
+        "stem": "user_misc_MiscMaster",
+        "class": "user_misc_MiscMaster",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\misc\\user_misc_MiscMaster.cs"
+      },
+      {
+        "stem": "user_misc_MiscMaster_nomenu",
+        "class": "user_misc_MiscMaster_nomenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\misc\\user_misc_MiscMaster_nomenu.cs"
+      },
+      {
+        "stem": "LectureNoteWrapper",
+        "class": "LectureNoteWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\LectureNoteWrapper.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_Default",
+        "class": "user_NotetakingNotetakers_Default",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_Default.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_err",
+        "class": "user_NotetakingNotetakers_err",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_err.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_help",
+        "class": "user_NotetakingNotetakers_help",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_help.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_Info1",
+        "class": "user_NotetakingNotetakers_Info1",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_Info1.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_Info2",
+        "class": "user_NotetakingNotetakers_Info2",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_Info2.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_login",
+        "class": "user_NotetakingNotetakers_login",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_login.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_Message",
+        "class": "user_NotetakingNotetakers_Message",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_Message.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_NotetakerBecomeUnavailable",
+        "class": "user_NotetakingNotetakers_NotetakerBecomeUnavailable",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_NotetakerBecomeUnavailable.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_notetakererrcreate",
+        "class": "user_NotetakingNotetakers_notetakererrcreate",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_notetakererrcreate.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_Notetakingb",
+        "class": "user_NotetakingNotetakers_Notetakingb",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_Notetakingb.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_NotetakingB_nomenu",
+        "class": "user_NotetakingNotetakers_NotetakingB_nomenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_NotetakingB_nomenu.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_profile",
+        "class": "user_NotetakingNotetakers_profile",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_profile.cs"
+      },
+      {
+        "stem": "user_NotetakingNotetakers_SubmitComment",
+        "class": "user_NotetakingNotetakers_SubmitComment",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingNotetakers\\user_NotetakingNotetakers_SubmitComment.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_Default",
+        "class": "user_NotetakingStudents_Default",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_Default.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_DontRequireNotetaker",
+        "class": "user_NotetakingStudents_DontRequireNotetaker",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_DontRequireNotetaker.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_DownloadHistory",
+        "class": "user_NotetakingStudents_DownloadHistory",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_DownloadHistory.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_help",
+        "class": "user_NotetakingStudents_help",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_help.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_Info1",
+        "class": "user_NotetakingStudents_Info1",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_Info1.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_Info2",
+        "class": "user_NotetakingStudents_Info2",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_Info2.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_login",
+        "class": "user_NotetakingStudents_login",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_login.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_NotetakerInfo",
+        "class": "user_NotetakingStudents_NotetakerInfo",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_NotetakerInfo.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_Notetakingb",
+        "class": "user_NotetakingStudents_Notetakingb",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_Notetakingb.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_NotetakingB_nomenu",
+        "class": "user_NotetakingStudents_NotetakingB_nomenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_NotetakingB_nomenu.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_SampleNotesStudent",
+        "class": "user_NotetakingStudents_SampleNotesStudent",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_SampleNotesStudent.cs"
+      },
+      {
+        "stem": "user_NotetakingStudents_SubmitComment",
+        "class": "user_NotetakingStudents_SubmitComment",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\NotetakingStudents\\user_NotetakingStudents_SubmitComment.cs"
+      },
+      {
+        "stem": "user_SelfRegC_Default",
+        "class": "user_SelfRegC_Default",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\SelfRegC\\user_SelfRegC_Default.cs"
+      },
+      {
+        "stem": "user_SelfRegC_Help",
+        "class": "user_SelfRegC_Help",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\SelfRegC\\user_SelfRegC_Help.cs"
+      },
+      {
+        "stem": "user_SelfRegC_Login",
+        "class": "user_SelfRegC_Login",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\SelfRegC\\user_SelfRegC_Login.cs"
+      },
+      {
+        "stem": "user_SelfRegC_NotAllowed",
+        "class": "user_SelfRegC_NotAllowed",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\SelfRegC\\user_SelfRegC_NotAllowed.cs"
+      },
+      {
+        "stem": "user_SelfRegC_SeeCounsellor",
+        "class": "user_SelfRegC_SeeCounsellor",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\SelfRegC\\user_SelfRegC_SeeCounsellor.cs"
+      },
+      {
+        "stem": "user_SelfRegC_SelfRegCMaster",
+        "class": "user_SelfRegC_SelfRegCMaster",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\SelfRegC\\user_SelfRegC_SelfRegCMaster.cs"
+      },
+      {
+        "stem": "user_SelfRegC_SelfRegCMaster_nomenu",
+        "class": "user_SelfRegC_SelfRegCMaster_nomenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\SelfRegC\\user_SelfRegC_SelfRegCMaster_nomenu.cs"
+      },
+      {
+        "stem": "user_SelfRegC_SubmitComment",
+        "class": "user_SelfRegC_SubmitComment",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\SelfRegC\\user_SelfRegC_SubmitComment.cs"
+      },
+      {
+        "stem": "eFileIconType",
+        "class": "eFileIconType",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\student\\eFileIconType.cs"
+      },
+      {
+        "stem": "FileIconExtension",
+        "class": "FileIconExtension",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\student\\FileIconExtension.cs"
+      },
+      {
+        "stem": "FileIconTypeAttribute",
+        "class": "FileIconTypeAttribute",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\student\\FileIconTypeAttribute.cs"
+      },
+      {
+        "stem": "StudentMaster_nomenu",
+        "class": "StudentMaster_nomenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\student\\StudentMaster_nomenu.cs"
+      },
+      {
+        "stem": "user_survey_Default",
+        "class": "user_survey_Default",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\survey\\user_survey_Default.cs"
+      },
+      {
+        "stem": "user_survey_SurveyMaster",
+        "class": "user_survey_SurveyMaster",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\survey\\user_survey_SurveyMaster.cs"
+      },
+      {
+        "stem": "user_survey_SurveyMaster_noMenu",
+        "class": "user_survey_SurveyMaster_noMenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\survey\\user_survey_SurveyMaster_noMenu.cs"
+      },
+      {
+        "stem": "user_survey_thankyou",
+        "class": "user_survey_thankyou",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\survey\\user_survey_thankyou.cs"
+      },
+      {
+        "stem": "user_test_TestMaster",
+        "class": "user_test_TestMaster",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\test\\user_test_TestMaster.cs"
+      },
+      {
+        "stem": "user_test_TestMaster_nomenu",
+        "class": "user_test_TestMaster_nomenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\test\\user_test_TestMaster_nomenu.cs"
+      },
+      {
+        "stem": "user_test_TestMaster_nomenu_nomenu",
+        "class": "user_test_TestMaster_nomenu_nomenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\test\\user_test_TestMaster_nomenu_nomenu.cs"
+      },
+      {
+        "stem": "user_test_ThankyouExam",
+        "class": "user_test_ThankyouExam",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\test\\user_test_ThankyouExam.cs"
+      },
+      {
+        "stem": "user_test_ThankyouExam2",
+        "class": "user_test_ThankyouExam2",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\test\\user_test_ThankyouExam2.cs"
+      },
+      {
+        "stem": "user_TutorSchedule_MyUpcomingAppts2",
+        "class": "user_TutorSchedule_MyUpcomingAppts2",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\test\\user_TutorSchedule_MyUpcomingAppts2.cs"
+      },
+      {
+        "stem": "AvailabilityEvent",
+        "class": "AvailabilityEvent",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\AvailabilityEvent.cs"
+      },
+      {
+        "stem": "BookTutoringAppointmentAttemptResult",
+        "class": "BookTutoringAppointmentAttemptResult",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\BookTutoringAppointmentAttemptResult.cs"
+      },
+      {
+        "stem": "CalendarAppointmentWrapper",
+        "class": "CalendarAppointmentWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\CalendarAppointmentWrapper.cs"
+      },
+      {
+        "stem": "DeleteAppointmentResultWrapper",
+        "class": "DeleteAppointmentResultWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\DeleteAppointmentResultWrapper.cs"
+      },
+      {
+        "stem": "DynamicDataItemWrapper",
+        "class": "DynamicDataItemWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\DynamicDataItemWrapper.cs"
+      },
+      {
+        "stem": "eDynamicDataControlCodeWrapper",
+        "class": "eDynamicDataControlCodeWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\eDynamicDataControlCodeWrapper.cs"
+      },
+      {
+        "stem": "MyTutorWrapper",
+        "class": "MyTutorWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\MyTutorWrapper.cs"
+      },
+      {
+        "stem": "TutorInfoWrapper",
+        "class": "TutorInfoWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\TutorInfoWrapper.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_agreement",
+        "class": "user_TutoringStudents_agreement",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_agreement.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_Calendar",
+        "class": "user_TutoringStudents_Calendar",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_Calendar.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_ConfirmBooking",
+        "class": "user_TutoringStudents_ConfirmBooking",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_ConfirmBooking.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_Default",
+        "class": "user_TutoringStudents_Default",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_Default.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_Help",
+        "class": "user_TutoringStudents_Help",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_Help.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_Login",
+        "class": "user_TutoringStudents_Login",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_Login.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_MyTutors",
+        "class": "user_TutoringStudents_MyTutors",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_MyTutors.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_SubmitComment",
+        "class": "user_TutoringStudents_SubmitComment",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_SubmitComment.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_TutorCalendarConfirmBooking",
+        "class": "user_TutoringStudents_TutorCalendarConfirmBooking",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_TutorCalendarConfirmBooking.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_TutoringStudents",
+        "class": "user_TutoringStudents_TutoringStudents",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_TutoringStudents.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_TutoringStudents_nomenu",
+        "class": "user_TutoringStudents_TutoringStudents_nomenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_TutoringStudents_nomenu.cs"
+      },
+      {
+        "stem": "user_TutoringStudents_TutorProfile",
+        "class": "user_TutoringStudents_TutorProfile",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringStudents\\user_TutoringStudents_TutorProfile.cs"
+      },
+      {
+        "stem": "AddAvailabilityResult",
+        "class": "AddAvailabilityResult",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\AddAvailabilityResult.cs"
+      },
+      {
+        "stem": "AvailabilityDuration",
+        "class": "AvailabilityDuration",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\AvailabilityDuration.cs"
+      },
+      {
+        "stem": "AvailabilityScheduleDateAndTimesWrapper",
+        "class": "AvailabilityScheduleDateAndTimesWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\AvailabilityScheduleDateAndTimesWrapper.cs"
+      },
+      {
+        "stem": "AvailabilityScheduleDateAndTimeWrapper",
+        "class": "AvailabilityScheduleDateAndTimeWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\AvailabilityScheduleDateAndTimeWrapper.cs"
+      },
+      {
+        "stem": "AvailabilityScheduleTimeWrapper",
+        "class": "AvailabilityScheduleTimeWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\AvailabilityScheduleTimeWrapper.cs"
+      },
+      {
+        "stem": "SpecialDayItem",
+        "class": "SpecialDayItem",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\SpecialDayItem.cs"
+      },
+      {
+        "stem": "user_TutoringTutors_agreement",
+        "class": "user_TutoringTutors_agreement",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\user_TutoringTutors_agreement.cs"
+      },
+      {
+        "stem": "user_TutoringTutors_app",
+        "class": "user_TutoringTutors_app",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\user_TutoringTutors_app.cs"
+      },
+      {
+        "stem": "user_TutoringTutors_availabilityEdit",
+        "class": "user_TutoringTutors_availabilityEdit",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\user_TutoringTutors_availabilityEdit.cs"
+      },
+      {
+        "stem": "user_TutoringTutors_Default",
+        "class": "user_TutoringTutors_Default",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\user_TutoringTutors_Default.cs"
+      },
+      {
+        "stem": "user_tutoringTutors_login",
+        "class": "user_tutoringTutors_login",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\user_tutoringTutors_login.cs"
+      },
+      {
+        "stem": "user_TutoringTutors_SubmitComment",
+        "class": "user_TutoringTutors_SubmitComment",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\user_TutoringTutors_SubmitComment.cs"
+      },
+      {
+        "stem": "user_TutoringTutors_TutorCalendarList",
+        "class": "user_TutoringTutors_TutorCalendarList",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\user_TutoringTutors_TutorCalendarList.cs"
+      },
+      {
+        "stem": "user_TutoringTutors_TutoringTutors",
+        "class": "user_TutoringTutors_TutoringTutors",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\user_TutoringTutors_TutoringTutors.cs"
+      },
+      {
+        "stem": "user_TutoringTutors_TutoringTutors_nomenu",
+        "class": "user_TutoringTutors_TutoringTutors_nomenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\user_TutoringTutors_TutoringTutors_nomenu.cs"
+      },
+      {
+        "stem": "user_TutoringTutors_WaitForApproval",
+        "class": "user_TutoringTutors_WaitForApproval",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\TutoringTutors\\user_TutoringTutors_WaitForApproval.cs"
+      },
+      {
+        "stem": "user_vet_vet_noMenu",
+        "class": "user_vet_vet_noMenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\vet\\user_vet_vet_noMenu.cs"
+      },
+      {
+        "stem": "user_workshop2_Message",
+        "class": "user_workshop2_Message",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\workshop2\\user_workshop2_Message.cs"
+      },
+      {
+        "stem": "user_workshop2_thankyou",
+        "class": "user_workshop2_thankyou",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\user\\workshop2\\user_workshop2_thankyou.cs"
+      },
+      {
+        "stem": "StaffMasterFullWidthR",
+        "class": "StaffMasterFullWidthR",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\StaffMasterFullWidthR.cs"
+      },
+      {
+        "stem": "StaffMasterR",
+        "class": "StaffMasterR",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\StaffMasterR.cs"
+      },
+      {
+        "stem": "staff_StaffMaster",
+        "class": "staff_StaffMaster",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\staff_StaffMaster.cs"
+      },
+      {
+        "stem": "AppointmentToUpdateWrapper",
+        "class": "AppointmentToUpdateWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\schedule\\AppointmentToUpdateWrapper.cs"
+      },
+      {
+        "stem": "AppointmentWrapper",
+        "class": "AppointmentWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\schedule\\AppointmentWrapper.cs"
+      },
+      {
+        "stem": "CalendarEvent",
+        "class": "CalendarEvent",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\schedule\\CalendarEvent.cs"
+      },
+      {
+        "stem": "SaveAppointmentResult",
+        "class": "SaveAppointmentResult",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\schedule\\SaveAppointmentResult.cs"
+      },
+      {
+        "stem": "StaffMasterFullWidth",
+        "class": "StaffMasterFullWidth",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\schedule\\StaffMasterFullWidth.cs"
+      },
+      {
+        "stem": "staff_schedule_Default",
+        "class": "staff_schedule_Default",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\schedule\\staff_schedule_Default.cs"
+      },
+      {
+        "stem": "staff_schedule_login",
+        "class": "staff_schedule_login",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\schedule\\staff_schedule_login.cs"
+      },
+      {
+        "stem": "staff_schedule_LoginOptions",
+        "class": "staff_schedule_LoginOptions",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\schedule\\staff_schedule_LoginOptions.cs"
+      },
+      {
+        "stem": "staff_schedule_ScheduleMaster",
+        "class": "staff_schedule_ScheduleMaster",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\staff\\schedule\\staff_schedule_ScheduleMaster.cs"
+      },
+      {
+        "stem": "AppToVCal",
+        "class": "AppToVCal",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\AppToVCal.cs"
+      },
+      {
+        "stem": "ctrls_CtrlMenu",
+        "class": "ctrls_CtrlMenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\ctrls_CtrlMenu.cs"
+      },
+      {
+        "stem": "ctrls_ImageControl",
+        "class": "ctrls_ImageControl",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\ctrls_ImageControl.cs"
+      },
+      {
+        "stem": "ctrls_SiteMenu",
+        "class": "ctrls_SiteMenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\ctrls_SiteMenu.cs"
+      },
+      {
+        "stem": "ctrls_UserMessage",
+        "class": "ctrls_UserMessage",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\ctrls_UserMessage.cs"
+      },
+      {
+        "stem": "ctrls_Common_Captcha_CaptchaControl",
+        "class": "ctrls_Common_Captcha_CaptchaControl",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Common\\Captcha\\ctrls_Common_Captcha_CaptchaControl.cs"
+      },
+      {
+        "stem": "ctrls_Common_Captcha_CaptchaText",
+        "class": "ctrls_Common_Captcha_CaptchaText",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Common\\Captcha\\ctrls_Common_Captcha_CaptchaText.cs"
+      },
+      {
+        "stem": "RegisteredCourseWrapper",
+        "class": "RegisteredCourseWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Courses\\RegisteredCourseWrapper.cs"
+      },
+      {
+        "stem": "ctrls_DynamicForms_CtrlPerDateData",
+        "class": "ctrls_DynamicForms_CtrlPerDateData",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\DynamicForms\\ctrls_DynamicForms_CtrlPerDateData.cs"
+      },
+      {
+        "stem": "PidNeededArgs",
+        "class": "PidNeededArgs",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\DynamicForms\\PidNeededArgs.cs"
+      },
+      {
+        "stem": "ScreenNumberNeededArgs",
+        "class": "ScreenNumberNeededArgs",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\DynamicForms\\ScreenNumberNeededArgs.cs"
+      },
+      {
+        "stem": "ctrls_SmallControls_DurationControl",
+        "class": "ctrls_SmallControls_DurationControl",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\SmallControls\\ctrls_SmallControls_DurationControl.cs"
+      },
+      {
+        "stem": "ctrls_Staff_CtrlStaffChooser",
+        "class": "ctrls_Staff_CtrlStaffChooser",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Staff\\ctrls_Staff_CtrlStaffChooser.cs"
+      },
+      {
+        "stem": "AdvancedFormCS",
+        "class": "AdvancedFormCS",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Staff\\Calendar\\AdvancedFormCS.cs"
+      },
+      {
+        "stem": "RadSchedulerAdvancedFormAdvancedFormMode",
+        "class": "RadSchedulerAdvancedFormAdvancedFormMode",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Staff\\Calendar\\RadSchedulerAdvancedFormAdvancedFormMode.cs"
+      },
+      {
+        "stem": "ctrls_Tutoring_CtrlChooseCourseOrTutor",
+        "class": "ctrls_Tutoring_CtrlChooseCourseOrTutor",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\ctrls_Tutoring_CtrlChooseCourseOrTutor.cs"
+      },
+      {
+        "stem": "TutorWrapper",
+        "class": "TutorWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\TutorWrapper.cs"
+      },
+      {
+        "stem": "ctrls_Tutoring_Tutee_CtrlSubmitCommentTutee",
+        "class": "ctrls_Tutoring_Tutee_CtrlSubmitCommentTutee",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutee\\ctrls_Tutoring_Tutee_CtrlSubmitCommentTutee.cs"
+      },
+      {
+        "stem": "ctrls_Tutoring_Tutee_FrmTutorProfileViewForStudent",
+        "class": "ctrls_Tutoring_Tutee_FrmTutorProfileViewForStudent",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutee\\ctrls_Tutoring_Tutee_FrmTutorProfileViewForStudent.cs"
+      },
+      {
+        "stem": "AvailabilityWrapper",
+        "class": "AvailabilityWrapper",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutee\\ScheduleAppointmentWizard\\AvailabilityWrapper.cs"
+      },
+      {
+        "stem": "ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlAvailabil",
+        "class": "ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlAvailabilityResults",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutee\\ScheduleAppointmentWizard\\ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlAvailabil.cs"
+      },
+      {
+        "stem": "ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlBook",
+        "class": "ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlBook",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutee\\ScheduleAppointmentWizard\\ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlBook.cs"
+      },
+      {
+        "stem": "ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlSearchPar",
+        "class": "ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlSearchParameters",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutee\\ScheduleAppointmentWizard\\ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlSearchPar.cs"
+      },
+      {
+        "stem": "ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlTutorSear",
+        "class": "ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlTutorSearchResults",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutee\\ScheduleAppointmentWizard\\ctrls_Tutoring_Tutee_ScheduleAppointmentWizard_CtrlTutorSear.cs"
+      },
+      {
+        "stem": "ctrls_Tutoring_Tutor_CtrlSelectedAvailabilityTimeView",
+        "class": "ctrls_Tutoring_Tutor_CtrlSelectedAvailabilityTimeView",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutor\\ctrls_Tutoring_Tutor_CtrlSelectedAvailabilityTimeView.cs"
+      },
+      {
+        "stem": "ctrls_Tutoring_Tutor_CtrlSubmitCommentTutor",
+        "class": "ctrls_Tutoring_Tutor_CtrlSubmitCommentTutor",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutor\\ctrls_Tutoring_Tutor_CtrlSubmitCommentTutor.cs"
+      },
+      {
+        "stem": "ctrls_Tutoring_Tutor_CtrlTutorListCalendar",
+        "class": "ctrls_Tutoring_Tutor_CtrlTutorListCalendar",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutor\\ctrls_Tutoring_Tutor_CtrlTutorListCalendar.cs"
+      },
+      {
+        "stem": "ctrls_Tutoring_Tutor_CtrlTutorMenu",
+        "class": "ctrls_Tutoring_Tutor_CtrlTutorMenu",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutor\\ctrls_Tutoring_Tutor_CtrlTutorMenu.cs"
+      },
+      {
+        "stem": "DateEventArgs",
+        "class": "DateEventArgs",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\ctrls\\Tutoring\\Tutor\\DateEventArgs.cs"
+      },
+      {
+        "stem": "AlternateFormatAreaRegistration",
+        "class": "AlternateFormatAreaRegistration",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\AlternateFormatAreaRegistration.cs"
+      },
+      {
+        "stem": "ClockWorkRegisteredStudentRequiredAttribute",
+        "class": "ClockWorkRegisteredStudentRequiredAttribute",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Infrastructure\\ClockWorkRegisteredStudentRequiredAttribute.cs"
+      },
+      {
+        "stem": "NoCacheAttribute",
+        "class": "NoCacheAttribute",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Infrastructure\\NoCacheAttribute.cs"
+      },
+      {
+        "stem": "ExternalAccessAreaRegistration",
+        "class": "ExternalAccessAreaRegistration",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\ExternalAccess\\ExternalAccessAreaRegistration.cs"
+      },
+      {
+        "stem": "LoaAreaRegistration",
+        "class": "LoaAreaRegistration",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\Loa\\LoaAreaRegistration.cs"
+      },
+      {
+        "stem": "custom_CustomMaster",
+        "class": "custom_CustomMaster",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\custom\\custom_CustomMaster.cs"
+      },
+      {
+        "stem": "custom_home",
+        "class": "custom_home",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\custom\\misc\\custom_home.cs"
+      },
+      {
+        "stem": "custom_misc_Default",
+        "class": "custom_misc_Default",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\custom\\misc\\custom_misc_Default.cs"
+      },
+      {
+        "stem": "custom_misc_Default2",
+        "class": "custom_misc_Default2",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\custom\\misc\\custom_misc_Default2.cs"
+      },
+      {
+        "stem": "custom_misc_home2",
+        "class": "custom_misc_home2",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\custom\\misc\\custom_misc_home2.cs"
+      },
+      {
+        "stem": "custom_misc_Login",
+        "class": "custom_misc_Login",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\custom\\misc\\custom_misc_Login.cs"
+      }
+    ],
+    "controller_actions": [
+      {
+        "controller": "MediaContentController",
+        "action": "ShowMediaContentThumbnail",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\MediaContentController.cs"
+      },
+      {
+        "controller": "MediaContentController",
+        "action": "GetMediaContentThumbnailAsync",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\MediaContentController.cs"
+      },
+      {
+        "controller": "MediaContentController",
+        "action": "MediaContentResultsByCourse",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\MediaContentController.cs"
+      },
+      {
+        "controller": "MediaContentController",
+        "action": "SearchingMediaContentResults",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\MediaContentController.cs"
+      },
+      {
+        "controller": "MediaContentController",
+        "action": "SearchingMediaContentResultsAsync",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\MediaContentController.cs"
+      },
+      {
+        "controller": "MessageHandlerController",
+        "action": "NotRegisteredClockWorkStudent",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\MessageHandlerController.cs"
+      },
+      {
+        "controller": "MessageHandlerController",
+        "action": "StudentWithoutAlternateFormatAccommodations",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\MessageHandlerController.cs"
+      },
+      {
+        "controller": "MessageHandlerController",
+        "action": "NotLicenseModule",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\MessageHandlerController.cs"
+      },
+      {
+        "controller": "PendingRequestsCartController",
+        "action": "SummaryWidget",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\PendingRequestsCartController.cs"
+      },
+      {
+        "controller": "PendingRequestsCartController",
+        "action": "PendingRequestsConfirmation",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\PendingRequestsCartController.cs"
+      },
+      {
+        "controller": "PendingRequestsCartController",
+        "action": "SetStudentPreferredFormat",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\PendingRequestsCartController.cs"
+      },
+      {
+        "controller": "PendingRequestsCartController",
+        "action": "UploadProofOfPurchaseById",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\PendingRequestsCartController.cs"
+      },
+      {
+        "controller": "PendingRequestsCartController",
+        "action": "RemoveFromCart",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\PendingRequestsCartController.cs"
+      },
+      {
+        "controller": "PendingRequestsCartController",
+        "action": "RemoveFromConfirmation",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\PendingRequestsCartController.cs"
+      },
+      {
+        "controller": "PendingRequestsCartController",
+        "action": "RemoveAllFromCart",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\PendingRequestsCartController.cs"
+      },
+      {
+        "controller": "PendingRequestsCartController",
+        "action": "PendingRequestsSummary",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\PendingRequestsCartController.cs"
+      },
+      {
+        "controller": "StudentFilesController",
+        "action": "DownloadFilesByContentAndFormat",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\StudentFilesController.cs"
+      },
+      {
+        "controller": "StudentFilesController",
+        "action": "DownloadFiles",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\StudentFilesController.cs"
+      },
+      {
+        "controller": "StudentRequestsController",
+        "action": "NewRequest",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\StudentRequestsController.cs"
+      },
+      {
+        "controller": "StudentRequestsController",
+        "action": "GetCoursesByTerm",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\StudentRequestsController.cs"
+      },
+      {
+        "controller": "StudentRequestsController",
+        "action": "CreateNewContent",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\StudentRequestsController.cs"
+      },
+      {
+        "controller": "StudentRequestsController",
+        "action": "GetStudentRequestListAsync",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\StudentRequestsController.cs"
+      },
+      {
+        "controller": "StudentRequestsController",
+        "action": "GetStudentRequestToolStrip",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\StudentRequestsController.cs"
+      },
+      {
+        "controller": "StudentRequestsController",
+        "action": "CancelRequestAsync",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\StudentRequestsController.cs"
+      },
+      {
+        "controller": "StudentRequestsController",
+        "action": "CancelAllRequestAsync",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\StudentRequestsController.cs"
+      },
+      {
+        "controller": "StudentRequestsController",
+        "action": "DownloadProofOfPurchase",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\StudentRequestsController.cs"
+      },
+      {
+        "controller": "StudentRequestsController",
+        "action": "UploadProofOfPurchaseByIdAsync",
+        "file": "ClockWorkWeb\\TechnoPro\\ClockWorkWeb\\Areas\\AlternateFormat\\Controllers\\StudentRequestsController.cs"
+      }
+    ]
+  },
+  "counts": {
+    "first_party_folders_scanned": 128,
+    "total_enums_found": 481,
+    "total_wcf_ops_found": 1292,
+    "total_wcf_interfaces_found": 170,
+    "total_entity_domains": 93,
+    "total_dto_domains": 83,
+    "total_pages_found": 313,
+    "total_controller_actions_found": 50
+  }
+}

@@ -1,0 +1,107 @@
+table_name,date_column,most_recent_value,row_count
+dbo.people_intake,dateadded,2022-07-13 10:14:42.313,2657
+dbo.StudentFileTasks_note,dateadded,NULL,0
+dbo.StudentFileTasks_note,datelastmodified,NULL,0
+dbo.AppointmentsLastDateModified,DateLastModified,2026-10-20 14:35:12.767,348708
+dbo.people_hide,dateadded,NULL,0
+dbo.ScreenDataAnonymous2,datemodified,NULL,0
+dbo.caching_AccommodationsModified_deprecated,lastdatemodified,NULL,0
+dbo.Screens,dateAdded,2026-04-07 07:50:42.883,42
+dbo.Screens,dateModified,2026-04-07 07:50:42.883,42
+dbo.ExamSitting,datecreated,NULL,0
+dbo.PeopleDatesAdded,dateAdded,2026-10-01 11:52:05.040,9965
+dbo.AlternativeFormat_Archive_StudentMediaRequestDetail,CreatedDateTime,NULL,0
+dbo.FileStorage_Files,DateCreated,NULL,0
+dbo.AlternativeFormat_MediaContent,DateCreated,NULL,0
+dbo.People,dateAdded,2026-10-01 11:52:03.390,7058
+dbo.Notetakers,dateAdded,NULL,0
+dbo.AlternativeFormat_MediaContentFile,DateCreated,NULL,0
+dbo.WindowsTaskJob,lastrunstartdate,NULL,0
+dbo.WindowsTaskJob,lastrunenddate,NULL,0
+dbo.FileStorage_TempFiles,DateCreated,NULL,0
+dbo.AlternativeFormat_MediaJobNote,LastModifiedDatetime,NULL,0
+dbo.TaskNotes,datelastmodified,2017-07-07 12:03:17.460,3
+dbo.ExamImportLog,ExamImportTimeStamp,NULL,0
+dbo.AlternativeFormat_StudentMediaRequest,CreatedDateTime,NULL,0
+dbo.TestsSubmitted,dateadded,NULL,0
+dbo.FormApprovalSignature,DateCreated,NULL,0
+dbo.LUCourses,dateAdded,2026-10-01 12:20:31.863,151173
+dbo.AlternativeFormat_StudentMediaRequestDetail,CreatedDateTime,NULL,0
+dbo.InventoryV2_AttachedFile,CreatedDate,2020-03-04 15:23:04.147,16
+dbo.InventoryV2_ProductSnapshot,ModifiedDate,2026-04-07 09:46:42.610,852
+dbo.FormApproval,DateCreated,NULL,0
+dbo.archive_appointments,dateAdded,2025-04-02 11:09:17.250,1642346
+dbo.imageinfoaccommodationps,datemodified,NULL,0
+dbo.EmailTemplatesArchive,timestamp,2025-07-10 13:42:06.990,206
+dbo.EmailTemplatesArchive,datecreated,2024-07-29 09:08:13.963,206
+dbo.EmailTemplatesArchive,datelastmodified,NULL,206
+dbo.AT2_lookupitem,dateadded,NULL,0
+dbo.UniqueIds,dateadded,NULL,0
+dbo.ScreenDataAnonymous,dateModified,NULL,0
+dbo.FormApprovalComment,DateCreated,NULL,0
+dbo.AppointmentsFastLoad,dateAdded,2026-10-20 14:35:12.767,254
+dbo.ServiceProviderNotes,dateadded,NULL,0
+dbo.ServiceProviderNotes,datelastmodified,NULL,0
+dbo.DateTimeInfoAccommodationPS,datemodified,2024-05-16 10:07:26.383,6215
+dbo.Courses,dateAdded,2026-10-02 04:00:32.483,202768
+dbo.NotetakerCourses,dateAdded,NULL,0
+dbo.LUCourseImportProfiles,dateLastModified,NULL,0
+dbo.EmailTemplates,datecreated,2025-10-01 14:58:34.560,61
+dbo.EmailTemplates,datelastmodified,NULL,61
+dbo.InventoryV2_Catalog,DateCreated,2022-12-30 11:00:20.037,2
+dbo.AT2_item,dateadded,NULL,0
+dbo.MainInfoPsArchive2,TimeStamp,2026-10-08 12:31:48.250,129664
+dbo.CalendarSync_ExternalAppointmentInfo,LastModifiedDate,NULL,0
+dbo.CalendarSync_ExternalAppointmentInfo,CreationDatetime,NULL,0
+dbo.CalendarSync_ExternalAppointmentInfo,Timestamp,NULL,0
+HangFire.Job,CreatedAt,2026-11-04 11:00:02.733,32
+dbo.OtherInfoPsArchive2,TimeStamp,2026-10-02 04:00:25.647,212452
+HangFire.State,CreatedAt,2026-11-04 11:00:36.357,96
+dbo.ExamsFastLoad,lastmodified,NULL,0
+dbo.ExamsFastLoad,testpickedupdate,NULL,0
+dbo.AT2_quote,dateadded,NULL,0
+dbo.DateTimeInfoPsArchive2,TimeStamp,2026-11-04 04:00:26.877,6333745
+dbo.ImageInfoPsArchive2,TimeStamp,2021-05-21 13:43:35.777,6048
+dbo.ImageInfoPS,LastUpdated,2021-05-21 13:43:35.777,5769
+dbo.Exams,lastmodified,2025-12-28 12:20:13.507,26235
+dbo.Exams,testpickedupdate,2024-05-17 00:00:00.000,26235
+dbo.ScreenData,dateModified,2026-06-09 08:33:31.573,75013
+dbo.AT2_quoteitem,dateadded,NULL,0
+dbo.AccommodationsTest,datemodified,2025-12-28 12:20:13.803,225755
+dbo.SearchInfo,DateCreated,2026-10-28 16:35:47.757,243
+dbo.SearchInfo,DateLastModified,2026-10-30 13:56:08.057,243
+dbo.lucourseemails,datetimelastupdate,NULL,0
+dbo.AppointmentsModifiedDates,dateModified,2025-04-12 19:42:02.043,1231830
+dbo.notetaking2_notetakerspeople,dateadded,NULL,0
+dbo.Survey,datecreated,NULL,0
+dbo.Survey,datelastmodified,NULL,0
+dbo.NotetakerDocument,dateCreated,NULL,0
+dbo.AppointmentCoursesFastLoad,testpickedupdate,NULL,0
+dbo.AT2_lookupitemgroup,dateadded,NULL,0
+dbo.PeopleLastAddition,dateadded,2026-10-01 11:52:03.397,1
+dbo.WaitingList,dateadded,NULL,0
+dbo.AppointmentMappingsClockWorkOutlook,ClockWorkLastModifiedDate,2020-09-29 16:16:17.000,83236
+dbo.AppointmentMappingsClockWorkOutlook,OutlookLastModifiedDate,2020-09-29 16:15:58.000,83236
+dbo.lucoursealternatecontact,datecreated,2015-06-01 12:44:25.350,1
+dbo.MainInfoAccommodationPS,datemodified,2026-10-20 14:34:54.017,294419
+dbo.TempFiles,DateCreated,NULL,0
+dbo.StudentFileTasks_task,dateadded,NULL,0
+dbo.StudentFileTasks_task,datelastmodified,NULL,0
+dbo.Tasks,DateLastModified,2017-07-07 12:03:17.360,41
+dbo.AppointmentNotesArchive,datemodified,2025-04-12 19:41:55.980,311
+dbo.UserFile,CreatedDate,NULL,0
+dbo.UserFile,LastModifiedDate,NULL,0
+dbo.AppointmentCourses,testpickedupdate,NULL,70850
+dbo.OtherInfoPsFileUpload,LastUpdated,2024-03-25 13:04:57.310,1
+dbo.CacheByUser,timestamp,2026-10-30 14:47:51.740,3531
+dbo.ClockWorkServerJob_JobInfo,LastRunStartDatetime,2026-11-04 04:00:02.900,10
+dbo.ClockWorkServerJob_JobInfo,LastRunEndDatetime,2026-11-04 04:00:36.340,10
+dbo.AppointmentMappingsClockWorkOutlook_Archive,ClockWorkLastModifiedDate,2020-09-29 16:16:17.000,2036750
+dbo.AppointmentMappingsClockWorkOutlook_Archive,OutlookLastModifiedDate,2020-09-29 16:10:31.000,2036750
+dbo.AppointmentMappingsClockWorkOutlook_Archive,ModifiedDate,2020-09-29 16:16:18.033,2036750
+dbo.Appointments,dateAdded,2026-10-20 14:35:12.767,323687
+dbo.peopleremoved,dateadded,NULL,0
+dbo.OnlineForm,datecreated,2025-12-28 13:10:33.467,7
+dbo.OnlineForm,datelastmodified,2025-12-28 13:10:38.887,7
+dbo.OtherInfoAccommodationPS,datemodified,2026-10-20 14:34:54.043,4304
+dbo.InventoryV2_ReservationGroup,CreationDatetime,2026-03-26 09:15:11.580,1

@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ApplicationPathAlreadyExists" xml:space="preserve">
+    <value>The specified path already exists.</value>
+  </data>
+  <data name="ApplicationPathCannotContainChars" xml:space="preserve">
+    <value>The application path cannot contain the following characters: {0}.</value>
+  </data>
+  <data name="ApplicationPathLengthValidation" xml:space="preserve">
+    <value>The application path cannot be empty.</value>
+  </data>
+  <data name="ApplicationPoolNameCannotContainChars" xml:space="preserve">
+    <value>The application pool name cannot contain the following characters: {0}.</value>
+  </data>
+  <data name="ApplicationPoolNameLengthValidation" xml:space="preserve">
+    <value>The application pool name must be between 1 and 64 characters.</value>
+  </data>
+  <data name="BindingInvalidCertificateError" xml:space="preserve">
+    <value>the "https" binding cannot be null.</value>
+  </data>
+  <data name="BindingInvalidHttpsBinding" xml:space="preserve">
+    <value>The specified HTTPS binding is invalid.</value>
+  </data>
+  <data name="CertificateNotSpecified" xml:space="preserve">
+    <value>The certificate has not been specified.</value>
+  </data>
+  <data name="ConfigurationReadOnly" xml:space="preserve">
+    <value>The configuration system is read only.</value>
+  </data>
+  <data name="ConstructorNotFound" xml:space="preserve">
+    <value>Parameterless constructor not found.</value>
+  </data>
+  <data name="InvalidElementConfigurationObject" xml:space="preserve">
+    <value>The provided element was acquired with a different configuration instance.</value>
+  </data>
+  <data name="InvalidType" xml:space="preserve">
+    <value>The type '{0}' is invalid.</value>
+  </data>
+  <data name="ObjectHasBeenCommited" xml:space="preserve">
+    <value>The configuration object is read only, because it has been committed by a call to ServerManager.CommitChanges(). If write access is required, use ServerManager to get a new reference.</value>
+  </data>
+  <data name="RemoteNotSupported" xml:space="preserve">
+    <value>The specified operation is not supported when a server name is specified.</value>
+  </data>
+  <data name="SiteNameCannotContainChars" xml:space="preserve">
+    <value>The site name cannot contain the following characters: {0}.</value>
+  </data>
+  <data name="SiteNameLengthValidation" xml:space="preserve">
+    <value>The site name cannot be empty.</value>
+  </data>
+  <data name="UIntArgumentOutOfRange" xml:space="preserve">
+    <value>The value for the '{0}' property must be between {1} and {2}, inclusive.</value>
+  </data>
+  <data name="UnableToStartAppPoolWasNotStarted" xml:space="preserve">
+    <value>Application pools cannot be started unless the Windows Activation Service (WAS) is running.</value>
+  </data>
+  <data name="UnableToStartW3svcNotStarted" xml:space="preserve">
+    <value>The World Wide Web Publishing Service (W3SVC) is stopped. Web sites cannot be started unless the World Wide Web Publishing Service (W3SVC) is running.</value>
+  </data>
+  <data name="UnableToStartWasNotStarted" xml:space="preserve">
+    <value>Web sites and application pools cannot be started unless both the Windows Activation Service (WAS) and the World Wide Web Publishing Service (W3SVC) are running.  Both services are stopped.</value>
+  </data>
+  <data name="VirtualDirectoryPathCannotContainChars" xml:space="preserve">
+    <value>The virtual directory path cannot contain the following characters: {0}.</value>
+  </data>
+  <data name="VirtualDirectoryPathLengthValidation" xml:space="preserve">
+    <value>The virtual directory path cannot be empty.</value>
+  </data>
+  <data name="WebSiteCannotStartBecausePortUsed" xml:space="preserve">
+    <value>This Web site cannot be started.  Another Web site may be using the same port.</value>
+  </data>
+</root>

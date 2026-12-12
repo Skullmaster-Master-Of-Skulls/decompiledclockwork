@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90440436-06EE-4ED4-9324-760046A2B144}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Microsoft.Owin.Host.SystemWeb</RootNamespace>
+    <AssemblyName>Microsoft.Owin.Host.SystemWeb</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CallContextAsyncResult.cs" />
+    <Compile Include="CallEnvironment\AspNetDictionary.cs" />
+    <Compile Include="CallEnvironment\NilDictionary.cs" />
+    <Compile Include="CallEnvironment\TraceTextWriter.cs" />
+    <Compile Include="CallHeaders\AspNetRequestHeaders.cs" />
+    <Compile Include="CallHeaders\AspNetResponseHeaders.cs" />
+    <Compile Include="CallHeaders\SendingHeadersEvent.cs" />
+    <Compile Include="CallStreams\DelegatingStream.cs" />
+    <Compile Include="CallStreams\InputStream.cs" />
+    <Compile Include="CallStreams\OutputStream.cs" />
+    <Compile Include="Constants.cs" />
+    <Compile Include="DataProtection\MachineKeyDataProtectionProvider.cs" />
+    <Compile Include="DataProtection\MachineKeyDataProtector.cs" />
+    <Compile Include="DisconnectWatcher.cs" />
+    <Compile Include="HttpContextItemKeys.cs" />
+    <Compile Include="Infrastructure\DefaultTrace.cs" />
+    <Compile Include="Infrastructure\DefaultTraceFactory.cs" />
+    <Compile Include="Infrastructure\ErrorState.cs" />
+    <Compile Include="Infrastructure\ITrace.cs" />
+    <Compile Include="Infrastructure\ITraceFactory.cs" />
+    <Compile Include="Infrastructure\ReferencedAssembliesWrapper.cs" />
+    <Compile Include="Infrastructure\TraceExtensions.cs" />
+    <Compile Include="Infrastructure\TraceFactory.cs" />
+    <Compile Include="IntegratedPipeline\IntegratedPipelineBlueprint.cs" />
+    <Compile Include="IntegratedPipeline\IntegratedPipelineBlueprintStage.cs" />
+    <Compile Include="IntegratedPipeline\IntegratedPipelineContext.cs" />
+    <Compile Include="IntegratedPipeline\IntegratedPipelineContextStage.cs" />
+    <Compile Include="IntegratedPipeline\StageAsyncResult.cs" />
+    <Compile Include="OwinAppContext.cs" />
+    <Compile Include="OwinApplication.cs" />
+    <Compile Include="OwinBuilder.cs" />
+    <Compile Include="OwinCallContext.cs" />
+    <Compile Include="OwinHttpHandler.cs" />
+    <Compile Include="OwinHttpModule.cs" />
+    <Compile Include="OwinRoute.cs" />
+    <Compile Include="OwinRouteHandler.cs" />
+    <Compile Include="Owin\Loader\Constants.cs" />
+    <Compile Include="Owin\Loader\DefaultLoader.cs" />
+    <Compile Include="Owin\Loader\NullLoader.cs" />
+    <Compile Include="PreApplicationStart.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Resources.Designer.cs">
+      <DependentUpon>Resources.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="SharedResourceNamespace\Microsoft.Owin.Host.SystemWeb.App_Packages.Owin.Loader.Loade.cs">
+      <DependentUpon>Microsoft.Owin.Host.SystemWeb.App_Packages.Owin.Loader.Loade.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="ShutdownDetector.cs" />
+    <Compile Include="SystemWebChunkingCookieManager.cs" />
+    <Compile Include="SystemWebCookieManager.cs" />
+    <Compile Include="System\Collections\Generic\DictionaryExtensions.cs" />
+    <Compile Include="System\Web\HttpContextBaseExtensions.cs" />
+    <Compile Include="System\Web\HttpContextExtensions.cs" />
+    <Compile Include="System\Web\Routing\RouteCollectionExtensions.cs" />
+    <Compile Include="UnsafeIISMethods.cs" />
+    <Compile Include="Utils.cs" />
+    <Compile Include="WebSockets\OwinWebSocketWrapper.cs" />
+    <Compile Include="WebSockets\WebSocketConstants.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SharedResourceNamespace\Microsoft.Owin.Host.SystemWeb.App_Packages.Owin.Loader.Loade.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Microsoft.Owin.Host.SystemWeb.App_Packages.Owin.Loader.Loade.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Microsoft.Owin\Microsoft.Owin.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B143}</Project>
+      <Name>Microsoft.Owin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Owin\Owin.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B15A}</Project>
+      <Name>Owin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.2\System.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A4}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Configuration\System.Configuration.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B19C}</Project>
+      <Name>System.Configuration</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web\System.Web.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B19A}</Project>
+      <Name>System.Web</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

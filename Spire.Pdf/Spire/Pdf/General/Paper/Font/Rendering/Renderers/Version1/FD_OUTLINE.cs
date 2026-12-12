@@ -1,0 +1,23 @@
+﻿using System;
+
+namespace Spire.Pdf.General.Paper.Font.Rendering.Renderers.Version1
+{
+	// Token: 0x02000E67 RID: 3687
+	internal enum FD_OUTLINE
+	{
+		// Token: 0x040059C1 RID: 22977
+		FD_OUTLINE_NONE,
+		// Token: 0x040059C2 RID: 22978
+		FD_OUTLINE_OWNER,
+		// Token: 0x040059C3 RID: 22979
+		FD_OUTLINE_EVEN_ODD_FILL,
+		// Token: 0x040059C4 RID: 22980
+		FD_OUTLINE_REVERSE_FILL = 4,
+		// Token: 0x040059C5 RID: 22981
+		FD_OUTLINE_IGNORE_DROPOUTS = 8,
+		// Token: 0x040059C6 RID: 22982
+		FD_OUTLINE_HIGH_PRECISION = 256,
+		// Token: 0x040059C7 RID: 22983
+		FD_OUTLINE_SINGLE_PASS = 512
+	}
+}

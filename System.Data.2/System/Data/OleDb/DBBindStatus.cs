@@ -1,0 +1,23 @@
+﻿using System;
+
+namespace System.Data.OleDb
+{
+	// Token: 0x02000265 RID: 613
+	internal enum DBBindStatus
+	{
+		// Token: 0x040017B9 RID: 6073
+		OK,
+		// Token: 0x040017BA RID: 6074
+		BADORDINAL,
+		// Token: 0x040017BB RID: 6075
+		UNSUPPORTEDCONVERSION,
+		// Token: 0x040017BC RID: 6076
+		BADBINDINFO,
+		// Token: 0x040017BD RID: 6077
+		BADSTORAGEFLAGS,
+		// Token: 0x040017BE RID: 6078
+		NOINTERFACE,
+		// Token: 0x040017BF RID: 6079
+		MULTIPLESTORAGE
+	}
+}

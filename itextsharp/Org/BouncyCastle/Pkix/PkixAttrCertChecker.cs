@@ -1,0 +1,53 @@
+﻿using System;
+using System.Collections;
+using Org.BouncyCastle.Utilities.Collections;
+using Org.BouncyCastle.X509;
+
+namespace Org.BouncyCastle.Pkix
+{
+	// Token: 0x0200033F RID: 831
+	public abstract class PkixAttrCertChecker
+	{
+		/// Returns an immutable <code>Set</code> of X.509 attribute certificate
+		/// extensions that this <code>PkixAttrCertChecker</code> supports or
+		/// <code>null</code> if no extensions are supported.
+		/// <p>
+		/// Each element of the set is a <code>String</code> representing the
+		/// Object Identifier (OID) of the X.509 extension that is supported.
+		/// </p>
+		/// <p>
+		/// All X.509 attribute certificate extensions that a
+		/// <code>PkixAttrCertChecker</code> might possibly be able to process
+		/// should be included in the set.
+		/// </p>
+		///
+		/// @return an immutable <code>Set</code> of X.509 extension OIDs (in
+		///         <code>String</code> format) supported by this
+		///         <code>PkixAttrCertChecker</code>, or <code>null</code> if no
+		///         extensions are supported
+		// Token: 0x06001E0F RID: 7695
+		public abstract ISet GetSupportedExtensions();
+
+		/// Performs checks on the specified attribute certificate. Every handled
+		/// extension is rmeoved from the <code>unresolvedCritExts</code>
+		/// collection.
+		///
+		/// @param attrCert The attribute certificate to be checked.
+		/// @param certPath The certificate path which belongs to the attribute
+		///            certificate issuer public key certificate.
+		/// @param holderCertPath The certificate path which belongs to the holder
+		///            certificate.
+		/// @param unresolvedCritExts a <code>Collection</code> of OID strings
+		///            representing the current set of unresolved critical extensions
+		/// @throws CertPathValidatorException if the specified attribute certificate
+		///             does not pass the check.
+		// Token: 0x06001E10 RID: 7696
+		public abstract void Check(IX509AttributeCertificate attrCert, PkixCertPath certPath, PkixCertPath holderCertPath, ICollection unresolvedCritExts);
+
+		/// Returns a clone of this object.
+		///
+		/// @return a copy of this <code>PkixAttrCertChecker</code>
+		// Token: 0x06001E11 RID: 7697
+		public abstract PkixAttrCertChecker Clone();
+	}
+}

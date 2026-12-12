@@ -1,0 +1,472 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90440436-06EE-4ED4-9324-760046A2B12D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Hangfire.Core</RootNamespace>
+    <AssemblyName>Hangfire.Core</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CronExpressionDescriptor\CasingTypeEnum.cs" />
+    <Compile Include="CronExpressionDescriptor\DescriptionTypeEnum.cs" />
+    <Compile Include="CronExpressionDescriptor\ExpressionDescriptor.cs" />
+    <Compile Include="CronExpressionDescriptor\ExpressionParser.cs" />
+    <Compile Include="CronExpressionDescriptor\Options.cs" />
+    <Compile Include="CronExpressionDescriptor\Resources.Designer.cs">
+      <DependentUpon>Resources.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Hangfire\Annotations\BaseTypeRequiredAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\CanBeNullAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\CannotApplyEqualityOperatorAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\ContractAnnotationAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\HtmlAttributeValueAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\HtmlElementAttributesAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\ImplicitUseKindFlags.cs" />
+    <Compile Include="Hangfire\Annotations\ImplicitUseTargetFlags.cs" />
+    <Compile Include="Hangfire\Annotations\InstantHandleAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\InvokerParameterNameAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\LocalizationRequiredAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\MeansImplicitUseAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\Annotations\NotifyPropertyChangedInvocatorAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\NotNullAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\PublicAPIAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\PureAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\StringFormatMethodAttribute.cs" />
+    <Compile Include="Hangfire\Annotations\UsedImplicitlyAttribute.cs" />
+    <Compile Include="Hangfire\AppBuilderExtensions.cs" />
+    <Compile Include="Hangfire\AttemptsExceededAction.cs" />
+    <Compile Include="Hangfire\AutomaticRetryAttribute.cs" />
+    <Compile Include="Hangfire\BackgroundJob.cs" />
+    <Compile Include="Hangfire\BackgroundJobClient.cs" />
+    <Compile Include="Hangfire\BackgroundJobClientException.cs" />
+    <Compile Include="Hangfire\BackgroundJobClientExtensions.cs" />
+    <Compile Include="Hangfire\BackgroundJobServer.cs" />
+    <Compile Include="Hangfire\BackgroundJobServerOptions.cs" />
+    <Compile Include="Hangfire\BootstrapperConfiguration.cs" />
+    <Compile Include="Hangfire\BootstrapperConfigurationExtensions.cs" />
+    <Compile Include="Hangfire\CaptureCultureAttribute.cs" />
+    <Compile Include="Hangfire\Client\BackgroundJobFactory.cs" />
+    <Compile Include="Hangfire\Client\ClientExceptionContext.cs" />
+    <Compile Include="Hangfire\Client\CoreBackgroundJobFactory.cs" />
+    <Compile Include="Hangfire\Client\CreateContext.cs" />
+    <Compile Include="Hangfire\Client\CreatedContext.cs" />
+    <Compile Include="Hangfire\Client\CreateJobFailedException.cs" />
+    <Compile Include="Hangfire\Client\CreatingContext.cs" />
+    <Compile Include="Hangfire\Client\IBackgroundJobFactory.cs" />
+    <Compile Include="Hangfire\Client\IClientExceptionFilter.cs" />
+    <Compile Include="Hangfire\Client\IClientFilter.cs" />
+    <Compile Include="Hangfire\Client\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\Common\CachedExpressionCompiler.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\BinaryExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\CachedExpressionCompiler.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\ConditionalExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\ConstantExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\DefaultExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\ExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\ExpressionFingerprintChain.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\FingerprintingExpressionVisitor.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\HashCodeCombiner.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\Hoisted.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\HoistingExpressionVisitor.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\IndexExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\LambdaExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\MemberExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\MethodCallExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\ParameterExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\TypeBinaryExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\ExpressionUtil\UnaryExpressionFingerprint.cs" />
+    <Compile Include="Hangfire\Common\IJobFilter.cs" />
+    <Compile Include="Hangfire\Common\IJobFilterProvider.cs" />
+    <Compile Include="Hangfire\Common\Job.cs" />
+    <Compile Include="Hangfire\Common\JobFilter.cs" />
+    <Compile Include="Hangfire\Common\JobFilterAttribute.cs" />
+    <Compile Include="Hangfire\Common\JobFilterAttributeFilterProvider.cs" />
+    <Compile Include="Hangfire\Common\JobFilterCollection.cs" />
+    <Compile Include="Hangfire\Common\JobFilterInfo.cs" />
+    <Compile Include="Hangfire\Common\JobFilterProviderCollection.cs" />
+    <Compile Include="Hangfire\Common\JobFilterProviders.cs" />
+    <Compile Include="Hangfire\Common\JobFilterScope.cs" />
+    <Compile Include="Hangfire\Common\JobHelper.cs" />
+    <Compile Include="Hangfire\Common\JobLoadException.cs" />
+    <Compile Include="Hangfire\Common\MethodInfoExtensions.cs" />
+    <Compile Include="Hangfire\Common\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\Common\ReflectedAttributeCache.cs" />
+    <Compile Include="Hangfire\Common\TypeExtensions.cs" />
+    <Compile Include="Hangfire\ContinuationsSupportAttribute.cs" />
+    <Compile Include="Hangfire\Cron.cs" />
+    <Compile Include="Hangfire\DashboardOptions.cs" />
+    <Compile Include="Hangfire\Dashboard\BatchCommandDispatcher.cs" />
+    <Compile Include="Hangfire\Dashboard\CombinedResourceDispatcher.cs" />
+    <Compile Include="Hangfire\Dashboard\CommandDispatcher.cs" />
+    <Compile Include="Hangfire\Dashboard\DashboardContext.cs" />
+    <Compile Include="Hangfire\Dashboard\DashboardMetric.cs" />
+    <Compile Include="Hangfire\Dashboard\DashboardMetrics.cs" />
+    <Compile Include="Hangfire\Dashboard\DashboardMiddleware.cs" />
+    <Compile Include="Hangfire\Dashboard\DashboardOwinExtensions.cs" />
+    <Compile Include="Hangfire\Dashboard\DashboardRequest.cs" />
+    <Compile Include="Hangfire\Dashboard\DashboardResponse.cs" />
+    <Compile Include="Hangfire\Dashboard\DashboardRoutes.cs" />
+    <Compile Include="Hangfire\Dashboard\EmbeddedResourceDispatcher.cs" />
+    <Compile Include="Hangfire\Dashboard\HtmlHelper.cs" />
+    <Compile Include="Hangfire\Dashboard\IAuthorizationFilter.cs" />
+    <Compile Include="Hangfire\Dashboard\IDashboardAuthorizationFilter.cs" />
+    <Compile Include="Hangfire\Dashboard\IDashboardDispatcher.cs" />
+    <Compile Include="Hangfire\Dashboard\IRequestDispatcher.cs" />
+    <Compile Include="Hangfire\Dashboard\JobHistoryRenderer.cs" />
+    <Compile Include="Hangfire\Dashboard\JobMethodCallRenderer.cs" />
+    <Compile Include="Hangfire\Dashboard\JobsSidebarMenu.cs" />
+    <Compile Include="Hangfire\Dashboard\JsonStats.cs" />
+    <Compile Include="Hangfire\Dashboard\LocalRequestsOnlyAuthorizationFilter.cs" />
+    <Compile Include="Hangfire\Dashboard\MenuItem.cs" />
+    <Compile Include="Hangfire\Dashboard\Metric.cs" />
+    <Compile Include="Hangfire\Dashboard\MetricStyle.cs" />
+    <Compile Include="Hangfire\Dashboard\MetricStyleExtensions.cs" />
+    <Compile Include="Hangfire\Dashboard\MiddlewareExtensions.cs" />
+    <Compile Include="Hangfire\Dashboard\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\Dashboard\NavigationMenu.cs" />
+    <Compile Include="Hangfire\Dashboard\NonEscapedString.cs" />
+    <Compile Include="Hangfire\Dashboard\OwinDashboardContext.cs" />
+    <Compile Include="Hangfire\Dashboard\OwinDashboardContextExtensions.cs" />
+    <Compile Include="Hangfire\Dashboard\OwinDashboardRequest.cs" />
+    <Compile Include="Hangfire\Dashboard\OwinDashboardResponse.cs" />
+    <Compile Include="Hangfire\Dashboard\OwinRequestExtensions.cs" />
+    <Compile Include="Hangfire\Dashboard\Pager.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\AwaitingJobsPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\BlockMetric.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\Breadcrumbs.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\DeletedJobsPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\EnqueuedJobsPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\FailedJobsPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\FetchedJobsPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\HomePage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\InlineMetric.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\JobDetailsPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\LayoutPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\Navigation.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\Paginator.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\PerPageSelector.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\ProcessingJobsPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\QueuesPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\RecurringJobsPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\RetriesPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\ScheduledJobsPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\ServersPage.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\SidebarMenu.cs" />
+    <Compile Include="Hangfire\Dashboard\Pages\SucceededJobs.cs" />
+    <Compile Include="Hangfire\Dashboard\RazorPage.cs" />
+    <Compile Include="Hangfire\Dashboard\RazorPageDispatcher.cs" />
+    <Compile Include="Hangfire\Dashboard\RequestDispatcherContext.cs" />
+    <Compile Include="Hangfire\Dashboard\RequestDispatcherWrapper.cs" />
+    <Compile Include="Hangfire\Dashboard\Resources\Hangfire.Dashboard.Content.resx.Strings.Designer.cs">
+      <DependentUpon>Hangfire.Dashboard.Content.resx.Strings.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Hangfire\Dashboard\RouteCollection.cs" />
+    <Compile Include="Hangfire\Dashboard\RouteCollectionExtensions.cs" />
+    <Compile Include="Hangfire\Dashboard\TypeCode.cs" />
+    <Compile Include="Hangfire\Dashboard\TypeExtensionMethods.cs" />
+    <Compile Include="Hangfire\Dashboard\UrlHelper.cs" />
+    <Compile Include="Hangfire\DisableConcurrentExecutionAttribute.cs" />
+    <Compile Include="Hangfire\GlobalConfiguration.cs" />
+    <Compile Include="Hangfire\GlobalConfigurationExtensions.cs" />
+    <Compile Include="Hangfire\GlobalJobFilters.cs" />
+    <Compile Include="Hangfire\GlobalStateHandlers.cs" />
+    <Compile Include="Hangfire\IBackgroundJobClient.cs" />
+    <Compile Include="Hangfire\IBootstrapperConfiguration.cs" />
+    <Compile Include="Hangfire\IGlobalConfiguration.2.cs" />
+    <Compile Include="Hangfire\IGlobalConfiguration.cs" />
+    <Compile Include="Hangfire\IJobCancellationToken.cs" />
+    <Compile Include="Hangfire\IRecurringJobManager.cs" />
+    <Compile Include="Hangfire\IStackTraceFormatter.cs" />
+    <Compile Include="Hangfire\JobActivator.cs" />
+    <Compile Include="Hangfire\JobActivatorContext.cs" />
+    <Compile Include="Hangfire\JobActivatorScope.cs" />
+    <Compile Include="Hangfire\JobCancellationToken.cs" />
+    <Compile Include="Hangfire\JobContinuationOptions.cs" />
+    <Compile Include="Hangfire\JobStorage.cs" />
+    <Compile Include="Hangfire\LatencyTimeoutAttribute.cs" />
+    <Compile Include="Hangfire\Logging\ILog.cs" />
+    <Compile Include="Hangfire\Logging\ILogProvider.cs" />
+    <Compile Include="Hangfire\Logging\LogExtensions.cs" />
+    <Compile Include="Hangfire\Logging\LoggerExecutionWrapper.cs" />
+    <Compile Include="Hangfire\Logging\LogLevel.cs" />
+    <Compile Include="Hangfire\Logging\LogProvider.cs" />
+    <Compile Include="Hangfire\Logging\LogProviders\ColouredConsoleLogProvider.cs" />
+    <Compile Include="Hangfire\Logging\LogProviders\ElmahLogProvider.cs" />
+    <Compile Include="Hangfire\Logging\LogProviders\EntLibLogProvider.cs" />
+    <Compile Include="Hangfire\Logging\LogProviders\Log4NetLogProvider.cs" />
+    <Compile Include="Hangfire\Logging\LogProviders\LoupeLogProvider.cs" />
+    <Compile Include="Hangfire\Logging\LogProviders\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\Logging\LogProviders\NLogLogProvider.cs" />
+    <Compile Include="Hangfire\Logging\LogProviders\SerilogLogProvider.cs" />
+    <Compile Include="Hangfire\Logging\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\Logging\NamespaceGroupDoc.cs" />
+    <Compile Include="Hangfire\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\OwinBootstrapper.cs" />
+    <Compile Include="Hangfire\QueueAttribute.cs" />
+    <Compile Include="Hangfire\RecurringJob.cs" />
+    <Compile Include="Hangfire\RecurringJobManager.cs" />
+    <Compile Include="Hangfire\RecurringJobManagerExtensions.cs" />
+    <Compile Include="Hangfire\RecurringJobOptions.cs" />
+    <Compile Include="Hangfire\Server\AutomaticRetryProcess.cs" />
+    <Compile Include="Hangfire\Server\BackgroundJobPerformer.cs" />
+    <Compile Include="Hangfire\Server\BackgroundProcessContext.cs" />
+    <Compile Include="Hangfire\Server\BackgroundProcessingServer.cs" />
+    <Compile Include="Hangfire\Server\BackgroundProcessingServerOptions.cs" />
+    <Compile Include="Hangfire\Server\CoreBackgroundJobPerformer.cs" />
+    <Compile Include="Hangfire\Server\DelayedJobScheduler.cs" />
+    <Compile Include="Hangfire\Server\EveryMinuteThrottler.cs" />
+    <Compile Include="Hangfire\Server\IBackgroundJobPerformer.cs" />
+    <Compile Include="Hangfire\Server\IBackgroundProcess.cs" />
+    <Compile Include="Hangfire\Server\IBackgroundProcessWrapper.cs" />
+    <Compile Include="Hangfire\Server\InfiniteLoopProcess.cs" />
+    <Compile Include="Hangfire\Server\IScheduleInstant.cs" />
+    <Compile Include="Hangfire\Server\IServerComponent.cs" />
+    <Compile Include="Hangfire\Server\IServerExceptionFilter.cs" />
+    <Compile Include="Hangfire\Server\IServerFilter.cs" />
+    <Compile Include="Hangfire\Server\IServerProcess.cs" />
+    <Compile Include="Hangfire\Server\IThrottler.cs" />
+    <Compile Include="Hangfire\Server\JobAbortedException.cs" />
+    <Compile Include="Hangfire\Server\JobPerformanceException.cs" />
+    <Compile Include="Hangfire\Server\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\Server\PerformContext.cs" />
+    <Compile Include="Hangfire\Server\PerformedContext.cs" />
+    <Compile Include="Hangfire\Server\PerformingContext.cs" />
+    <Compile Include="Hangfire\Server\RecurringJobScheduler.cs" />
+    <Compile Include="Hangfire\Server\ScheduleInstant.cs" />
+    <Compile Include="Hangfire\Server\ServerContext.cs" />
+    <Compile Include="Hangfire\Server\ServerExceptionContext.cs" />
+    <Compile Include="Hangfire\Server\ServerHeartbeat.cs" />
+    <Compile Include="Hangfire\Server\ServerJobCancellationToken.cs" />
+    <Compile Include="Hangfire\Server\ServerOwinExtensions.cs" />
+    <Compile Include="Hangfire\Server\ServerProcessExtensions.cs" />
+    <Compile Include="Hangfire\Server\ServerWatchdog.cs" />
+    <Compile Include="Hangfire\Server\ServerWatchdogOptions.cs" />
+    <Compile Include="Hangfire\Server\Worker.cs" />
+    <Compile Include="Hangfire\StackTraceFormatter.cs" />
+    <Compile Include="Hangfire\StackTraceHtmlFragments.cs" />
+    <Compile Include="Hangfire\StackTraceParser.cs" />
+    <Compile Include="Hangfire\States\ApplyStateContext.cs" />
+    <Compile Include="Hangfire\States\AwaitingState.cs" />
+    <Compile Include="Hangfire\States\BackgroundJobStateChanger.cs" />
+    <Compile Include="Hangfire\States\CoreStateMachine.cs" />
+    <Compile Include="Hangfire\States\DeletedState.cs" />
+    <Compile Include="Hangfire\States\ElectStateContext.cs" />
+    <Compile Include="Hangfire\States\EnqueuedState.cs" />
+    <Compile Include="Hangfire\States\FailedState.cs" />
+    <Compile Include="Hangfire\States\IApplyStateFilter.cs" />
+    <Compile Include="Hangfire\States\IBackgroundJobStateChanger.cs" />
+    <Compile Include="Hangfire\States\IElectStateFilter.cs" />
+    <Compile Include="Hangfire\States\IState.cs" />
+    <Compile Include="Hangfire\States\IStateHandler.cs" />
+    <Compile Include="Hangfire\States\IStateMachine.cs" />
+    <Compile Include="Hangfire\States\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\States\ProcessingState.cs" />
+    <Compile Include="Hangfire\States\ScheduledState.cs" />
+    <Compile Include="Hangfire\States\StateChangeContext.cs" />
+    <Compile Include="Hangfire\States\StateContext.cs" />
+    <Compile Include="Hangfire\States\StateHandlerCollection.cs" />
+    <Compile Include="Hangfire\States\StateMachine.cs" />
+    <Compile Include="Hangfire\States\SucceededState.cs" />
+    <Compile Include="Hangfire\StatisticsHistoryAttribute.cs" />
+    <Compile Include="Hangfire\Storage\DistributedLockTimeoutException.cs" />
+    <Compile Include="Hangfire\Storage\IFetchedJob.cs" />
+    <Compile Include="Hangfire\Storage\IMonitoringApi.cs" />
+    <Compile Include="Hangfire\Storage\InvocationData.cs" />
+    <Compile Include="Hangfire\Storage\IStorageConnection.cs" />
+    <Compile Include="Hangfire\Storage\IWriteOnlyTransaction.cs" />
+    <Compile Include="Hangfire\Storage\JobData.cs" />
+    <Compile Include="Hangfire\Storage\JobStorageConnection.cs" />
+    <Compile Include="Hangfire\Storage\JobStorageTransaction.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\DeletedJobDto.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\EnqueuedJobDto.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\FailedJobDto.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\FetchedJobDto.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\JobDetailsDto.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\JobList.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\ProcessingJobDto.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\QueueWithTopEnqueuedJobsDto.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\ScheduledJobDto.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\ServerDto.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\StateHistoryDto.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\StatisticsDto.cs" />
+    <Compile Include="Hangfire\Storage\Monitoring\SucceededJobDto.cs" />
+    <Compile Include="Hangfire\Storage\NamespaceDoc.cs" />
+    <Compile Include="Hangfire\Storage\NamespaceGroupDoc.cs" />
+    <Compile Include="Hangfire\Storage\RecurringJobDto.cs" />
+    <Compile Include="Hangfire\Storage\StateData.cs" />
+    <Compile Include="Hangfire\Storage\StorageConnectionExtensions.cs" />
+    <Compile Include="Microsoft\Owin\BuilderProperties\Address.cs" />
+    <Compile Include="Microsoft\Owin\BuilderProperties\AddressCollection.cs" />
+    <Compile Include="Microsoft\Owin\BuilderProperties\AppProperties.cs" />
+    <Compile Include="Microsoft\Owin\BuilderProperties\Capabilities.cs" />
+    <Compile Include="Microsoft\Owin\Builder\AppBuilder.cs" />
+    <Compile Include="Microsoft\Owin\Builder\AppBuilderExtensions.cs" />
+    <Compile Include="Microsoft\Owin\Builder\Constants.cs" />
+    <Compile Include="Microsoft\Owin\Builder\NotFound.cs" />
+    <Compile Include="Microsoft\Owin\CookieOptions.cs" />
+    <Compile Include="Microsoft\Owin\Extensions\IntegratedPipelineExtensions.cs" />
+    <Compile Include="Microsoft\Owin\Extensions\UseHandlerMiddleware.cs" />
+    <Compile Include="Microsoft\Owin\FormCollection.cs" />
+    <Compile Include="Microsoft\Owin\HeaderDictionary.cs" />
+    <Compile Include="Microsoft\Owin\Helpers\WebHelpers.cs" />
+    <Compile Include="Microsoft\Owin\HostString.cs" />
+    <Compile Include="Microsoft\Owin\IFormCollection.cs" />
+    <Compile Include="Microsoft\Owin\IHeaderDictionary.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\AppFuncTransition.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\ChunkingCookieManager.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\Constants.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\HeaderSegment.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\HeaderSegmentCollection.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\ICookieManager.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\ISystemClock.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\OwinHelpers.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\OwinMiddlewareTransition.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\SignatureConversions.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\StringSegment.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\SystemClock.cs" />
+    <Compile Include="Microsoft\Owin\Infrastructure\WebUtilities.cs" />
+    <Compile Include="Microsoft\Owin\IOwinContext.cs" />
+    <Compile Include="Microsoft\Owin\IOwinRequest.cs" />
+    <Compile Include="Microsoft\Owin\IOwinResponse.cs" />
+    <Compile Include="Microsoft\Owin\IReadableStringCollection.cs" />
+    <Compile Include="Microsoft\Owin\Logging\AppBuilderLoggerExtensions.cs" />
+    <Compile Include="Microsoft\Owin\Logging\DiagnosticsLogger.cs" />
+    <Compile Include="Microsoft\Owin\Logging\DiagnosticsLoggerFactory.cs" />
+    <Compile Include="Microsoft\Owin\Logging\ILogger.cs" />
+    <Compile Include="Microsoft\Owin\Logging\ILoggerFactory.cs" />
+    <Compile Include="Microsoft\Owin\Logging\LoggerExtensions.cs" />
+    <Compile Include="Microsoft\Owin\Logging\LoggerFactory.cs" />
+    <Compile Include="Microsoft\Owin\Mapping\MapMiddleware.cs" />
+    <Compile Include="Microsoft\Owin\Mapping\MapOptions.cs" />
+    <Compile Include="Microsoft\Owin\Mapping\MapWhenMiddleware.cs" />
+    <Compile Include="Microsoft\Owin\Mapping\MapWhenOptions.cs" />
+    <Compile Include="Microsoft\Owin\OwinConstants.cs" />
+    <Compile Include="Microsoft\Owin\OwinContext.cs" />
+    <Compile Include="Microsoft\Owin\OwinMiddleware.cs" />
+    <Compile Include="Microsoft\Owin\OwinRequest.cs" />
+    <Compile Include="Microsoft\Owin\OwinResponse.cs" />
+    <Compile Include="Microsoft\Owin\OwinStartupAttribute.cs" />
+    <Compile Include="Microsoft\Owin\PathString.cs" />
+    <Compile Include="Microsoft\Owin\QueryString.cs" />
+    <Compile Include="Microsoft\Owin\ReadableStringCollection.cs" />
+    <Compile Include="Microsoft\Owin\RequestCookieCollection.cs" />
+    <Compile Include="Microsoft\Owin\Resources.Designer.cs">
+      <DependentUpon>Resources.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Microsoft\Owin\ResponseCookieCollection.cs" />
+    <Compile Include="Microsoft\Owin\Security\AuthenticateResult.cs" />
+    <Compile Include="Microsoft\Owin\Security\AuthenticationDescription.cs" />
+    <Compile Include="Microsoft\Owin\Security\AuthenticationManager.cs" />
+    <Compile Include="Microsoft\Owin\Security\AuthenticationProperties.cs" />
+    <Compile Include="Microsoft\Owin\Security\AuthenticationResponseChallenge.cs" />
+    <Compile Include="Microsoft\Owin\Security\AuthenticationResponseGrant.cs" />
+    <Compile Include="Microsoft\Owin\Security\AuthenticationResponseRevoke.cs" />
+    <Compile Include="Microsoft\Owin\Security\IAuthenticationManager.cs" />
+    <Compile Include="MoreLinq\MoreEnumerable.cs" />
+    <Compile Include="NCrontab\CrontabException.cs" />
+    <Compile Include="NCrontab\CrontabField.cs" />
+    <Compile Include="NCrontab\CrontabFieldAccumulator.cs" />
+    <Compile Include="NCrontab\CrontabFieldImpl.cs" />
+    <Compile Include="NCrontab\CrontabFieldKind.cs" />
+    <Compile Include="NCrontab\CrontabSchedule.cs" />
+    <Compile Include="NCrontab\ExceptionProvider.cs" />
+    <Compile Include="NCrontab\ICrontabField.cs" />
+    <Compile Include="NCrontab\StringSeparatorStock.cs" />
+    <Compile Include="Owin\AppBuilderUseExtensions.cs" />
+    <Compile Include="Owin\MapExtensions.cs" />
+    <Compile Include="Owin\MapWhenExtensions.cs" />
+    <Compile Include="Owin\PipelineStage.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CronExpressionDescriptor\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\css\bootstrap\min.css" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\css\hangfire.css" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\css\rickshaw\min.css" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\fonts\glyphicons-halflings-regular.eot" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\fonts\glyphicons-halflings-regular.svg" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\fonts\glyphicons-halflings-regular.ttf" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\fonts\glyphicons-halflings-regular.woff" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\fonts\glyphicons-halflings-regular.woff2" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\js\bootstrap\min.js" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\js\d3\layout\min.js" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\js\d3\min.js" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\js\hangfire.js" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\js\jquery-2\1\4\min.js" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\js\moment-with-locales\min.js" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\js\moment\min.js" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Content\js\rickshaw\min.js" />
+    <EmbeddedResource Include="Hangfire\Dashboard\Resources\Hangfire.Dashboard.Content.resx.Strings.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Hangfire.Dashboard.Content.resx.Strings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Microsoft\Owin\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Newtonsoft.Json\Newtonsoft.Json.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B154}</Project>
+      <Name>Newtonsoft.Json</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Owin\Owin.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B15A}</Project>
+      <Name>Owin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.2\System.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A4}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

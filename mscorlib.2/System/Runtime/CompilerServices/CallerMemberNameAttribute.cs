@@ -1,0 +1,18 @@
+﻿using System;
+
+namespace System.Runtime.CompilerServices
+{
+	/// <summary>Allows you to obtain the method or property name of the caller to the method.</summary>
+	// Token: 0x020008BC RID: 2236
+	[AttributeUsage(AttributeTargets.Parameter, Inherited = false)]
+	[__DynamicallyInvokable]
+	public sealed class CallerMemberNameAttribute : Attribute
+	{
+		/// <summary>Initializes a new instance of the <see cref="T:System.Runtime.CompilerServices.CallerMemberNameAttribute" /> class.</summary>
+		// Token: 0x06005CDA RID: 23770 RVA: 0x00145AF1 File Offset: 0x00143CF1
+		[__DynamicallyInvokable]
+		public CallerMemberNameAttribute()
+		{
+		}
+	}
+}

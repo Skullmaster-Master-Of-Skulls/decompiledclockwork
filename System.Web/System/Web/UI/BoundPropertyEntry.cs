@@ -1,0 +1,297 @@
+﻿using System;
+using System.Web.Compilation;
+
+namespace System.Web.UI
+{
+	/// <summary>Represents a control property that is data-bound to an expression.</summary>
+	// Token: 0x0200024D RID: 589
+	public class BoundPropertyEntry : PropertyEntry
+	{
+		// Token: 0x06001B14 RID: 6932 RVA: 0x00054F8B File Offset: 0x0005318B
+		internal BoundPropertyEntry()
+		{
+		}
+
+		/// <summary>Gets or sets the ID of the control that contains this binding.</summary>
+		/// <returns>A <see cref="T:System.String" /> with the <see cref="P:System.Web.UI.Control.ID" /> of the control that contains this binding.</returns>
+		// Token: 0x17000798 RID: 1944
+		// (get) Token: 0x06001B15 RID: 6933 RVA: 0x00054F93 File Offset: 0x00053193
+		// (set) Token: 0x06001B16 RID: 6934 RVA: 0x00054F9B File Offset: 0x0005319B
+		public string ControlID
+		{
+			get
+			{
+				return this._controlID;
+			}
+			set
+			{
+				this._controlID = value;
+			}
+		}
+
+		/// <summary>Gets or sets the type of the control that is being bound to at run time.</summary>
+		/// <returns>The <see cref="T:System.Type" /> of the control bound by the expression.</returns>
+		// Token: 0x17000799 RID: 1945
+		// (get) Token: 0x06001B17 RID: 6935 RVA: 0x00054FA4 File Offset: 0x000531A4
+		// (set) Token: 0x06001B18 RID: 6936 RVA: 0x00054FAC File Offset: 0x000531AC
+		public Type ControlType
+		{
+			get
+			{
+				return this._controlType;
+			}
+			set
+			{
+				this._controlType = value;
+			}
+		}
+
+		/// <summary>Gets or sets the value representing an expression during page parsing.</summary>
+		/// <returns>A <see cref="T:System.String" /> that contains the expression.</returns>
+		// Token: 0x1700079A RID: 1946
+		// (get) Token: 0x06001B19 RID: 6937 RVA: 0x00054FB5 File Offset: 0x000531B5
+		// (set) Token: 0x06001B1A RID: 6938 RVA: 0x00054FBD File Offset: 0x000531BD
+		public string Expression
+		{
+			get
+			{
+				return this._expression;
+			}
+			set
+			{
+				this._expression = value;
+			}
+		}
+
+		/// <summary>Gets or sets the object used for evaluating the expression during page parsing.</summary>
+		/// <returns>An <see cref="T:System.Web.Compilation.ExpressionBuilder" /> for evaluating this expression.</returns>
+		// Token: 0x1700079B RID: 1947
+		// (get) Token: 0x06001B1B RID: 6939 RVA: 0x00054FC6 File Offset: 0x000531C6
+		// (set) Token: 0x06001B1C RID: 6940 RVA: 0x00054FCE File Offset: 0x000531CE
+		public ExpressionBuilder ExpressionBuilder
+		{
+			get
+			{
+				return this._expressionBuilder;
+			}
+			set
+			{
+				this._expressionBuilder = value;
+			}
+		}
+
+		/// <summary>Gets or sets the prefix for this expression.</summary>
+		/// <returns>A <see cref="T:System.String" /> containing the prefix.</returns>
+		// Token: 0x1700079C RID: 1948
+		// (get) Token: 0x06001B1D RID: 6941 RVA: 0x00054FD7 File Offset: 0x000531D7
+		// (set) Token: 0x06001B1E RID: 6942 RVA: 0x00054FDF File Offset: 0x000531DF
+		public string ExpressionPrefix
+		{
+			get
+			{
+				return this._expressionPrefix;
+			}
+			set
+			{
+				this._expressionPrefix = value;
+			}
+		}
+
+		/// <summary>Gets or sets the name of the data field bound to by the expression.</summary>
+		/// <returns>A <see cref="T:System.String" /> containing the data field name.</returns>
+		// Token: 0x1700079D RID: 1949
+		// (get) Token: 0x06001B1F RID: 6943 RVA: 0x00054FE8 File Offset: 0x000531E8
+		// (set) Token: 0x06001B20 RID: 6944 RVA: 0x00054FF0 File Offset: 0x000531F0
+		public string FieldName
+		{
+			get
+			{
+				return this._fieldName;
+			}
+			set
+			{
+				this._fieldName = value;
+			}
+		}
+
+		/// <summary>Gets or sets the format specifier characters that indicate how a value is to be displayed.</summary>
+		/// <returns>A <see cref="T:System.String" /> containing the format specifier characters that indicate how a value is to be displayed.</returns>
+		// Token: 0x1700079E RID: 1950
+		// (get) Token: 0x06001B21 RID: 6945 RVA: 0x00054FF9 File Offset: 0x000531F9
+		// (set) Token: 0x06001B22 RID: 6946 RVA: 0x00055001 File Offset: 0x00053201
+		public string FormatString
+		{
+			get
+			{
+				return this._formatString;
+			}
+			set
+			{
+				this._formatString = value;
+			}
+		}
+
+		// Token: 0x1700079F RID: 1951
+		// (get) Token: 0x06001B23 RID: 6947 RVA: 0x0005500A File Offset: 0x0005320A
+		internal bool IsDataBindingEntry
+		{
+			get
+			{
+				return string.IsNullOrEmpty(this.ExpressionPrefix);
+			}
+		}
+
+		// Token: 0x170007A0 RID: 1952
+		// (get) Token: 0x06001B24 RID: 6948 RVA: 0x00055017 File Offset: 0x00053217
+		// (set) Token: 0x06001B25 RID: 6949 RVA: 0x0005501F File Offset: 0x0005321F
+		internal int Column { get; set; }
+
+		// Token: 0x170007A1 RID: 1953
+		// (get) Token: 0x06001B26 RID: 6950 RVA: 0x00055028 File Offset: 0x00053228
+		// (set) Token: 0x06001B27 RID: 6951 RVA: 0x00055030 File Offset: 0x00053230
+		internal int Line { get; set; }
+
+		/// <summary>Gets or sets a value indicating whether the expression was generated by the parser.</summary>
+		/// <returns>
+		///     <see langword="true" /> if the expression was generated by the parser; otherwise, <see langword="false" />.</returns>
+		// Token: 0x170007A2 RID: 1954
+		// (get) Token: 0x06001B28 RID: 6952 RVA: 0x00055039 File Offset: 0x00053239
+		// (set) Token: 0x06001B29 RID: 6953 RVA: 0x00055041 File Offset: 0x00053241
+		public bool Generated
+		{
+			get
+			{
+				return this._generated;
+			}
+			set
+			{
+				this._generated = value;
+			}
+		}
+
+		/// <summary>Gets or sets the data retrieved from an expression builder object during page parsing.</summary>
+		/// <returns>An <see cref="T:System.Object" /> containing the data retrieved from an <see cref="T:System.Web.Compilation.ExpressionBuilder" /> after it has called <see cref="M:System.Web.Compilation.ExpressionBuilder.ParseExpression(System.String,System.Type,System.Web.Compilation.ExpressionBuilderContext)" />.</returns>
+		// Token: 0x170007A3 RID: 1955
+		// (get) Token: 0x06001B2A RID: 6954 RVA: 0x0005504A File Offset: 0x0005324A
+		// (set) Token: 0x06001B2B RID: 6955 RVA: 0x00055052 File Offset: 0x00053252
+		public object ParsedExpressionData
+		{
+			get
+			{
+				return this._parsedExpressionData;
+			}
+			set
+			{
+				this._parsedExpressionData = value;
+			}
+		}
+
+		/// <summary>Gets or sets a value indicating whether the property contains a <see langword="set" /> accessor.</summary>
+		/// <returns>
+		///     <see langword="true" /> if the property does not contain a <see langword="set" /> accessor, which indicates that the property is <see langword="ReadOnly" />; otherwise, <see langword="false" />.</returns>
+		// Token: 0x170007A4 RID: 1956
+		// (get) Token: 0x06001B2C RID: 6956 RVA: 0x0005505B File Offset: 0x0005325B
+		// (set) Token: 0x06001B2D RID: 6957 RVA: 0x00055063 File Offset: 0x00053263
+		public bool ReadOnlyProperty
+		{
+			get
+			{
+				return this._readOnlyProperty;
+			}
+			set
+			{
+				this._readOnlyProperty = value;
+			}
+		}
+
+		/// <summary>Gets or sets a value indicating whether the expression is bound to a control that allows for inserting, updating, or deleting data.</summary>
+		/// <returns>
+		///     <see langword="true" /> if the expression is bound to a control that allows for inserting, updating, or deleting data; otherwise, <see langword="false" />.</returns>
+		// Token: 0x170007A5 RID: 1957
+		// (get) Token: 0x06001B2E RID: 6958 RVA: 0x0005506C File Offset: 0x0005326C
+		// (set) Token: 0x06001B2F RID: 6959 RVA: 0x00055074 File Offset: 0x00053274
+		public bool TwoWayBound
+		{
+			get
+			{
+				return this._twoWayBound;
+			}
+			set
+			{
+				this._twoWayBound = value;
+			}
+		}
+
+		/// <summary>Gets or sets a value indicating whether a control's <see langword="SetAttribute" /> method can be called.</summary>
+		/// <returns>
+		///     <see langword="true" /> if the <see langword="SetAttribute" /> method can be called; otherwise, <see langword="false" />.</returns>
+		// Token: 0x170007A6 RID: 1958
+		// (get) Token: 0x06001B30 RID: 6960 RVA: 0x0005507D File Offset: 0x0005327D
+		// (set) Token: 0x06001B31 RID: 6961 RVA: 0x00055085 File Offset: 0x00053285
+		public bool UseSetAttribute
+		{
+			get
+			{
+				return this._useSetAttribute;
+			}
+			set
+			{
+				this._useSetAttribute = value;
+			}
+		}
+
+		/// <summary>Gets or sets a value that indicates whether the value of the control property is encoded.</summary>
+		/// <returns>
+		///     <see langword="true" /> if the value of the control property is encoded; otherwise, <see langword="false" />.</returns>
+		// Token: 0x170007A7 RID: 1959
+		// (get) Token: 0x06001B32 RID: 6962 RVA: 0x0005508E File Offset: 0x0005328E
+		// (set) Token: 0x06001B33 RID: 6963 RVA: 0x00055096 File Offset: 0x00053296
+		public bool IsEncoded { get; set; }
+
+		// Token: 0x06001B34 RID: 6964 RVA: 0x0005509F File Offset: 0x0005329F
+		internal void ParseExpression(ExpressionBuilderContext context)
+		{
+			if (this.Expression == null || this.ExpressionPrefix == null || this.ExpressionBuilder == null)
+			{
+				return;
+			}
+			this._parsedExpressionData = this.ExpressionBuilder.ParseExpression(this.Expression, base.Type, context);
+		}
+
+		// Token: 0x0400187E RID: 6270
+		private string _expression;
+
+		// Token: 0x0400187F RID: 6271
+		private ExpressionBuilder _expressionBuilder;
+
+		// Token: 0x04001880 RID: 6272
+		private string _expressionPrefix;
+
+		// Token: 0x04001881 RID: 6273
+		private bool _useSetAttribute;
+
+		// Token: 0x04001882 RID: 6274
+		private object _parsedExpressionData;
+
+		// Token: 0x04001883 RID: 6275
+		private bool _generated;
+
+		// Token: 0x04001884 RID: 6276
+		private string _fieldName;
+
+		// Token: 0x04001885 RID: 6277
+		private string _formatString;
+
+		// Token: 0x04001886 RID: 6278
+		private string _controlID;
+
+		// Token: 0x04001887 RID: 6279
+		private Type _controlType;
+
+		// Token: 0x04001888 RID: 6280
+		private bool _readOnlyProperty;
+
+		// Token: 0x04001889 RID: 6281
+		private bool _twoWayBound;
+	}
+}

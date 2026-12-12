@@ -1,0 +1,22 @@
+﻿using System;
+
+namespace Newtonsoft.Json.Serialization
+{
+	/// <summary>
+	/// Contract details for a <see cref="T:System.Type" /> used by the <see cref="T:Newtonsoft.Json.JsonSerializer" />.
+	/// </summary>
+	// Token: 0x0200008E RID: 142
+	public class JsonStringContract : JsonPrimitiveContract
+	{
+		/// <summary>
+		/// Initializes a new instance of the <see cref="T:Newtonsoft.Json.Serialization.JsonStringContract" /> class.
+		/// </summary>
+		/// <param name="underlyingType">The underlying type for the contract.</param>
+		// Token: 0x060007C4 RID: 1988 RVA: 0x0002297D File Offset: 0x00020B7D
+		public JsonStringContract(Type underlyingType)
+			: base(underlyingType)
+		{
+			this.ContractType = JsonContractType.String;
+		}
+	}
+}

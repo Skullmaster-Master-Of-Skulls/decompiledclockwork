@@ -1,0 +1,23 @@
+﻿using System;
+
+namespace Spire.Pdf.Native
+{
+	// Token: 0x02000156 RID: 342
+	internal enum GDI_CHARSET
+	{
+		// Token: 0x04000A36 RID: 2614
+		ANSI_CHARSET,
+		// Token: 0x04000A37 RID: 2615
+		DEFAULT_CHARSET,
+		// Token: 0x04000A38 RID: 2616
+		SYMBOL_CHARSET,
+		// Token: 0x04000A39 RID: 2617
+		SHIFTJIS_CHARSET = 128,
+		// Token: 0x04000A3A RID: 2618
+		EASTEUROPE_CHARSET = 238,
+		// Token: 0x04000A3B RID: 2619
+		RUSSIAN_CHARSET = 204,
+		// Token: 0x04000A3C RID: 2620
+		MAC_CHARSET = 77
+	}
+}

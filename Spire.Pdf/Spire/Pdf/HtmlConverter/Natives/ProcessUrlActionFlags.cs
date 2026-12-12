@@ -1,0 +1,29 @@
+﻿using System;
+
+namespace Spire.Pdf.HtmlConverter.Natives
+{
+	// Token: 0x02000DC9 RID: 3529
+	internal enum ProcessUrlActionFlags : uint
+	{
+		// Token: 0x040052C8 RID: 21192
+		PUAF_ACCEPT_WILDCARD_SCHEME = 128U,
+		// Token: 0x040052C9 RID: 21193
+		PUAF_CHECK_TIFS = 16U,
+		// Token: 0x040052CA RID: 21194
+		PUAF_DEFAULT = 0U,
+		// Token: 0x040052CB RID: 21195
+		PUAF_DONTCHECKBOXINDIALOG = 32U,
+		// Token: 0x040052CC RID: 21196
+		PUAF_ENFORCERESTRICTED = 256U,
+		// Token: 0x040052CD RID: 21197
+		PUAF_FORCEUI_FOREGROUND = 8U,
+		// Token: 0x040052CE RID: 21198
+		PUAF_ISFILE = 2U,
+		// Token: 0x040052CF RID: 21199
+		PUAF_NOUI = 1U,
+		// Token: 0x040052D0 RID: 21200
+		PUAF_TRUSTED = 64U,
+		// Token: 0x040052D1 RID: 21201
+		PUAF_WARN_IF_DENIED = 4U
+	}
+}

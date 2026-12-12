@@ -1,0 +1,748 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="-2903" xml:space="preserve">
+    <value>物件屬性和集合元素不支援從 {0} 轉換成 {1}</value>
+  </data>
+  <data name="-2902" xml:space="preserve">
+    <value>自訂類型 {0} 未實行要求 {1}</value>
+  </data>
+  <data name="-2901" xml:space="preserve">
+    <value>未指定 {0} 的自訂類型對應, 或者對應無效</value>
+  </data>
+  <data name="-2905" xml:space="preserve">
+    <value>物件屬性未對應至自訂類型成員</value>
+  </data>
+  <data name="-2904" xml:space="preserve">
+    <value>物件屬性和集合元素不支援從 {0} 對應至 {1}</value>
+  </data>
+  <data name="-2950" xml:space="preserve">
+    <value>每個組態檔只會顯示一次 '{0}' 區段</value>
+  </data>
+  <data name="-2802" xml:space="preserve">
+    <value>每秒在 Oracle Database Server 建立的階段作業數目</value>
+  </data>
+  <data name="-2803" xml:space="preserve">
+    <value>Oracle Database Server 每秒提供服務的階段作業數目</value>
+  </data>
+  <data name="-2801" xml:space="preserve">
+    <value>顯示 Oracle Data Provider for .NET 的各種效能計數器</value>
+  </data>
+  <data name="-2806" xml:space="preserve">
+    <value>作用中連線集區總數</value>
+  </data>
+  <data name="-2807" xml:space="preserve">
+    <value>使用中連線總數</value>
+  </data>
+  <data name="-2804" xml:space="preserve">
+    <value>每秒從連線集區產生的作用中連線數目</value>
+  </data>
+  <data name="-2805" xml:space="preserve">
+    <value>每秒回到連線集區的作用中連線數目</value>
+  </data>
+  <data name="-2808" xml:space="preserve">
+    <value>所有連線集區中可供使用的連線總數</value>
+  </data>
+  <data name="-2809" xml:space="preserve">
+    <value>可能很快就會被處置的非作用中連線集區數目</value>
+  </data>
+  <data name="-2813" xml:space="preserve">
+    <value>集區中很快將變成可用的連線數目. 使用者已關閉這些連線, 但連線目前正在等待某些動作 (例如交易) 完成, 才能被釋回集區中成為可用連線.</value>
+  </data>
+  <data name="-2812" xml:space="preserve">
+    <value>以隱含方式回收的連線數目</value>
+  </data>
+  <data name="-2811" xml:space="preserve">
+    <value>集區的作用中連線數目</value>
+  </data>
+  <data name="-2810" xml:space="preserve">
+    <value>非集區的作用中連線數目</value>
+  </data>
+  <data name="-2300" xml:space="preserve">
+    <value>在 Unicode 位元組陣列進行作業時, 特定參數的值必須是偶數值.</value>
+  </data>
+  <data name="-2201" xml:space="preserve">
+    <value>檔案已經開啟</value>
+  </data>
+  <data name="-2202" xml:space="preserve">
+    <value>已關閉物件的作業無效</value>
+  </data>
+  <data name="-2750" xml:space="preserve">
+    <value>正在進行大量複製作業</value>
+  </data>
+  <data name="-2751" xml:space="preserve">
+    <value>對應集合中的所有對應應該要按名稱或按序數排列</value>
+  </data>
+  <data name="-2752" xml:space="preserve">
+    <value>OracleRowsCopied 事件內不支援這項作業</value>
+  </data>
+  <data name="-2753" xml:space="preserve">
+    <value>已中止大量複製作業</value>
+  </data>
+  <data name="-2754" xml:space="preserve">
+    <value>資料列 '{0}', 資料欄 '{1}' 發生錯誤</value>
+  </data>
+  <data name="-2755" xml:space="preserve">
+    <value>大量複製作業逾時</value>
+  </data>
+  <data name="-2705" xml:space="preserve">
+    <value>使用內部相關資訊環境連線建立的物件不支援這項作業</value>
+  </data>
+  <data name="-2704" xml:space="preserve">
+    <value>相關資訊環境連線已經開啟</value>
+  </data>
+  <data name="-2706" xml:space="preserve">
+    <value>相關資訊環境連線不支援「使用者定義類型」</value>
+  </data>
+  <data name="-2701" xml:space="preserve">
+    <value>非 Oracle-CLR 繫線不支援這項作業</value>
+  </data>
+  <data name="-2703" xml:space="preserve">
+    <value>相關資訊環境連線不支援這項作業</value>
+  </data>
+  <data name="-2702" xml:space="preserve">
+    <value>Oracle .NET 預存程序不支援這項作業</value>
+  </data>
+  <data name="-2651" xml:space="preserve">
+    <value>命令中已經有 OracleNotificationRequest 物件</value>
+  </data>
+  <data name="-2653" xml:space="preserve">
+    <value>通知註冊為未註冊狀態</value>
+  </data>
+  <data name="-2652" xml:space="preserve">
+    <value>通知監聽器已經啟動</value>
+  </data>
+  <data name="-2655" xml:space="preserve">
+    <value>與通知要求關聯的 OracleDependency 執行處理不存在</value>
+  </data>
+  <data name="-2654" xml:space="preserve">
+    <value>此版本的資料庫不支援「資料庫變更通知」功能</value>
+  </data>
+  <data name="-2656" xml:space="preserve">
+    <value>通知連接埠無法使用</value>
+  </data>
+  <data name="-2601" xml:space="preserve">
+    <value>提供者類型不能以  .NET 類型為代表</value>
+  </data>
+  <data name="-2602" xml:space="preserve">
+    <value>抵銷大於 {0} 個位元組或不支援字元</value>
+  </data>
+  <data name="-2502" xml:space="preserve">
+    <value>在空值資料進行作業無效</value>
+  </data>
+  <data name="-2501" xml:space="preserve">
+    <value>要比較之兩個類型的定序不同</value>
+  </data>
+  <data name="-1300" xml:space="preserve">
+    <value>集合中已經包含 OracleParameter 物件</value>
+  </data>
+  <data name="-1010" xml:space="preserve">
+    <value>這項作業要求物件必須使用相同的連線</value>
+  </data>
+  <data name="-1011" xml:space="preserve">
+    <value>若 'promotable transaction' 屬性設為 'local', 交易相關資訊環境中只能有一個連線</value>
+  </data>
+  <data name="-1012" xml:space="preserve">
+    <value>集區連線要求逾時</value>
+  </data>
+  <data name="-1013" xml:space="preserve">
+    <value>OCI 自動調整與部分 ODP.NET 功能不相容.</value>
+  </data>
+  <data name="-1014" xml:space="preserve">
+    <value>與連線關聯的交易已完成, 但尚未處置.  請處置此交易以在此連線上執行 SQL 敘述句</value>
+  </data>
+  <data name="-1015" xml:space="preserve">
+    <value>Oracle Database 版本 {0} 不提供這項功能.</value>
+  </data>
+  <data name="-1016" xml:space="preserve">
+    <value>服務重新定位連線逾時</value>
+  </data>
+  <data name="-1032" xml:space="preserve">
+    <value>綱要 '{0}' 不支援 '{1}' 個以上的限制</value>
+  </data>
+  <data name="-1033" xml:space="preserve">
+    <value>從資料庫擷取 '{0}' 描述資料失敗</value>
+  </data>
+  <data name="-1030" xml:space="preserve">
+    <value>未定義要求的集合 '{0}'</value>
+  </data>
+  <data name="-1031" xml:space="preserve">
+    <value>此版本的資料庫不支援 '{0}' 綱要</value>
+  </data>
+  <data name="-1036" xml:space="preserve">
+    <value>找不到自訂的 XML 檔案 '{0}'</value>
+  </data>
+  <data name="-1034" xml:space="preserve">
+    <value>未替集合 '{0}' 指定 PopulationString</value>
+  </data>
+  <data name="-1035" xml:space="preserve">
+    <value>無法取得集合 '{0}' 的 XML 描述資料串流</value>
+  </data>
+  <data name="-1009" xml:space="preserve">
+    <value>不能將 '{0}' 設成無效的 '{1}' 值</value>
+  </data>
+  <data name="-1008" xml:space="preserve">
+    <value>'{0}' 不是有效的連線字串屬性</value>
+  </data>
+  <data name="-1001" xml:space="preserve">
+    <value>必須為這項作業開啟連線</value>
+  </data>
+  <data name="-1000" xml:space="preserve">
+    <value>連線要求逾時</value>
+  </data>
+  <data name="-1003" xml:space="preserve">
+    <value>連線開啟時無法設定 ConnectionString 特性</value>
+  </data>
+  <data name="-1002" xml:space="preserve">
+    <value>IsolationLevel 必須是 ReadCommitted 或 Serializable</value>
+  </data>
+  <data name="-1005" xml:space="preserve">
+    <value>連線已經開啟</value>
+  </data>
+  <data name="-1004" xml:space="preserve">
+    <value>此物件不能使用重新開啟的連線</value>
+  </data>
+  <data name="-1007" xml:space="preserve">
+    <value>連線字串的格式不正確</value>
+  </data>
+  <data name="-1006" xml:space="preserve">
+    <value>連線已經是本機或分散式交易的一部分</value>
+  </data>
+  <data name="-1054" xml:space="preserve">
+    <value>Oracle Services for Microsoft Transaction Server (受管理) 需要 .NET Framework 4.5.2 或更新版本</value>
+  </data>
+  <data name="-1050" xml:space="preserve">
+    <value>無法列於分散式交易中</value>
+  </data>
+  <data name="-1051" xml:space="preserve">
+    <value>無法載入 OraMTS</value>
+  </data>
+  <data name="-1052" xml:space="preserve">
+    <value>可升級交易須要使用 Oracle Database 11.1.0.7.0 或更新版本</value>
+  </data>
+  <data name="-1053" xml:space="preserve">
+    <value>可能的原因或許和「復原服務主機」名稱大小有關</value>
+  </data>
+  <data name="-1556" xml:space="preserve">
+    <value>這項作業的選取清單中必須要有 PRIMARY KEY, ROWID 或 UNIQUE NOT NULL 資料欄</value>
+  </data>
+  <data name="-1504" xml:space="preserve">
+    <value>要求之資料的長度無效</value>
+  </data>
+  <data name="-1505" xml:space="preserve">
+    <value>無效的讀取嘗試, 因為沒有任何資料</value>
+  </data>
+  <data name="-1501" xml:space="preserve">
+    <value>資料欄包含 NULL 資料</value>
+  </data>
+  <data name="-1502" xml:space="preserve">
+    <value>在結果集中找不到指定的資料欄</value>
+  </data>
+  <data name="-1503" xml:space="preserve">
+    <value>指定的資料欄索引無效</value>
+  </data>
+  <data name="-1202" xml:space="preserve">
+    <value>{0} 無效</value>
+  </data>
+  <data name="-1201" xml:space="preserve">
+    <value>無效的參數連結</value>
+  </data>
+  <data name="-1704" xml:space="preserve">
+    <value>不支援參數位置 {0} 的 PL/SQL 資料類型</value>
+  </data>
+  <data name="-1702" xml:space="preserve">
+    <value>產生動態 SQL 失敗. 找不到索引鍵資訊.</value>
+  </data>
+  <data name="-1703" xml:space="preserve">
+    <value>{0} 不支援 {1}</value>
+  </data>
+  <data name="-1701" xml:space="preserve">
+    <value>產生動態 SQL 失敗. 找不到基本資料表格或者找到一個以上的基本資料表格.</value>
+  </data>
+  <data name="-1450" xml:space="preserve">
+    <value>不支援的資料欄資料類型</value>
+  </data>
+  <data name="-1602" xml:space="preserve">
+    <value>OracleDataAdapter 中每個命令的 OracleCommand.BindByName 特性值必須相同</value>
+  </data>
+  <data name="-1601" xml:space="preserve">
+    <value>不支援為安全類型對應指定的類型</value>
+  </data>
+  <data name="-1600" xml:space="preserve">
+    <value>目前的結果集為順向</value>
+  </data>
+  <data name="-4000" xml:space="preserve">
+    <value>TimesTen 資料庫版本比要求的最低限度版本 {0} 還舊</value>
+  </data>
+  <data name="-3100" xml:space="preserve">
+    <value>無法將 Oracle 字元對應至 Unicode</value>
+  </data>
+  <data name="-3101" xml:space="preserve">
+    <value>無法將 Unicode 對應至 Oracle 字元</value>
+  </data>
+  <data name="-3000" xml:space="preserve">
+    <value>資料提供者內部錯誤</value>
+  </data>
+  <data name="-3508" xml:space="preserve">
+    <value>ONS: {0} : {1} 不存在!</value>
+  </data>
+  <data name="-3506" xml:space="preserve">
+    <value>ONS: 未設定節點清單</value>
+  </data>
+  <data name="-3507" xml:space="preserve">
+    <value>ONS: 組態檔中找不到連接埠項目 </value>
+  </data>
+  <data name="-3504" xml:space="preserve">
+    <value>ONS: 訂閱要求在 {0} 毫秒後逾時.  可能原因: OPMN  可能未執行, 您可能在替代的 ORACLE_HOME 中執行 OPMN 時使用了重複的連接埠值, 或是 OPMN 設定錯誤.</value>
+  </data>
+  <data name="-3505" xml:space="preserve">
+    <value>ONS: 因不明原因造成訂閱失敗</value>
+  </data>
+  <data name="-3502" xml:space="preserve">
+    <value>ONS: {0}: 提供的 OSN 組態中, 節點格式錯誤 (應為 '主機:連接埠'): {1}</value>
+  </data>
+  <data name="-3503" xml:space="preserve">
+    <value>ONS: {0}: 從組態導出伺服器節點時發生錯誤:{1}</value>
+  </data>
+  <data name="-3500" xml:space="preserve">
+    <value>ONS: {0}:嚴重的主機:連接埠清單剖析錯誤: {1}</value>
+  </data>
+  <data name="-3501" xml:space="preserve">
+    <value>ONS: {0}: 沒有有效的主機:連接埠值:  {1}</value>
+  </data>
+  <data name="-6800" xml:space="preserve">
+    <value>網路命名: 偵測不到或未設定 LDAP 伺服器</value>
+  </data>
+  <data name="-6503" xml:space="preserve">
+    <value>網路程式庫: OraBuf 傳送項目至少必須要有一個資料區段</value>
+  </data>
+  <data name="-6502" xml:space="preserve">
+    <value>網路程式庫: OraBuf 大小溢位</value>
+  </data>
+  <data name="-6501" xml:space="preserve">
+    <value>網路程式庫: OraBuf 區段必須以單調遞增方式增加</value>
+  </data>
+  <data name="-6500" xml:space="preserve">
+    <value>網路程式庫: 遺漏 TNS 連線字串</value>
+  </data>
+  <data name="-6403" xml:space="preserve">
+    <value>網路傳輸: TCP 傳輸位址連線失敗</value>
+  </data>
+  <data name="-6400" xml:space="preserve">
+    <value>網路傳輸: 剖析公事包位置時 SSL 失敗</value>
+  </data>
+  <data name="-6309" xml:space="preserve">
+    <value>原生服務: 無效的驅動程式名稱</value>
+  </data>
+  <data name="-6308" xml:space="preserve">
+    <value>原生服務: 無法起始服務類別</value>
+  </data>
+  <data name="-6307" xml:space="preserve">
+    <value>原生服務: 收到無效的 NA 認證狀態</value>
+  </data>
+  <data name="-6306" xml:space="preserve">
+    <value>原生服務: 收到無效的 NA 超級使用者狀態</value>
+  </data>
+  <data name="-6314" xml:space="preserve">
+    <value>原生服務: 未預期的 NA 封包類型</value>
+  </data>
+  <data name="-6310" xml:space="preserve">
+    <value>原生服務: 陣列標頭錯誤 (識別或類型錯誤)</value>
+  </data>
+  <data name="-6312" xml:space="preserve">
+    <value>原生服務: 無效的 NA 封包類型長度</value>
+  </data>
+  <data name="-6313" xml:space="preserve">
+    <value>原生服務: 無效的 NA 封包類型</value>
+  </data>
+  <data name="-6329" xml:space="preserve">
+    <value>原生服務: NTS 認證的 SSPI 封包無效</value>
+  </data>
+  <data name="-6328" xml:space="preserve">
+    <value>原生服務: NTS 認證 SSPI 協定錯誤</value>
+  </data>
+  <data name="-6321" xml:space="preserve">
+    <value>原生服務: 伺服器的「NA 服務」不完整</value>
+  </data>
+  <data name="-6320" xml:space="preserve">
+    <value>原生服務: 從伺服器收到的「NA 服務」無效</value>
+  </data>
+  <data name="-6330" xml:space="preserve">
+    <value>NA Kerberos5: %s 階段發生認證交握式確認失敗</value>
+  </data>
+  <data name="-6331" xml:space="preserve">
+    <value>NTS Kerberos5: %s 階段發生認證交握式確認失敗</value>
+  </data>
+  <data name="-6002" xml:space="preserve">
+    <value>Oracle 通訊: 在未建立監聽端點的情況下嘗試接聽</value>
+  </data>
+  <data name="-6000" xml:space="preserve">
+    <value>Oracle 通訊: 在非「中斷/重設」模式嘗試重設</value>
+  </data>
+  <data name="-6001" xml:space="preserve">
+    <value>Oracle 通訊: 無法連線伺服器或無法剖析連線字串</value>
+  </data>
+  <data name="-5001" xml:space="preserve">
+    <value>表格/視觀表未定義主索引鍵. 個體是唯讀的</value>
+  </data>
+  <data name="-5000" xml:space="preserve">
+    <value>Niladic 函數不能有參數</value>
+  </data>
+  <data name="-5002" xml:space="preserve">
+    <value>此功能只能從 LINQ 呼叫至個體</value>
+  </data>
+  <data name="-7502" xml:space="preserve">
+    <value>連線開啟時無法設定 {0} 特性</value>
+  </data>
+  <data name="-7503" xml:space="preserve">
+    <value>連線關閉時無法設定 {0} 特性</value>
+  </data>
+  <data name="-7500" xml:space="preserve">
+    <value>使用 {1} 功能需要 Oracle Database {0} 或更新版本</value>
+  </data>
+  <data name="-7501" xml:space="preserve">
+    <value>若設定了 {1} 特性, 就必須同時設定 {0} 特性</value>
+  </data>
+  <data name="-7504" xml:space="preserve">
+    <value>必須使用 cpversion 2.0 或更新版本才能存取 {0} 特性</value>
+  </data>
+  <data name="-7505" xml:space="preserve">
+    <value>無法建立要求的連線</value>
+  </data>
+  <data name="-7601" xml:space="preserve">
+    <value>只有 {1} 支援 {0} 特性</value>
+  </data>
+  <data name="-7600" xml:space="preserve">
+    <value>階段作業標記的長度 [{0}] 超過允許的上限</value>
+  </data>
+  <data name="-7100" xml:space="preserve">
+    <value>不支援 Oracle Database 版本 {1} 中 {0} 儲存體的 XmlType.</value>
+  </data>
+  <data name="-7101" xml:space="preserve">
+    <value>XMLType 從屬端解碼內部錯誤: [{0}], [{1}]</value>
+  </data>
+  <data name="-7001" xml:space="preserve">
+    <value>連線字串遺漏 {0}</value>
+  </data>
+  <data name="-7000" xml:space="preserve">
+    <value>{0} 不可為空值</value>
+  </data>
+  <data name="16550" xml:space="preserve">
+    <value>截斷的結果</value>
+  </data>
+  <data name="12614" xml:space="preserve">
+    <value>網路階段作業: 傳輸未連線至伺服器</value>
+  </data>
+  <data name="12618" xml:space="preserve">
+    <value>網路階段作業: 無效的 NS 版本</value>
+  </data>
+  <data name="12649" xml:space="preserve">
+    <value>原生服務: 不明的加密或資料完整性演算法</value>
+  </data>
+  <data name="12637" xml:space="preserve">
+    <value>原生服務: 封包接收失敗</value>
+  </data>
+  <data name="12521" xml:space="preserve">
+    <value>TNS: 監聽器目前不知道連線描述區中要求的執行處理</value>
+  </data>
+  <data name="12520" xml:space="preserve">
+    <value>TNS:監聽器找不到要求之伺服器類型的可用處理程式</value>
+  </data>
+  <data name="12523" xml:space="preserve">
+    <value>TNS:監聽器找不到適合從屬端連線的執行處理</value>
+  </data>
+  <data name="12522" xml:space="preserve">
+    <value>TNS:監聽器找不到指定之 INSTANCE_ROLE 的可用執行處理</value>
+  </data>
+  <data name="12525" xml:space="preserve">
+    <value>TNS: 監聽器未在允許的時間內收到從屬端的要求</value>
+  </data>
+  <data name="12524" xml:space="preserve">
+    <value>TNS:監聽器無法解析連線描述區指定的 HANDLER_NAME</value>
+  </data>
+  <data name="12527" xml:space="preserve">
+    <value>TNS: 監聽器: 所有執行處理都在限制模式或阻隔新連線</value>
+  </data>
+  <data name="12526" xml:space="preserve">
+    <value>TNS: 監聽器: 所有適當的執行處理都在限制模式</value>
+  </data>
+  <data name="12529" xml:space="preserve">
+    <value>TNS: 連線要求因目前的篩選規則而被拒絕</value>
+  </data>
+  <data name="12528" xml:space="preserve">
+    <value>TNS: 監聽器: 所有適當的執行處理都阻隔新連線</value>
+  </data>
+  <data name="12532" xml:space="preserve">
+    <value>網路階段作業: 無效的引數</value>
+  </data>
+  <data name="12533" xml:space="preserve">
+    <value>網路階段作業: 連線傳輸位址語法錯誤</value>
+  </data>
+  <data name="12537" xml:space="preserve">
+    <value>網路階段作業: 檔案結束</value>
+  </data>
+  <data name="12538" xml:space="preserve">
+    <value>網路階段作業: 無效的 (傳輸) 協定規格</value>
+  </data>
+  <data name="12539" xml:space="preserve">
+    <value>網路階段作業: 無效的 NS 封包大小 (可能是標記封包)</value>
+  </data>
+  <data name="12502" xml:space="preserve">
+    <value>TNS:監聽器沒有接收到來自從屬端的 CONNECT_DATA</value>
+  </data>
+  <data name="12500" xml:space="preserve">
+    <value>TNS:監聽器無法啟動專用伺服器處理作業</value>
+  </data>
+  <data name="12505" xml:space="preserve">
+    <value>TNS: 監聽器目前不知道連線描述區中指定的 SID</value>
+  </data>
+  <data name="12504" xml:space="preserve">
+    <value>TNS:未提供監聽器 CONNECT_DATA 中的 SERVICE_NAME</value>
+  </data>
+  <data name="12509" xml:space="preserve">
+    <value>TNS:監聽器無法將從屬端重導至服務處理程式</value>
+  </data>
+  <data name="12508" xml:space="preserve">
+    <value>TNS:監聽器無法解析指定的 COMMAND</value>
+  </data>
+  <data name="12513" xml:space="preserve">
+    <value>TNS:找到服務處理程式, 但它已註冊為供不同的協定所使用</value>
+  </data>
+  <data name="12510" xml:space="preserve">
+    <value>TNS:資料庫暫時缺乏處理此要求的資源</value>
+  </data>
+  <data name="12511" xml:space="preserve">
+    <value>TNS:找到服務處理程式, 但它不接收連線</value>
+  </data>
+  <data name="12516" xml:space="preserve">
+    <value>TNS:監聽器找不到符合協定堆疊的可用處理程式</value>
+  </data>
+  <data name="12514" xml:space="preserve">
+    <value>TNS: 監聽器目前不知道連線描述區中要求的服務</value>
+  </data>
+  <data name="12515" xml:space="preserve">
+    <value>TNS:監聽器找不到此表示法的處理程式</value>
+  </data>
+  <data name="12518" xml:space="preserve">
+    <value>TNS:監聽器無法傳遞從屬端連線</value>
+  </data>
+  <data name="12519" xml:space="preserve">
+    <value>TNS:找不到適合的服務處理程式</value>
+  </data>
+  <data name="12566" xml:space="preserve">
+    <value>網路階段作業: 收到不明或格式錯誤的 NS 封包</value>
+  </data>
+  <data name="12570" xml:space="preserve">
+    <value>網路階段作業: 未預期的封包讀取錯誤</value>
+  </data>
+  <data name="12545" xml:space="preserve">
+    <value>網路傳輸: 無法解析連線主機名稱</value>
+  </data>
+  <data name="12541" xml:space="preserve">
+    <value>TNS: 沒有監聽器</value>
+  </data>
+  <data name="12550" xml:space="preserve">
+    <value>網路階段作業: 連線位址剖析語法錯誤</value>
+  </data>
+  <data name="12592" xml:space="preserve">
+    <value>網路階段作業: 無效的 NS 封包格式 (可能是標記封包)</value>
+  </data>
+  <data name="12154" xml:space="preserve">
+    <value>TNS: 無法解析指定的連線 ID</value>
+  </data>
+  <data name="13412" xml:space="preserve">
+    <value>無效的小數位數參數</value>
+  </data>
+  <data name="13154" xml:space="preserve">
+    <value>指定數字位數無效</value>
+  </data>
+  <data name="24344" xml:space="preserve">
+    <value>成功編譯, 但有錯誤</value>
+  </data>
+  <data name="24347" xml:space="preserve">
+    <value>聚總函數中有 NULL 資料欄的警告</value>
+  </data>
+  <data name="24348" xml:space="preserve">
+    <value>變更或刪除 Where</value>
+  </data>
+  <data name="24365" xml:space="preserve">
+    <value>字元轉換錯誤</value>
+  </data>
+  <data name="24369" xml:space="preserve">
+    <value>未註冊一或多個連結處理的必要回呼</value>
+  </data>
+  <data name="24439" xml:space="preserve">
+    <value>成功編譯 PLSQL, 但有警告</value>
+  </data>
+  <data name="22053" xml:space="preserve">
+    <value>上限溢位錯誤</value>
+  </data>
+  <data name="28041" xml:space="preserve">
+    <value>認證協定內部錯誤</value>
+  </data>
+  <data name="28150" xml:space="preserve">
+    <value>代理主機無權連線為從屬端</value>
+  </data>
+  <data name="29973" xml:space="preserve">
+    <value>變更通知註冊時有不支援的查詢或作業</value>
+  </data>
+  <data name="29003" xml:space="preserve">
+    <value>SSL 傳輸偵測到不相符的伺服器憑證.</value>
+  </data>
+  <data name="38802" xml:space="preserve">
+    <value>版本不存在</value>
+  </data>
+  <data name="-11" xml:space="preserve">
+    <value>提供者與 Oracle 從屬端版本不相容</value>
+  </data>
+  <data name="-10" xml:space="preserve">
+    <value>無法配置記憶體</value>
+  </data>
+  <data name="-12" xml:space="preserve">
+    <value>發生 Oracle 錯誤 ORA-{0}</value>
+  </data>
+  <data name="542" xml:space="preserve">
+    <value>進行 SSL 交握式確認時發生失敗</value>
+  </data>
+  <data name="115" xml:space="preserve">
+    <value>連線遭拒; 分配器的連線作業表已滿</value>
+  </data>
+  <data name="351" xml:space="preserve">
+    <value>網路程式庫:「名稱-值」字串提早結束</value>
+  </data>
+  <data name="303" xml:space="preserve">
+    <value>網路程式庫:「名稱-值」語法錯誤</value>
+  </data>
+  <data name="1017" xml:space="preserve">
+    <value>使用者名稱/密碼無效; 無法登入</value>
+  </data>
+  <data name="1013" xml:space="preserve">
+    <value>使用者要求取消目前的作業</value>
+  </data>
+  <data name="1005" xml:space="preserve">
+    <value>提供的是空的密碼; 登入遭拒</value>
+  </data>
+  <data name="1841" xml:space="preserve">
+    <value>(完整) 年份必須介於 -4713 到 +9999 之間, 且不能為 0</value>
+  </data>
+  <data name="1878" xml:space="preserve">
+    <value>在日期時間或間隔中找不到指定的欄位</value>
+  </data>
+  <data name="3134" xml:space="preserve">
+    <value>已不支援連線此伺服器版本</value>
+  </data>
+  <data name="3135" xml:space="preserve">
+    <value>連線中斷</value>
+  </data>
+  <data name="3136" xml:space="preserve">
+    <value>輸入連線逾時</value>
+  </data>
+  <data name="3137" xml:space="preserve">
+    <value>TTC 協定內部錯誤: [%s] [%s] [%s] [%s] [%s] [%s] [%s] [%s]</value>
+  </data>
+  <data name="3130" xml:space="preserve">
+    <value>必須要有欲擷取下一片的緩衝區</value>
+  </data>
+  <data name="3131" xml:space="preserve">
+    <value>下一片的緩衝區無效</value>
+  </data>
+  <data name="3133" xml:space="preserve">
+    <value>承載函數錯誤</value>
+  </data>
+  <data name="3116" xml:space="preserve">
+    <value>傳送給轉換常式的緩衝區長度無效</value>
+  </data>
+  <data name="3114" xml:space="preserve">
+    <value>未連線至 ORACLE</value>
+  </data>
+  <data name="3113" xml:space="preserve">
+    <value>通訊通道上出現 EOF</value>
+  </data>
+  <data name="3111" xml:space="preserve">
+    <value>在通訊通道上收到中斷訊號</value>
+  </data>
+  <data name="3125" xml:space="preserve">
+    <value>從屬端-伺服器協定違規</value>
+  </data>
+  <data name="3124" xml:space="preserve">
+    <value>雙工內部錯誤</value>
+  </data>
+  <data name="3127" xml:space="preserve">
+    <value>目前的作業結束後, 才能夠執行新的作業</value>
+  </data>
+  <data name="3120" xml:space="preserve">
+    <value>雙工轉換常式: 整數溢位</value>
+  </data>
+  <data name="3129" xml:space="preserve">
+    <value>必須插入下一片</value>
+  </data>
+  <data name="3107" xml:space="preserve">
+    <value>Oranet 緩衝區反向溢位</value>
+  </data>
+  <data name="3106" xml:space="preserve">
+    <value>嚴重的雙工通訊協定錯誤</value>
+  </data>
+  <data name="3105" xml:space="preserve">
+    <value>內部協定錯誤</value>
+  </data>
+  <data name="3109" xml:space="preserve">
+    <value>Oranet 緩衝區溢位</value>
+  </data>
+</root>

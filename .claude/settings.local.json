@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs -n1 basename)",
+      "Bash(xargs wc -l)",
+      "Bash(grep -v \"^\\\\s*//\")",
+      "Bash(awk -F: '{print $1}')",
+      "Read(//tmp/**)",
+      "Bash(grep -B2 \"^\\\\S*--\\\\s*{\\\\s*}$\\\\|^\\\\S*-\\\\s*{\\\\s*}$\")",
+      "Bash(awk 'NR>=550 && NR<=665' Common.Core/TechnoPro/Common/Core/MailMerging/MailMergingManager.cs)",
+      "Bash(grep -n \"^\\\\s*\\\\\\(public\\\\|private\\\\|internal\\\\|protected\\\\\\)\\\\s.*\\(.*\\).*$\" Common.Core/TechnoPro/Common/Core/MailMerging/MailMergingManager.cs)",
+      "Bash(awk -F: '$1 >= 600 && $1 <= 4700')",
+      "Bash(awk '$1==1')",
+      "Bash(grep -rniE \"// *\\(TODO|HACK|FIXME|BUG|XXX|temp fix|temporary hack\\)\" --include=\"*.cs\" Common.Core Common.Core.*)",
+      "Bash(grep -n \"^\\\\s*\\\\\\(public\\\\|private\\\\|internal\\\\|protected\\\\\\)\\\\s.*\\(.*\\).*$\" AppointmentsTestBooking/AutoBooker2Manager.cs)",
+      "Bash(mkdir -p \"/c/Users/Windows/AppData/Local/Temp/claude/C--Users-Windows-Desktop-Clockwork-Agent-Project-ClockworkProject/24ca45b4-357c-4ecd-ae33-3af4e830dad6/scratchpad\")"
+    ]
+  }
+}

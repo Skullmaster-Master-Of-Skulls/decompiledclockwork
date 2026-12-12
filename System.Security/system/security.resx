@@ -1,0 +1,367 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Arg_EmptyOrNullArray" xml:space="preserve">
+    <value>Array cannot be empty or null.</value>
+  </data>
+  <data name="Arg_EmptyOrNullString" xml:space="preserve">
+    <value>String cannot be empty or null.</value>
+  </data>
+  <data name="Arg_EnumIllegalVal" xml:space="preserve">
+    <value>Illegal enum value: {0}.</value>
+  </data>
+  <data name="Arg_RankMultiDimNotSupported" xml:space="preserve">
+    <value>Only single dimensional arrays are supported for the requested action.</value>
+  </data>
+  <data name="ArgumentOutOfRange_Index" xml:space="preserve">
+    <value>Index was out of range.  Must be non-negative and less than the size of the collection.</value>
+  </data>
+  <data name="ArgumentOutOfRange_NeedNonNegNum" xml:space="preserve">
+    <value>Non-negative number required.</value>
+  </data>
+  <data name="Argument_InvalidClassAttribute" xml:space="preserve">
+    <value>The value of "class" attribute is invalid.</value>
+  </data>
+  <data name="Argument_InvalidNameType" xml:space="preserve">
+    <value>The value of "nameType" is invalid.</value>
+  </data>
+  <data name="Argument_InvalidOffLen" xml:space="preserve">
+    <value>Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection.</value>
+  </data>
+  <data name="Argument_InvalidOidValue" xml:space="preserve">
+    <value>The OID value was invalid.</value>
+  </data>
+  <data name="Argument_InvalidPermissionState" xml:space="preserve">
+    <value>Invalid permission state.</value>
+  </data>
+  <data name="Argument_InvalidValue" xml:space="preserve">
+    <value>Value was invalid.</value>
+  </data>
+  <data name="Argument_InvalidXMLBadVersion" xml:space="preserve">
+    <value>Invalid Xml - can only parse elements of version one.</value>
+  </data>
+  <data name="Argument_NotAPermissionElement" xml:space="preserve">
+    <value>The argument was not a permission element.</value>
+  </data>
+  <data name="Argument_WrongType" xml:space="preserve">
+    <value>Operation on type '{0}' attempted with target of incorrect type.</value>
+  </data>
+  <data name="Cryptography_Asn_MismatchedOidInCollection" xml:space="preserve">
+    <value>The AsnEncodedData object does not have the same OID for the collection.</value>
+  </data>
+  <data name="Cryptography_Cms_Envelope_Empty_Content" xml:space="preserve">
+    <value>Cannot create CMS enveloped for empty content.</value>
+  </data>
+  <data name="Cryptography_Cms_Invalid_Recipient_Info_Type" xml:space="preserve">
+    <value>The recipient info type {0} is not valid.</value>
+  </data>
+  <data name="Cryptography_Cms_Invalid_Subject_Identifier_Type" xml:space="preserve">
+    <value>The subject identifier type {0} is not valid.</value>
+  </data>
+  <data name="Cryptography_Cms_Invalid_Subject_Identifier_Type_Value_Mismatch" xml:space="preserve">
+    <value>The subject identifier type {0} does not match the value data type {1}.</value>
+  </data>
+  <data name="Cryptography_Cms_Key_Agree_Date_Not_Available" xml:space="preserve">
+    <value>The Date property is not available for none KID key agree recipient.</value>
+  </data>
+  <data name="Cryptography_Cms_Key_Agree_Other_Key_Attribute_Not_Available" xml:space="preserve">
+    <value>The OtherKeyAttribute property is not available for none KID key agree recipient.</value>
+  </data>
+  <data name="Cryptography_Cms_MessageNotEncrypted" xml:space="preserve">
+    <value>The CMS message is not encrypted.</value>
+  </data>
+  <data name="Cryptography_Cms_MessageNotSigned" xml:space="preserve">
+    <value>The CMS message is not signed.</value>
+  </data>
+  <data name="Cryptography_Cms_MessageNotSignedByNoSignature" xml:space="preserve">
+    <value>The CMS message is not signed by NoSignature.</value>
+  </data>
+  <data name="Cryptography_Cms_Not_Supported" xml:space="preserve">
+    <value>The Cryptographic Message Standard (CMS) is not supported on this platform.</value>
+  </data>
+  <data name="Cryptography_Cms_RecipientCertificateNotFound" xml:space="preserve">
+    <value>The recipient certificate is not specified.</value>
+  </data>
+  <data name="Cryptography_Cms_Sign_Empty_Content" xml:space="preserve">
+    <value>Cannot create CMS signature for empty content.</value>
+  </data>
+  <data name="Cryptography_Cms_Sign_No_Signature_First_Signer" xml:space="preserve">
+    <value>CmsSigner has to be the first signer with NoSignature.</value>
+  </data>
+  <data name="Cryptography_DpApi_InvalidMemoryLength" xml:space="preserve">
+    <value>The length of the data should be a multiple of 16 bytes.</value>
+  </data>
+  <data name="Cryptography_InvalidContextHandle" xml:space="preserve">
+    <value>The chain context handle is invalid.</value>
+  </data>
+  <data name="Cryptography_InvalidHandle" xml:space="preserve">
+    <value>{0} is an invalid handle.</value>
+  </data>
+  <data name="Cryptography_InvalidStoreHandle" xml:space="preserve">
+    <value>The store handle is invalid.</value>
+  </data>
+  <data name="Cryptography_Oid_InvalidValue" xml:space="preserve">
+    <value>The OID value is invalid.</value>
+  </data>
+  <data name="Cryptography_Pkcs9_AttributeMismatch" xml:space="preserve">
+    <value>The parameter should be a PKCS 9 attribute.</value>
+  </data>
+  <data name="Cryptography_Pkcs9_ExplicitAddNotAllowed" xml:space="preserve">
+    <value>The PKCS 9 attribute cannot be explicitly added to the collection.</value>
+  </data>
+  <data name="Cryptography_Pkcs9_InvalidOid" xml:space="preserve">
+    <value>The OID does not represent a valid PKCS 9 attribute.</value>
+  </data>
+  <data name="Cryptography_Pkcs9_MultipleSigningTimeNotAllowed" xml:space="preserve">
+    <value>Cannot add multiple PKCS 9 signing time attributes.</value>
+  </data>
+  <data name="Cryptography_X509_AddFailed" xml:space="preserve">
+    <value>Adding certificate with index '{0}' failed.</value>
+  </data>
+  <data name="Cryptography_X509_BadEncoding" xml:space="preserve">
+    <value>Input data cannot be coded as a valid certificate.</value>
+  </data>
+  <data name="Cryptography_X509_ExportFailed" xml:space="preserve">
+    <value>The certificate export operation failed.</value>
+  </data>
+  <data name="Cryptography_X509_ExtensionMismatch" xml:space="preserve">
+    <value>The parameter should be an X509Extension.</value>
+  </data>
+  <data name="Cryptography_X509_InvalidContentType" xml:space="preserve">
+    <value>Invalid content type.</value>
+  </data>
+  <data name="Cryptography_X509_InvalidEncodingFormat" xml:space="preserve">
+    <value>Invalid encoding format.</value>
+  </data>
+  <data name="Cryptography_X509_InvalidFindType" xml:space="preserve">
+    <value>Invalid find type.</value>
+  </data>
+  <data name="Cryptography_X509_InvalidFindValue" xml:space="preserve">
+    <value>Invalid find value.</value>
+  </data>
+  <data name="Cryptography_X509_KeyMismatch" xml:space="preserve">
+    <value>The public key of the certificate does not match the value specified.</value>
+  </data>
+  <data name="Cryptography_X509_RemoveFailed" xml:space="preserve">
+    <value>Removing certificate with index '{0}' failed.</value>
+  </data>
+  <data name="Cryptography_Xml_CipherValueElementRequired" xml:space="preserve">
+    <value>A Cipher Data element should have either a CipherValue or a CipherReference element.</value>
+  </data>
+  <data name="Cryptography_Xml_CreateHashAlgorithmFailed" xml:space="preserve">
+    <value>Could not create hash algorithm object.</value>
+  </data>
+  <data name="Cryptography_Xml_CreateTransformFailed" xml:space="preserve">
+    <value>Could not create the XML transformation identified by the URI {0}.</value>
+  </data>
+  <data name="Cryptography_Xml_CreatedKeyFailed" xml:space="preserve">
+    <value>Failed to create signing key.</value>
+  </data>
+  <data name="Cryptography_Xml_DigestMethodRequired" xml:space="preserve">
+    <value>A DigestMethod must be specified on a Reference prior to generating XML.</value>
+  </data>
+  <data name="Cryptography_Xml_DigestValueRequired" xml:space="preserve">
+    <value>A Reference must contain a DigestValue.</value>
+  </data>
+  <data name="Cryptography_Xml_EnvelopedSignatureRequiresContext" xml:space="preserve">
+    <value>An XmlDocument context is required for enveloped transforms.</value>
+  </data>
+  <data name="Cryptography_Xml_IncorrectObjectType" xml:space="preserve">
+    <value>Type of input object is invalid. </value>
+  </data>
+  <data name="Cryptography_Xml_InvalidElement" xml:space="preserve">
+    <value>Malformed element {0}.</value>
+  </data>
+  <data name="Cryptography_Xml_InvalidEncryptionProperty" xml:space="preserve">
+    <value>Malformed encryption property element.</value>
+  </data>
+  <data name="Cryptography_Xml_InvalidKeySize" xml:space="preserve">
+    <value>The key size should be a non negative integer.</value>
+  </data>
+  <data name="Cryptography_Xml_InvalidReaderState" xml:space="preserve">
+    <value>The reader is not in the correct state to perform this operation.</value>
+  </data>
+  <data name="Cryptography_Xml_InvalidReference" xml:space="preserve">
+    <value>Malformed reference element.</value>
+  </data>
+  <data name="Cryptography_Xml_InvalidSignatureLength" xml:space="preserve">
+    <value>The length of the signature with a MAC should be less than the hash output length.  </value>
+  </data>
+  <data name="Cryptography_Xml_InvalidSignatureLength2" xml:space="preserve">
+    <value>The length in bits of the signature with a MAC should be a multiple of 8.  </value>
+  </data>
+  <data name="Cryptography_Xml_InvalidSignatureTag" xml:space="preserve">
+    <value>The signature element is invalid.</value>
+  </data>
+  <data name="Cryptography_Xml_InvalidSizeOfNonce" xml:space="preserve">
+    <value>The size of a nonce should be a non negative integer.</value>
+  </data>
+  <data name="Cryptography_Xml_KW_BadKeySize" xml:space="preserve">
+    <value>The length of the encrypted data in Key Wrap is either 32, 40 or 48 bytes.</value>
+  </data>
+  <data name="Cryptography_Xml_KeyInfoRequired" xml:space="preserve">
+    <value>A KeyInfo element is required to check the signature.</value>
+  </data>
+  <data name="Cryptography_Xml_LoadKeyFailed" xml:space="preserve">
+    <value>Signing key is not loaded.</value>
+  </data>
+  <data name="Cryptography_Xml_MissingAlgorithm" xml:space="preserve">
+    <value>Symmetric algorithm is not specified.</value>
+  </data>
+  <data name="Cryptography_Xml_MissingCipherData" xml:space="preserve">
+    <value>Cipher data is not specified.</value>
+  </data>
+  <data name="Cryptography_Xml_MissingDecryptionKey" xml:space="preserve">
+    <value>Unable to retrieve the decryption key.</value>
+  </data>
+  <data name="Cryptography_Xml_MissingEncryptionKey" xml:space="preserve">
+    <value>Unable to retrieve the encryption key.</value>
+  </data>
+  <data name="Cryptography_Xml_NotSupportedCryptographicTransform" xml:space="preserve">
+    <value>The specified cryptographic transform is not supported.</value>
+  </data>
+  <data name="Cryptography_Xml_ReferenceElementRequired" xml:space="preserve">
+    <value>At least one Reference element is required.</value>
+  </data>
+  <data name="Cryptography_Xml_ReferenceTypeRequired" xml:space="preserve">
+    <value>The Reference type must be set in an EncryptedReference object.</value>
+  </data>
+  <data name="Cryptography_Xml_SelfReferenceRequiresContext" xml:space="preserve">
+    <value>An XmlDocument context is required to resolve the Reference Uri {0}.</value>
+  </data>
+  <data name="Cryptography_Xml_SignatureDescriptionNotCreated" xml:space="preserve">
+    <value>SignatureDescription could not be created for the signature algorithm supplied.</value>
+  </data>
+  <data name="Cryptography_Xml_SignatureMethodKeyMismatch" xml:space="preserve">
+    <value>The key does not fit the SignatureMethod.</value>
+  </data>
+  <data name="Cryptography_Xml_SignatureMethodRequired" xml:space="preserve">
+    <value>A signature method is required.</value>
+  </data>
+  <data name="Cryptography_Xml_SignatureValueRequired" xml:space="preserve">
+    <value>Signature requires a SignatureValue.</value>
+  </data>
+  <data name="Cryptography_Xml_SignedInfoRequired" xml:space="preserve">
+    <value>Signature requires a SignedInfo.</value>
+  </data>
+  <data name="Cryptography_Xml_TransformIncorrectInputType" xml:space="preserve">
+    <value>The input type was invalid for this transform. </value>
+  </data>
+  <data name="Cryptography_Xml_UnknownKeyValueType" xml:space="preserve">
+    <value>Unknown key value type.</value>
+  </data>
+  <data name="Cryptography_Xml_UnknownTransform" xml:space="preserve">
+    <value>Unknown transform has been encountered.</value>
+  </data>
+  <data name="Cryptography_Xml_UriNotResolved" xml:space="preserve">
+    <value>Unable to resolve Uri {0}.</value>
+  </data>
+  <data name="Cryptography_Xml_UriNotSupported" xml:space="preserve">
+    <value> The specified Uri is not supported.</value>
+  </data>
+  <data name="Cryptography_Xml_UriRequired" xml:space="preserve">
+    <value>A Uri attribute is required for a CipherReference element.</value>
+  </data>
+  <data name="Cryptography_Xml_XrmlMissingContext" xml:space="preserve">
+    <value>Null Context property encountered.</value>
+  </data>
+  <data name="Cryptography_Xml_XrmlMissingIRelDecryptor" xml:space="preserve">
+    <value>IRelDecryptor is required.</value>
+  </data>
+  <data name="Cryptography_Xml_XrmlMissingIssuer" xml:space="preserve">
+    <value>Issuer node is required.</value>
+  </data>
+  <data name="Cryptography_Xml_XrmlMissingLicence" xml:space="preserve">
+    <value>License node is required.</value>
+  </data>
+  <data name="Cryptography_Xml_XrmlUnableToDecryptGrant" xml:space="preserve">
+    <value>Unable to decrypt grant content.</value>
+  </data>
+  <data name="Environment_NotInteractive" xml:space="preserve">
+    <value>The current session is not interactive.</value>
+  </data>
+  <data name="InvalidOperation_DuplicateItemNotAllowed" xml:space="preserve">
+    <value>Duplicate items are not allowed in the collection.</value>
+  </data>
+  <data name="InvalidOperation_EnumNotStarted" xml:space="preserve">
+    <value>Enumeration has not started.  Call MoveNext.</value>
+  </data>
+  <data name="NotSupported_InvalidKeyImpl" xml:space="preserve">
+    <value>Only asymmetric keys that implement ICspAsymmetricAlgorithm are supported.</value>
+  </data>
+  <data name="NotSupported_KeyAlgorithm" xml:space="preserve">
+    <value>The certificate key algorithm is not supported.</value>
+  </data>
+  <data name="NotSupported_PlatformRequiresNT" xml:space="preserve">
+    <value>This operation is only supported on Windows 2000, Windows XP, and higher.</value>
+  </data>
+  <data name="NotSupported_UnreadableStream" xml:space="preserve">
+    <value>Stream does not support reading.</value>
+  </data>
+  <data name="NotSupported_UnseekableStream" xml:space="preserve">
+    <value>Stream does not support seeking.</value>
+  </data>
+  <data name="NotSupported_UnwritableStream" xml:space="preserve">
+    <value>Stream does not support writing.</value>
+  </data>
+  <data name="Unknown_Error" xml:space="preserve">
+    <value>Unknown error.</value>
+  </data>
+</root>

@@ -1,0 +1,19 @@
+﻿using System;
+
+namespace Spire.Pdf.General.Paper.Font.Rendering.Renderers.Version1
+{
+	// Token: 0x02000E68 RID: 3688
+	internal enum FD_Glyph_Format
+	{
+		// Token: 0x040059C9 RID: 22985
+		FD_GLYPH_FORMAT_NONE,
+		// Token: 0x040059CA RID: 22986
+		FD_GLYPH_FORMAT_COMPOSITE = 1668246896,
+		// Token: 0x040059CB RID: 22987
+		FD_GLYPH_FORMAT_BITMAP = 1651078259,
+		// Token: 0x040059CC RID: 22988
+		FD_GLYPH_FORMAT_OUTLINE = 1869968492,
+		// Token: 0x040059CD RID: 22989
+		FD_GLYPH_FORMAT_PLOTTER = 1886154612
+	}
+}

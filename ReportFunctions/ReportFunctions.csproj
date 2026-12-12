@@ -1,0 +1,370 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90440436-06EE-4ED4-9324-760046A2B15C}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ReportFunctions</RootNamespace>
+    <AssemblyName>ReportFunctions</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ClockWorkDataAccessClassLibrary" />
+    <Reference Include="Common.UI.ClientManager.ClientCaching" />
+    <Reference Include="Common.UI.ClientManager.OldUserSettings" />
+    <Reference Include="Common.UI.ClientManager.WinForms.Core" />
+    <Reference Include="Common.UI.ClientManager.WinForms.Core.Impl" />
+    <Reference Include="DevComponents.DotNetBar2" />
+    <Reference Include="ImportExportClassLibraryMailMerge" />
+    <Reference Include="RemoteLoader" />
+    <Reference Include="SettingsPermissions" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="TechnoPro.ClockWork.ClockWorkMigration" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BatchEmail.cs" />
+    <Compile Include="BatchEmailDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BatchEmailDialog.Designer.cs">
+      <DependentUpon>BatchEmailDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BatchEmailOptions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BatchEmailOptions.Designer.cs">
+      <DependentUpon>BatchEmailOptions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ClockWorkDataSync\Courses\ClockWorkDataSyncCourses.cs" />
+    <Compile Include="ClockWorkDataSync\Courses\DataSyncClockWorkCourse.cs" />
+    <Compile Include="ClockWorkDataSync\Courses\DataSyncCourseAction.cs" />
+    <Compile Include="ClockWorkDataSync\Courses\DataSyncExternalCourse.cs" />
+    <Compile Include="ClockWorkDataSync\Courses\DataSyncInstructor.cs" />
+    <Compile Include="ClockWorkDataSync\Courses\DataSyncTermScope.cs" />
+    <Compile Include="ClockWorkDataSync\Courses\DataSyncTimetableItem.cs" />
+    <Compile Include="ClockWorkDataSync\DataSyncAction.cs" />
+    <Compile Include="ClockWorkDataSync\DataSyncActionResult.cs" />
+    <Compile Include="ClockWorkDataSync\DataSyncActionType.cs" />
+    <Compile Include="ClockWorkDataSync\ServiceProviders\ServiceProviderCourses\ServiceProviderDataSyncCourses.cs" />
+    <Compile Include="ClockWorkDataSync\ServiceProviders\ServiceProviderData\eServiceProviderDataItemType.cs" />
+    <Compile Include="ClockWorkDataSync\ServiceProviders\ServiceProviderData\ServiceProviderDataSync.cs" />
+    <Compile Include="ClockWorkDataSync\ServiceProviders\ServiceProviderData\ServiceProviderDataSyncDataItem.cs" />
+    <Compile Include="ClockWorkDataSync\ServiceProviders\ServiceProviderData\ServiceProviderDataSyncDataItemAction.cs" />
+    <Compile Include="ClockWorkDataSync\Utility.cs" />
+    <Compile Include="ColumnIndexClass.cs" />
+    <Compile Include="ColumnIndexCollection.cs" />
+    <Compile Include="Compiler.cs" />
+    <Compile Include="CompilerImporter.cs" />
+    <Compile Include="CompilerReports.cs" />
+    <Compile Include="CsvStream.cs" />
+    <Compile Include="CustomReport.cs" />
+    <Compile Include="DataImportRule.cs" />
+    <Compile Include="DataReaderAdapter.cs" />
+    <Compile Include="DataSync\DataSyncCourse.cs" />
+    <Compile Include="DataSync\DataSyncCourseAction.cs" />
+    <Compile Include="DataSync\DataSyncCourseCompletionStatus.cs" />
+    <Compile Include="DataSync\DataSyncCourseError.cs" />
+    <Compile Include="DataSync\DataSyncDateScope.cs" />
+    <Compile Include="DataSync\Utility.cs" />
+    <Compile Include="DB.cs" />
+    <Compile Include="DynamicDataColumn.cs" />
+    <Compile Include="ExecuteScriptCache.cs" />
+    <Compile Include="ExecuteScriptCacheItem.cs" />
+    <Compile Include="FunctionCode.cs" />
+    <Compile Include="IncrementProgressBar.cs" />
+    <Compile Include="InputList.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InputList.Designer.cs">
+      <DependentUpon>InputList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="iReportFunctionParameter.cs" />
+    <Compile Include="MialingLabels.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MialingLabels.Designer.cs">
+      <DependentUpon>MialingLabels.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyDataGridView.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <DependentUpon>Resources.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Report.cs" />
+    <Compile Include="ReportData.cs" />
+    <Compile Include="ReportDataCollection.cs" />
+    <Compile Include="ReportFormatted.cs" />
+    <Compile Include="ReportFunction.cs" />
+    <Compile Include="ReportFunctionCore.cs" />
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControlsFactory.cs" />
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_BatchEmail3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_BatchEmail3.Designer.cs">
+      <DependentUpon>ReportFunctionParameterControl_BatchEmail3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_CommaSeparatedWithColumnChoos.2.cs">
+      <DependentUpon>ReportFunctionParameterControl_CommaSeparatedWithColumnChoos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_CommaSeparatedWithColumnChoos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_ControlIdChooser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_ControlIdChooser.Designer.cs">
+      <DependentUpon>ReportFunctionParameterControl_ControlIdChooser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_DataSyncDataMap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_DataSyncDataMap.Designer.cs">
+      <DependentUpon>ReportFunctionParameterControl_DataSyncDataMap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_importFileDb.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_importFileDb.Designer.cs">
+      <DependentUpon>ReportFunctionParameterControl_importFileDb.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_ParameterCollect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_ParameterCollect.Designer.cs">
+      <DependentUpon>ReportFunctionParameterControl_ParameterCollect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_PlainText.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\ReportFunctionParameterControl_PlainText.Designer.cs">
+      <DependentUpon>ReportFunctionParameterControl_PlainText.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReportFunctionParameterControls\TextParameterType.cs" />
+    <Compile Include="ReportGroup.cs" />
+    <Compile Include="ReportGroupNode.cs" />
+    <Compile Include="ReportNode.cs" />
+    <Compile Include="ReportParameter.cs" />
+    <Compile Include="ReportParameterCollection.cs" />
+    <Compile Include="ReportReportNode.cs" />
+    <Compile Include="ReportResults.cs" />
+    <Compile Include="ReportStep.cs" />
+    <Compile Include="ReportType.cs" />
+    <Compile Include="SetupProgressBar.cs" />
+    <Compile Include="SetupProgressBar2.cs" />
+    <Compile Include="StringEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StringEdit.Designer.cs">
+      <DependentUpon>StringEdit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StringInt.cs" />
+    <Compile Include="TechnoProReports.cs" />
+    <Compile Include="Variable.cs" />
+    <Compile Include="VariableCollection.cs" />
+    <Compile Include="VariablesInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VariablesInput.Designer.cs">
+      <DependentUpon>VariablesInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WsProxy.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="BatchEmailDialog.resx">
+      <DependentUpon>BatchEmailDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BatchEmailOptions.resx">
+      <DependentUpon>BatchEmailOptions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputList.resx">
+      <DependentUpon>InputList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MialingLabels.resx">
+      <DependentUpon>MialingLabels.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportFunctionParameterControls\ReportFunctionParameterControl_BatchEmail3.resx">
+      <DependentUpon>ReportFunctionParameterControl_BatchEmail3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportFunctionParameterControls\ReportFunctionParameterControl_CommaSeparatedWithColumnChoos.resx">
+      <DependentUpon>ReportFunctionParameterControl_CommaSeparatedWithColumnChoos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportFunctionParameterControls\ReportFunctionParameterControl_ControlIdChooser.resx">
+      <DependentUpon>ReportFunctionParameterControl_ControlIdChooser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportFunctionParameterControls\ReportFunctionParameterControl_DataSyncDataMap.resx">
+      <DependentUpon>ReportFunctionParameterControl_DataSyncDataMap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportFunctionParameterControls\ReportFunctionParameterControl_importFileDb.resx">
+      <DependentUpon>ReportFunctionParameterControl_importFileDb.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportFunctionParameterControls\ReportFunctionParameterControl_ParameterCollect.resx">
+      <DependentUpon>ReportFunctionParameterControl_ParameterCollect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportFunctionParameterControls\ReportFunctionParameterControl_PlainText.resx">
+      <DependentUpon>ReportFunctionParameterControl_PlainText.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StringEdit.resx">
+      <DependentUpon>StringEdit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VariablesInput.resx">
+      <DependentUpon>VariablesInput.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AutoComboBox\AutoComboBox.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0A8}</Project>
+      <Name>AutoComboBox</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ClockWorkAPI\ClockWorkAPI.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0AC}</Project>
+      <Name>ClockWorkAPI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ClockWorkLogger\ClockWorkLogger.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0AE}</Project>
+      <Name>ClockWorkLogger</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ClockWorkServer.Contracts\ClockWorkServer.Contracts.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0B6}</Project>
+      <Name>ClockWorkServer.Contracts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ClockWorkServer.Contracts\ClockWorkServer.Contracts.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0B6}</Project>
+      <Name>ClockWorkServer.Contracts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Core.Mappers\Common.Core.Mappers.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0D3}</Project>
+      <Name>Common.Core.Mappers</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Core\Common.Core.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0CB}</Project>
+      <Name>Common.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.DAO.Impl\Common.DAO.Impl.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0E1}</Project>
+      <Name>Common.DAO.Impl</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.DataFileIO.cs\Common.DataFileIO.cs.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0EB}</Project>
+      <Name>Common.DataFileIO.cs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.ICore\Common.ICore.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0F1}</Project>
+      <Name>Common.ICore</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Public\Common.Public.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B0FA}</Project>
+      <Name>Common.Public</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common.Win32\Common.Win32.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B11E}</Project>
+      <Name>Common.Win32</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Databases\Databases.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B121}</Project>
+      <Name>Databases</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DynamicScreens\DynamicScreens.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B122}</Project>
+      <Name>DynamicScreens</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EmailClassLibrary\EmailClassLibrary.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B123}</Project>
+      <Name>EmailClassLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EncryptionClassLibrary\EncryptionClassLibrary.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B124}</Project>
+      <Name>EncryptionClassLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EncryptionClassLibrary\EncryptionClassLibrary.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B124}</Project>
+      <Name>EncryptionClassLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EncryptionClassLibrary\EncryptionClassLibrary.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B124}</Project>
+      <Name>EncryptionClassLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.2\System.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A4}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data.2\System.Data.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B199}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing.2\System.Drawing.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B19E}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web.Services.2\System.Web.Services.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A1}</Project>
+      <Name>System.Web.Services</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms.2\System.Windows.Forms.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A2}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml.2\System.Xml.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A3}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnivOleDb\UnivOleDb.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B178}</Project>
+      <Name>UnivOleDb</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnivOleDb\UnivOleDb.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B178}</Project>
+      <Name>UnivOleDb</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnivOleDb\UnivOleDb.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B178}</Project>
+      <Name>UnivOleDb</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnivOleDb\UnivOleDb.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B178}</Project>
+      <Name>UnivOleDb</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\UnivOleDb\UnivOleDb.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B178}</Project>
+      <Name>UnivOleDb</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

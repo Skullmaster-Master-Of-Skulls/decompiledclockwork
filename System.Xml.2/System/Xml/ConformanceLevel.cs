@@ -1,0 +1,23 @@
+﻿using System;
+
+namespace System.Xml
+{
+	/// <summary>Specifies the amount of input or output checking that <see cref="T:System.Xml.XmlReader" /> and <see cref="T:System.Xml.XmlWriter" /> objects perform.</summary>
+	// Token: 0x0200009D RID: 157
+	[__DynamicallyInvokable]
+	public enum ConformanceLevel
+	{
+		/// <summary>The <see cref="T:System.Xml.XmlReader" /> or <see cref="T:System.Xml.XmlWriter" /> object automatically detects whether document-level or fragment-level checking should be performed, and does the appropriate checking. If you're wrapping another <see cref="T:System.Xml.XmlReader" /> or <see cref="T:System.Xml.XmlWriter" /> object, the outer object doesn't do any additional conformance checking. Conformance checking is left up to the underlying object.See the <see cref="P:System.Xml.XmlReaderSettings.ConformanceLevel" /> and <see cref="P:System.Xml.XmlWriterSettings.ConformanceLevel" /> properties for details on how the compliance level is determined.</summary>
+		// Token: 0x04000254 RID: 596
+		[__DynamicallyInvokable]
+		Auto,
+		/// <summary>The XML data is a well-formed XML fragment, as defined by the W3C.</summary>
+		// Token: 0x04000255 RID: 597
+		[__DynamicallyInvokable]
+		Fragment,
+		/// <summary>The XML data complies with the rules for a well-formed XML 1.0 document, as defined by the W3C.</summary>
+		// Token: 0x04000256 RID: 598
+		[__DynamicallyInvokable]
+		Document
+	}
+}

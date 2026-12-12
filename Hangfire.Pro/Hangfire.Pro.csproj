@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{90440436-06EE-4ED4-9324-760046A2B12E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Hangfire</RootNamespace>
+    <AssemblyName>Hangfire.Pro</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BackgroundJobClientExtensions.cs" />
+    <Compile Include="BatchAction.cs" />
+    <Compile Include="BatchConfigurationExtensions.cs" />
+    <Compile Include="Batches\AwaitingBatchContinuationSupport.cs" />
+    <Compile Include="Batches\AwaitingBatchState.cs" />
+    <Compile Include="Batches\BatchContinuationOptions.cs" />
+    <Compile Include="Batches\BatchContinuationsForJobSupportAttribute.cs" />
+    <Compile Include="Batches\BatchContinuationsSupportAttribute.cs" />
+    <Compile Include="Batches\BatchedBatch.cs" />
+    <Compile Include="Batches\BatchedJob.cs" />
+    <Compile Include="Batches\BatchFilterCollection.cs" />
+    <Compile Include="Batches\BatchHelper.cs" />
+    <Compile Include="Batches\BatchJobStorageExtensions.cs" />
+    <Compile Include="Batches\BatchJobSupportAttribute.cs" />
+    <Compile Include="Batches\CachedStateConnection.cs" />
+    <Compile Include="Batches\Client\BatchCreateContext.cs" />
+    <Compile Include="Batches\Client\BatchFactory.cs" />
+    <Compile Include="Batches\Client\IBatchFactory.cs" />
+    <Compile Include="Batches\Dashboard\AwaitingBatchesPage.cs" />
+    <Compile Include="Batches\Dashboard\AwaitingBatchJobsPage.cs" />
+    <Compile Include="Batches\Dashboard\AwaitingJobBatchesPage.cs" />
+    <Compile Include="Batches\Dashboard\BatchDetailsPage.cs" />
+    <Compile Include="Batches\Dashboard\BatchesSidebarMenu.cs" />
+    <Compile Include="Batches\Dashboard\BatchStateRenderers.cs" />
+    <Compile Include="Batches\Dashboard\CompletedBatchesPage.cs" />
+    <Compile Include="Batches\Dashboard\CreatedJobsPage.cs" />
+    <Compile Include="Batches\Dashboard\DeletedBatchesPage.cs" />
+    <Compile Include="Batches\Dashboard\FinishedJobsPage.cs" />
+    <Compile Include="Batches\Dashboard\HtmlHelperExtensions.cs" />
+    <Compile Include="Batches\Dashboard\PendingJobsPage.cs" />
+    <Compile Include="Batches\Dashboard\ProcessingJobsPage.cs" />
+    <Compile Include="Batches\Dashboard\StartedBatchesPage.cs" />
+    <Compile Include="Batches\Dashboard\SucceededBatchesPage.cs" />
+    <Compile Include="Batches\Dashboard\SucceededJobsPage.cs" />
+    <Compile Include="Batches\Dashboard\UrlHelperExtensions.cs" />
+    <Compile Include="Batches\Dashboard\_BatchHeader.cs" />
+    <Compile Include="Batches\Dashboard\_BatchJobList.cs" />
+    <Compile Include="Batches\IBatchFilterProvider.cs" />
+    <Compile Include="Batches\States\ApplyBatchStateContext.cs" />
+    <Compile Include="Batches\States\BatchAttachContext.cs" />
+    <Compile Include="Batches\States\BatchAwaitingJobState.cs" />
+    <Compile Include="Batches\States\BatchAwaitingState.cs" />
+    <Compile Include="Batches\States\BatchCompletedState.cs" />
+    <Compile Include="Batches\States\BatchCreatedState.cs" />
+    <Compile Include="Batches\States\BatchDeletedState.cs" />
+    <Compile Include="Batches\States\BatchStartedState.cs" />
+    <Compile Include="Batches\States\BatchStateChangeContext.cs" />
+    <Compile Include="Batches\States\BatchStateChanger.cs" />
+    <Compile Include="Batches\States\BatchStateMachine.cs" />
+    <Compile Include="Batches\States\BatchSucceededState.cs" />
+    <Compile Include="Batches\States\CreatedJobAction.cs" />
+    <Compile Include="Batches\States\ElectBatchStateContext.cs" />
+    <Compile Include="Batches\States\IApplyBatchStateFilter.cs" />
+    <Compile Include="Batches\States\IBatchState.cs" />
+    <Compile Include="Batches\States\IBatchStateChanger.cs" />
+    <Compile Include="Batches\States\IBatchStateMachine.cs" />
+    <Compile Include="Batches\States\IElectBatchStateFilter.cs" />
+    <Compile Include="BatchJob.cs" />
+    <Compile Include="BatchJobClient.cs" />
+    <Compile Include="BatchJobClientExtensions.cs" />
+    <Compile Include="CreateBatchFailedException.cs" />
+    <Compile Include="GlobalBatchFilters.cs" />
+    <Compile Include="IBatchAction.cs" />
+    <Compile Include="IBatchJobClient.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Hangfire.Core\Hangfire.Core.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B12D}</Project>
+      <Name>Hangfire.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib.2\mscorlib.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B198}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Newtonsoft.Json\Newtonsoft.Json.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B154}</Project>
+      <Name>Newtonsoft.Json</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.2\System.2.csproj">
+      <Project>{90440436-06EE-4ED4-9324-760046A2B1A4}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

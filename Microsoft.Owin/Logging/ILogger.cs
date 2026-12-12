@@ -1,0 +1,26 @@
+﻿using System;
+using System.Diagnostics;
+
+namespace Microsoft.Owin.Logging
+{
+	/// <summary>
+	/// A generic interface for logging.
+	/// </summary>
+	// Token: 0x0200003B RID: 59
+	public interface ILogger
+	{
+		/// <summary>
+		/// Aggregates most logging patterns to a single method.  This must be compatible with the Func representation in the OWIN environment.
+		///
+		/// To check IsEnabled call WriteCore with only TraceEventType and check the return value, no event will be written.
+		/// </summary>
+		/// <param name="eventType"></param>
+		/// <param name="eventId"></param>
+		/// <param name="state"></param>
+		/// <param name="exception"></param>
+		/// <param name="formatter"></param>
+		/// <returns></returns>
+		// Token: 0x0600019B RID: 411
+		bool WriteCore(TraceEventType eventType, int eventId, object state, Exception exception, Func<object, Exception, string> formatter);
+	}
+}
