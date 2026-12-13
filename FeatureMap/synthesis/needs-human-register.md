@@ -1,5 +1,11 @@
 # NEEDS-HUMAN register (Phase 8)
 
+**Looking for a clean copy to hand to someone?** See
+[`QUESTIONS-FOR-HUMANS.md`](../../QUESTIONS-FOR-HUMANS.md) at the repository root — same 181 questions and
+priority tags, same wording, with the per-item source citations (the `*Found in:*` clauses below) removed
+for readability. This file is the one with those citations intact: use it when you need to trace a
+specific question back to the exact file/line/row count behind it.
+
 Every distinct open question tagged `[NEEDS-HUMAN]` across the whole `FeatureMap/` tree, deduplicated to one
 entry per underlying question (not one per mention) and grouped by module, plus a cross-cutting section for
 questions that don't belong to a single module. Each entry states what's being asked, why code alone can't
